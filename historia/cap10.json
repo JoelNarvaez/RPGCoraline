@@ -5,6 +5,10 @@
   "nodos": {
     "cap10_n01": {
       "texto": "Sube al último piso. El ático huele a especias podridas. Una voz que susurra la llama desde el fondo y le promete mundos nuevos todos los días si se queda con la otra madre.",
+      "diseno": "exploracion",
+      "fondo": "atico_voz",
+      "titulo_escena": "Una voz en el ático",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -22,11 +26,14 @@
             }
           }
         }
-      ],
-      "imagen": "atico.jpg"
+      ]
     },
     "cap10_r01": {
       "texto": "[ESQUELETO DE RAMA] La voz le describe mundos hechos solo para ella. Por un momento suena bonito... hasta que Coraline recuerda los botones. Saca la piedra.",
+      "diseno": "exploracion",
+      "fondo": "atico_voz",
+      "titulo_escena": "Mundos nuevos cada día",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": false,
       "opciones": [
         {
@@ -34,13 +41,15 @@
           "destino": "cap10_m01",
           "canonica": true
         }
-      ],
-      "imagen": "atico.jpg"
+      ]
     },
     "cap10_m01": {
       "texto": "Las ratas corren por todo el ático. Una de ellas lleva algo entre las garras... algo que solo la piedra puede mostrar.",
+      "diseno": "exploracion",
+      "fondo": "atico_ratas",
+      "titulo_escena": "Las ratas del ático",
+      "pregunta": "¿TE ANIMAS?",
       "canonico": true,
-      "imagen": "atico.jpg",
       "opciones": [],
       "minijuego": {
         "tipo": "buscar",
@@ -63,6 +72,10 @@
     },
     "cap10_n02": {
       "texto": "El otro anciano es en realidad un montón de ratas con forma de hombre, que se desarma al hablar. Por la piedra, Coraline ve algo que brilla como estrella junto a la puerta: la tercera canica, en las garras de la rata más grande.",
+      "diseno": "exploracion",
+      "fondo": "hombre_ratas",
+      "titulo_escena": "Un hombre hecho de ratas",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -80,11 +93,14 @@
           "destino": "cap10_r02",
           "canonica": false
         }
-      ],
-      "imagen": "atico.jpg"
+      ]
     },
     "cap10_r02": {
       "texto": "[ESQUELETO DE RAMA] La rata ni voltea. Se escurre por la puerta con la canica. Coraline sale corriendo tras ella.",
+      "diseno": "exploracion",
+      "fondo": "hombre_ratas",
+      "titulo_escena": "La rata ni voltea",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": false,
       "opciones": [
         {
@@ -97,11 +113,14 @@
             }
           }
         }
-      ],
-      "imagen": "atico.jpg"
+      ]
     },
     "cap10_n03": {
       "texto": "La rata baja la escalera más rápido de lo que Coraline puede correr y desaparece. Coraline siente que les falló a todos: a los niños, a sus padres, a ella misma. Cierra los ojos deseando que se la trague la tierra. Entonces oye una tos.",
+      "diseno": "exploracion",
+      "fondo": "escalera_otra",
+      "titulo_escena": "Más rápida que Coraline",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -119,11 +138,14 @@
             }
           }
         }
-      ],
-      "imagen": "pasillo.jpg"
+      ]
     },
     "cap10_r03": {
       "texto": "[ESQUELETO DE RAMA] La tos se repite, impaciente. Alguien muy orgulloso espera que lo miren. Coraline abre los ojos.",
+      "diseno": "exploracion",
+      "fondo": "escalera_otra",
+      "titulo_escena": "Una tos impaciente",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": false,
       "opciones": [
         {
@@ -131,11 +153,15 @@
           "destino": "cap10_n04",
           "canonica": true
         }
-      ],
-      "imagen": "pasillo.jpg"
+      ]
     },
     "cap10_n04": {
       "texto": "Es el gato. Trae una rata entre los dientes y deja caer a sus pies la tercera canica. Parece muy satisfecho consigo mismo. Coraline le da las gracias de corazón.",
+      "diseno": "exploracion_derecha",
+      "fondo": "gato_canica",
+      "espejo": true,
+      "titulo_escena": "La tercera canica",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -161,11 +187,15 @@
             ]
           }
         }
-      ],
-      "imagen": "pasillo.jpg"
+      ]
     },
     "cap10_r04": {
       "texto": "[ESQUELETO DE RAMA] El gato la sigue de todos modos, ofendido. Antes de entrar a la casa, Coraline lo carga.",
+      "diseno": "exploracion_derecha",
+      "fondo": "gato_canica",
+      "espejo": true,
+      "titulo_escena": "Un gato ofendido",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": false,
       "opciones": [
         {
@@ -181,11 +211,14 @@
             ]
           }
         }
-      ],
-      "imagen": "pasillo.jpg"
+      ]
     },
     "cap10_n05": {
       "texto": "La casa se aplasta cada vez más: ya no parece una foto, sino un garabato de carboncillo. Con el gato en brazos y las tres canicas en el bolsillo, Coraline empuja la puerta, que también es un dibujo.",
+      "diseno": "exploracion",
+      "fondo": "casa_carboncillo",
+      "titulo_escena": "Un garabato de carboncillo",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -203,8 +236,7 @@
           "destino": "final_padres_perdidos",
           "canonica": false
         }
-      ],
-      "imagen": "casa.jpg"
+      ]
     }
   }
 }

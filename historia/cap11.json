@@ -5,6 +5,10 @@
   "nodos": {
     "cap11_n01": {
       "texto": "Adentro, la otra madre la espera molesta y le reclama que trajo bichos. Coraline le contesta que trajo a un amigo. Ya tiene las tres almas: solo le faltan sus padres.",
+      "diseno": "exploracion",
+      "fondo": "salon_reclamo",
+      "titulo_escena": "Traje a un amigo",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -27,11 +31,14 @@
             }
           }
         }
-      ],
-      "imagen": "salon.jpg"
+      ]
     },
     "cap11_r01": {
       "texto": "[ESQUELETO DE RAMA] La otra madre le dice que el tiempo se acabó. Coraline tiene que adivinar ahora.",
+      "diseno": "exploracion",
+      "fondo": "salon_reclamo",
+      "titulo_escena": "El tiempo se acabó",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": false,
       "opciones": [
         {
@@ -44,11 +51,15 @@
             }
           }
         }
-      ],
-      "imagen": "salon.jpg"
+      ]
     },
     "cap11_n02": {
       "texto": "En este mundo, la puerta del salón da a una pared de ladrillos. Sobre la chimenea hay una bola de nieve con dos figuritas adentro. Coraline hace todo lo posible por no mirarla.",
+      "diseno": "exploracion_derecha",
+      "fondo": "bola_nieve",
+      "espejo": true,
+      "titulo_escena": "Una bola de nieve",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -66,11 +77,15 @@
             }
           }
         }
-      ],
-      "imagen": "salon.jpg"
+      ]
     },
     "cap11_r02": {
       "texto": "[ESQUELETO DE RAMA] La otra madre se pone delante de la chimenea antes de que Coraline pueda moverse. Coraline cambia de táctica: dice que están detrás de la puerta.",
+      "diseno": "exploracion_derecha",
+      "fondo": "bola_nieve",
+      "espejo": true,
+      "titulo_escena": "Cambio de táctica",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": false,
       "opciones": [
         {
@@ -78,11 +93,14 @@
           "destino": "cap11_n03",
           "canonica": true
         }
-      ],
-      "imagen": "salon.jpg"
+      ]
     },
     "cap11_n03": {
       "texto": "Sonriendo, la otra madre saca la llave y abre la puerta para demostrarle que se equivoca. Detrás solo está el pasillo oscuro. Coraline tiene una sola oportunidad.",
+      "diseno": "exploracion",
+      "fondo": "puerta_pasillo",
+      "titulo_escena": "Solo el pasillo oscuro",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -105,11 +123,14 @@
             }
           }
         }
-      ],
-      "imagen": "pasillo.jpg"
+      ]
     },
     "cap11_r03": {
       "texto": "[ESQUELETO DE RAMA] La otra madre la alcanza a tomar del brazo. El gato salta solo, sin que nadie se lo pida, y Coraline queda libre.",
+      "diseno": "exploracion",
+      "fondo": "puerta_pasillo",
+      "titulo_escena": "El gato salta solo",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": false,
       "opciones": [
         {
@@ -122,13 +143,15 @@
             }
           }
         }
-      ],
-      "imagen": "pasillo.jpg"
+      ]
     },
     "cap11_m01": {
       "texto": "La otra madre va de un lado a otro sin quitarle los botones de encima. Coraline sostiene al gato con las dos manos.",
+      "diseno": "exploracion",
+      "fondo": "salon_gato",
+      "titulo_escena": "Una sola oportunidad",
+      "pregunta": "¿TE ANIMAS?",
       "canonico": true,
-      "imagen": "salon.jpg",
       "opciones": [],
       "minijuego": {
         "tipo": "arrastrar",
@@ -157,6 +180,10 @@
     },
     "cap11_n04": {
       "texto": "El gato le araña la cara a la otra madre. Coraline toma la bola de nieve de la chimenea y la llave de la cerradura, y corre por el pasillo frío. Detrás de ella, la otra madre grita.",
+      "diseno": "exploracion",
+      "fondo": "aranazo_huida",
+      "titulo_escena": "Por el pasillo frío",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -182,11 +209,14 @@
             ]
           }
         }
-      ],
-      "imagen": "pasillo.jpg"
+      ]
     },
     "cap11_r04": {
       "texto": "[ESQUELETO DE RAMA] El gato no necesita ayuda: pasa como rayo junto a ella. Coraline vuelve a correr con la bola de nieve apretada.",
+      "diseno": "exploracion",
+      "fondo": "aranazo_huida",
+      "titulo_escena": "Como un rayo",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": false,
       "opciones": [
         {
@@ -199,13 +229,15 @@
             ]
           }
         }
-      ],
-      "imagen": "pasillo.jpg"
+      ]
     },
     "cap11_m02": {
       "texto": "Coraline llega a la puerta y empuja con todas sus fuerzas. Del otro lado, la otra madre empuja también.",
+      "diseno": "exploracion",
+      "fondo": "puerta_empuje",
+      "titulo_escena": "Del otro lado, alguien empuja",
+      "pregunta": "¿TE ANIMAS?",
       "canonico": true,
-      "imagen": "pasillo.jpg",
       "opciones": [],
       "minijuego": {
         "tipo": "presionar",
@@ -227,6 +259,10 @@
     },
     "cap11_n05": {
       "texto": "Llega a la puerta, pero no tiene fuerzas para cerrarla: la otra madre empuja del otro lado. Coraline les pide ayuda a los fantasmas, y unas manos heladas la atraviesan y le prestan su fuerza. La puerta se cierra de golpe.",
+      "diseno": "exploracion",
+      "fondo": "manos_fantasma",
+      "titulo_escena": "Unas manos heladas",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -244,11 +280,14 @@
             }
           }
         }
-      ],
-      "imagen": "pasillo.jpg"
+      ]
     },
     "cap11_r05": {
       "texto": "[ESQUELETO DE RAMA] Algo pálido intenta colarse por la rendija. Coraline cierra de golpe y le echa llave.",
+      "diseno": "exploracion",
+      "fondo": "manos_fantasma",
+      "titulo_escena": "Algo pálido en la rendija",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": false,
       "opciones": [
         {
@@ -256,8 +295,7 @@
           "destino": "cap12_n01",
           "canonica": true
         }
-      ],
-      "imagen": "pasillo.jpg"
+      ]
     }
   }
 }

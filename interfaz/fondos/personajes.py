@@ -2346,3 +2346,200 @@ def dibujar_forcible_joven(lienzo: pygame.Surface, x: int, y_piso: int, tamano: 
     """LA SENORITA FORCIBLE JOVEN, CON TRAJE ROSA. x ES EL CENTRO DE SUS PIES."""
 
     dibujar_vecina(lienzo, "forcible", x, y_piso, tamano)
+
+# --------------------------------------------------
+# CAPITULOS 10 A 13: RATAS NEGRAS, CORALINE CON EL GATO EN BRAZOS,
+# CORALINE CON LOS OJOS CERRADOS Y LA MANO DE LA OTRA MADRE
+# --------------------------------------------------
+
+RATA_NEGRA = (22, 18, 26)
+RATA_NEGRA_LUZ = (58, 50, 66)
+RATA_OJO = (236, 44, 44)
+RATA_COLA = (120, 84, 96)
+
+MANO_HUESO = (238, 234, 222)
+MANO_HUESO_SOMBRA = (196, 188, 178)
+MANO_UNAS = (196, 30, 44)
+MANO_UNAS_BRILLO = (246, 104, 110)
+
+OJO_CORALINE_CHICA = pygame.Rect(25, 17, 5, 6)      # donde esta su ojo dentro del sprite (mirando a la derecha)
+SPRITES_EXTRA = {}
+
+
+def dibujar_rata_negra(lienzo: pygame.Surface, x: int, y_piso: int, mira_derecha: bool, tiempo: float,
+                       tamano: int = 1) -> None:
+
+    """RATA NEGRA DEL OTRO MUNDO, DE PERFIL, CON UN OJO ROJO. (x, y_piso) ES DONDE PISA.
+
+    Las patitas y la cola se mueven con el tiempo, como si corriera. tamano 1 O 2.
+    """
+
+    paso = int(math.sin(tiempo * 18 + x) * 1.5)
+    capa = pygame.Surface((34, 14), pygame.SRCALPHA)
+    y = 12
+
+    # COLA LARGA QUE SE ONDULA (VA ATRAS, A LA IZQUIERDA DEL CUERPO)
+    puntos = []
+    for i in range(6):
+        puntos.append((10 - i * 2, y - 3 + int(math.sin(tiempo * 6 + i * 0.9) * 1.5)))
+    pygame.draw.lines(capa, RATA_COLA, False, puntos, 1)
+
+    # PATITAS
+    pygame.draw.line(capa, RATA_NEGRA, (14, y - 2), (14 - paso, y))
+    pygame.draw.line(capa, RATA_NEGRA, (21, y - 2), (21 + paso, y))
+
+    # CUERPO DE PERA, HOCICO PUNTIAGUDO Y OREJA REDONDA
+    pygame.draw.ellipse(capa, RATA_NEGRA, (10, y - 8, 14, 7))
+    pygame.draw.polygon(capa, RATA_NEGRA, [(21, y - 8), (21, y - 3), (30, y - 4)])
+    pygame.draw.circle(capa, RATA_NEGRA, (21, y - 8), 2)
+    capa.set_at((21, y - 8), RATA_COLA)
+    pygame.draw.line(capa, RATA_NEGRA_LUZ, (13, y - 7), (19, y - 7))
+    capa.set_at((25, y - 6), RATA_OJO)
+    capa.set_at((30, y - 4), RATA_COLA)
+
+    capa = con_contorno(capa)
+
+    if not mira_derecha:
+        capa = pygame.transform.flip(capa, True, False)
+
+    if tamano != 1:
+        capa = pygame.transform.scale(capa, (capa.get_width() * tamano, capa.get_height() * tamano))
+
+    lienzo.blit(capa, (x - capa.get_width() // 2, y_piso - capa.get_height() + tamano))
+
+
+COLOR_CONTORNO_EXTRA = (16, 12, 22)
+
+
+def sprite_coraline_ojos_cerrados(mira_derecha: bool) -> pygame.Surface:
+
+    """LA CORALINE CHICA CON LOS OJOS CERRADOS (UNA RAYITA EN LUGAR DEL OJO)."""
+
+    clave = ("ojos_cerrados", mira_derecha)
+
+    if clave not in SPRITES_EXTRA:
+
+        sprite = sprite_coraline_chica(True).copy()
+        ojo = OJO_CORALINE_CHICA
+        pygame.draw.rect(sprite, CORALINE_COLORES["F"], ojo)
+        pygame.draw.line(sprite, CORALINE_COLORES["A"], (ojo.x, ojo.y + 3), (ojo.right - 1, ojo.y + 3))
+        sprite.set_at((ojo.right - 1, ojo.y + 2), CORALINE_COLORES["A"])
+
+        if not mira_derecha:
+            sprite = pygame.transform.flip(sprite, True, False)
+
+        SPRITES_EXTRA[clave] = sprite
+
+    return SPRITES_EXTRA[clave]
+
+
+def dibujar_gato_en_brazos(lienzo: pygame.Surface, x: int, y_piso: int, mira_derecha: bool, tiempo: float) -> None:
+
+    """EL GATO NEGRO CARGADO CONTRA EL PECHO DE CORALINE. SE DIBUJA ENCIMA DE ELLA.
+
+    (x, y_piso) son los mismos que se usaron para dibujar a Coraline chica.
+    El gato mueve la cola y parpadea.
+    """
+
+    d = 1 if mira_derecha else -1
+    capa = pygame.Surface((60, 50), pygame.SRCALPHA)
+    cx = 30
+    negro = GATO_COLORES["N"]
+    luz = GATO_COLORES["L"]
+
+    # CUERPO HECHO BOLITA (CRUZA EL PECHO) Y LA COLA QUE CUELGA Y SE MUEVE
+    pygame.draw.ellipse(capa, negro, (cx - 15, 20, 30, 15))
+    cola = int(math.sin(tiempo * 2.2) * 4)
+    pygame.draw.lines(capa, negro, False, [(cx - d * 13, 30), (cx - d * 17, 38), (cx - d * (15 + cola), 46)], 3)
+    pygame.draw.line(capa, luz, (cx - 10, 22), (cx + 6, 22))
+
+    # CABEZA CON OREJAS PUNTIAGUDAS, ASOMADA SOBRE EL HOMBRO DE CORALINE
+    cabeza = (cx + d * 10, 18)
+    pygame.draw.circle(capa, negro, cabeza, 7)
+    for lado in [-1, 1]:
+        pygame.draw.polygon(capa, negro, [(cabeza[0] + lado * 6, cabeza[1] - 3), (cabeza[0] + lado * 2, cabeza[1] - 6),
+                                           (cabeza[0] + lado * 6, cabeza[1] - 12)])
+        capa.set_at((cabeza[0] + lado * 5, cabeza[1] - 8), GATO_COLORES["R"])
+
+    parpadea = (tiempo + 0.7) % 4.5 < 0.18
+    for lado in [-1, 1]:
+        ojo = (cabeza[0] + lado * 3, cabeza[1] - 1)
+        if parpadea:
+            pygame.draw.line(capa, (8, 7, 12), (ojo[0] - 1, ojo[1]), (ojo[0] + 1, ojo[1]))
+        else:
+            pygame.draw.rect(capa, COLORES_OJO_GATO["B"], (ojo[0] - 1, ojo[1] - 1, 3, 2))
+            capa.set_at(ojo, COLORES_OJO_GATO["P"])
+    capa.set_at((cabeza[0], cabeza[1] + 2), GATO_COLORES["R"])
+
+    # LAS MANOS DE CORALINE QUE LO SOSTIENEN
+    pygame.draw.rect(capa, CORALINE_COLORES["F"], (cx - 13, 28, 4, 3))
+    pygame.draw.rect(capa, CORALINE_COLORES["F"], (cx + 7, 30, 4, 3))
+
+    capa = con_contorno(capa)
+    lienzo.blit(capa, (x - capa.get_width() // 2 + d * 3, y_piso - 68))
+
+
+def sprite_mano_otra_madre(paso: int, mira_derecha: bool) -> pygame.Surface:
+
+    """LA MANO DERECHA DE LA OTRA MADRE QUE CAMINA SOLA COMO ARANA, CON UNAS ROJAS.
+
+    paso: 0, 1 O 2 (cual par de dedos va levantado). Se guarda armada.
+    """
+
+    clave = ("mano", paso, mira_derecha)
+
+    if clave not in SPRITES_EXTRA:
+
+        sprite = pygame.Surface((30, 18), pygame.SRCALPHA)
+
+        # LA PALMA, UN POCO LEVANTADA, CON LOS NUDILLOS MARCADOS
+        pygame.draw.ellipse(sprite, MANO_HUESO, (8, 2, 14, 9))
+        pygame.draw.line(sprite, MANO_HUESO_SOMBRA, (10, 9), (20, 9))
+        for i in range(4):
+            sprite.set_at((11 + i * 3, 4), MANO_HUESO_SOMBRA)
+
+        # LA MUNECA CORTADA, COMO UN PANUELO DE TELA
+        pygame.draw.rect(sprite, MANO_HUESO_SOMBRA, (3, 4, 6, 5))
+        sprite.set_at((3, 4), (0, 0, 0, 0))
+
+        # CINCO DEDOS LARGOS QUE BAJAN AL PISO COMO PATAS
+        dedos = [(10, 5), (13, 4), (16, 4), (19, 5), (21, 7)]
+        for i, (dx, dy) in enumerate(dedos):
+            levantado = 2 if (i + paso) % 3 == 0 else 0
+            rodilla = (dx + 2 + i // 2, dy + 6 - levantado)
+            punta = (dx + 4 + i, 16 - levantado)
+            pygame.draw.line(sprite, MANO_HUESO, (dx, dy + 2), rodilla, 2)
+            pygame.draw.line(sprite, MANO_HUESO, rodilla, punta, 1)
+            sprite.set_at(punta, MANO_UNAS)
+            sprite.set_at((punta[0], punta[1] - 1), MANO_UNAS_BRILLO)
+
+        # EL PULGAR, PARA ATRAS
+        pygame.draw.line(sprite, MANO_HUESO, (9, 7), (6, 14), 2)
+        sprite.set_at((6, 15), MANO_UNAS)
+
+        sprite = con_contorno(sprite)
+
+        if not mira_derecha:
+            sprite = pygame.transform.flip(sprite, True, False)
+
+        SPRITES_EXTRA[clave] = sprite
+
+    return SPRITES_EXTRA[clave]
+
+
+def dibujar_mano_otra_madre(lienzo: pygame.Surface, x: int, y_piso: int, mira_derecha: bool, tiempo: float,
+                            tamano: int = 1) -> None:
+
+    """LA MANO QUE CORRE CON DEMASIADOS DEDOS. (x, y_piso) ES EL CENTRO DE DONDE PISA. tamano 1 O 2."""
+
+    paso = int(tiempo * 9) % 3
+    sprite = sprite_mano_otra_madre(paso, mira_derecha)
+
+    if tamano != 1:
+        sprite = pygame.transform.scale(sprite, (sprite.get_width() * tamano, sprite.get_height() * tamano))
+
+    sombra = pygame.Surface((sprite.get_width() - 4, 4 * tamano), pygame.SRCALPHA)
+    pygame.draw.ellipse(sombra, (0, 0, 0, 90), sombra.get_rect())
+    lienzo.blit(sombra, (x - sombra.get_width() // 2, y_piso - 2 * tamano))
+
+    lienzo.blit(sprite, (x - sprite.get_width() // 2, y_piso - sprite.get_height() + tamano))

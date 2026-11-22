@@ -52,7 +52,7 @@ python -m herramientas.vista_previa cap08_n03 --captura   # guarda capturas/cap0
 
 ## Diseños de escena
 
-Cada escena elige cómo se ve con `"diseno"` en su nodo (por defecto `pink_palace`). Hoy existen `pink_palace`, `exploracion`, `exploracion_derecha` (los paneles a la derecha; con `"espejo": true` el fondo se voltea para que la acción quede a la izquierda; así están las escenas del fin del mundo y el estudio del cap. 6, todo el cap. 7, la cocina del cap. 8 y la casa torcida y el mundo gris del cap. 9), `libreta` (hoja de cuaderno, cap01_n03 y cap01_m01) y `puerta` (puerta tallada, cap01_n04 y cap01_n05). Cada diseño es un archivo en `interfaz/disenos/` y se arma con las piezas de `interfaz/piezas.py`: paneles que se ajustan solos al texto, opciones y barra de controles. Para crear uno nuevo, ver las instrucciones en `interfaz/disenos/__init__.py`. Cada diseño tiene un dueño y se edita solo; `piezas.py` es compartido, así que si se cambia hay que avisar.
+Cada escena elige cómo se ve con `"diseno"` en su nodo (por defecto `pink_palace`). Hoy existen `pink_palace`, `exploracion`, `exploracion_derecha` (los paneles a la derecha; con `"espejo": true` el fondo se voltea para que la acción quede a la izquierda; así están las escenas del fin del mundo y el estudio del cap. 6, todo el cap. 7, la cocina del cap. 8, la casa torcida y el mundo gris del cap. 9, el gato con la canica del cap. 10 y la bola de nieve del cap. 11), `libreta` (hoja de cuaderno, cap01_n03 y cap01_m01) y `puerta` (puerta tallada, cap01_n04 y cap01_n05). Cada diseño es un archivo en `interfaz/disenos/` y se arma con las piezas de `interfaz/piezas.py`: paneles que se ajustan solos al texto, opciones y barra de controles. Para crear uno nuevo, ver las instrucciones en `interfaz/disenos/__init__.py`. Cada diseño tiene un dueño y se edita solo; `piezas.py` es compartido, así que si se cambia hay que avisar.
 
 ## Escenas del capítulo 5
 
@@ -125,6 +125,61 @@ Cada rama usa el fondo de su escena canónica. `sotano.py` tiene las partes que 
 | `cap09_n05`, `cap09_r05` | `mundo_gris` | Afuera todo es gris, con árboles de papel; lo único con color es la lucecita de valor en el pecho de Coraline |
 
 En `personajes.py` se agregó la pose `"brazos_cruzados"` de la otra madre.
+
+## Escenas del capítulo 10
+
+Cada rama usa el fondo de su escena canónica. `atico_otro.py` tiene las partes que comparten las escenas del ático: el ático del cap. 2 (`atico_ratones`) teñido de morado, con papel despegado, telarañas, cachivaches y la trampilla (`crear_cuarto`), la neblina verdosa de especias podridas, los ojos rojos y las ratas que corren. `escalera_otra.py` tiene la escalera de la otra casa (`dibujar_escalera`) y a Coraline sentada abrazándose las rodillas (`dibujar_coraline_sentada`), que también se usa en los caps. 12 y 13.
+
+| Nodo | Fondo | Qué se ve |
+|---|---|---|
+| `cap10_n01`, `cap10_r01` | `atico_voz` | Coraline acaba de subir por la trampilla; desde lo oscuro una voz susurra (rizos pálidos) y le ofrece burbujas con mundos nuevos amarradas con hilitos; ojos rojos en la oscuridad |
+| `cap10_m01` | `atico_ratas` | El ático a oscuras lleno de ratas que corren por el piso, las cajas y la viga (lo que se ve por la piedra en el minijuego `buscar`) |
+| `cap10_n02`, `cap10_r02` | `hombre_ratas` | El otro anciano hecho de ratas, con ojos de botón y bigote de colas: se desarma y se vuelve a armar. Coraline con la piedra en el ojo; en un círculo, lo que ve por la piedra: la rata grande junto a la puerta con la canica que brilla como estrella |
+| `cap10_n03`, `cap10_r03` | `escalera_otra` | La escalera lila de la otra casa: la rata baja corriendo con la canica, Coraline sentada con los ojos cerrados y una nubecita de tristeza; al final, dos ojos azules y un "cof" |
+| `cap10_n04`, `cap10_r04` | `gato_canica` (con `espejo`) | El descanso de la escalera alumbrado por la canica a los pies de Coraline; el gato satisfecho con la rata colgando de la boca; corazoncitos |
+| `cap10_n05` | `casa_carboncillo` | La casa rosa convertida en un dibujo a carboncillo que "hierve"; solo Coraline, con el gato en brazos, tiene color y empuja la puerta dibujada |
+
+## Escenas del capítulo 11
+
+`salon_otro.py` tiene el salón de la otra madre (papel color vino, chimenea con repisa, la puerta pequeña cerrada, con ladrillos o con el pasillo), el fuego, la bola de nieve con los papás (`dibujar_bola_nieve`) y a Coraline con el gato en brazos.
+
+| Nodo | Fondo | Qué se ve |
+|---|---|---|
+| `cap11_n01`, `cap11_r01` | `salon_reclamo` | La otra madre de brazos cruzados, molesta: un bicho tachado en su burbuja y marcas de enojo; el gato le bufa |
+| `cap11_n02`, `cap11_r02` | `bola_nieve` (con `espejo`) | La chimenea de cerca y la bola de nieve con los papás que agitan las manos; Coraline le da la espalda y mira la puerta con ladrillos, con una gotita de nervios |
+| `cap11_n03`, `cap11_r03` | `puerta_pasillo` | La otra madre con la llave colgando de los dedos junto a la puerta abierta al pasillo oscuro; sale aire frío; Coraline con el gato y una chispa de "ahora o nunca" |
+| `cap11_m01` | `salon_gato` | El salón con la puerta abierta y la luz que tiembla (la otra madre y el gato los dibuja el minijuego `arrastrar`) |
+| `cap11_n04`, `cap11_r04` | `aranazo_huida` | El pasillo frío visto de lado: al fondo la otra madre con el gato en la cara (rayones y grito en zigzag); Coraline corre con la bola de nieve y echa vaho |
+| `cap11_m02` | `puerta_empuje` | El salón de verdad (`salon_puerta`, cap. 1) de noche, con luz fría en el centro, donde el minijuego `presionar` dibuja la puerta |
+| `cap11_n05`, `cap11_r05` | `manos_fantasma` | Coraline empuja la puerta; por la rendija se asoman los dedos de la otra madre; los tres niños fantasma (`hueco_espejo`) la atraviesan, la puerta se cierra de golpe y la escena tiembla (ciclo de 6 s) |
+
+## Escenas del capítulo 12
+
+Ya es el mundo de verdad: se reutilizan el salón (`salon_puerta`), el cuarto (`valentia_gato`) y los niños fantasma (`hueco_espejo`), cada uno con otra composición.
+
+| Nodo | Fondo | Qué se ve |
+|---|---|---|
+| `cap12_n01`, `cap12_r01` | `despertar_sillon` | El salón de tarde con un rayo de sol; Coraline hecha bolita en el sillón de flores de la abuela y la mamá que la despierta |
+| `cap12_n02`, `cap12_r02` | `bolsillos_vacios` | Desde arriba, la colcha de parches con las tres canicas, la piedra y la llave negra; las manos de Coraline agitan la bola de nieve vacía |
+| `cap12_n03`, `cap12_r03` | `picnic_prado` | El sueño: un prado de verano con picnic y los tres niños, ahora con color y sonriendo; la niña de la cofia advierte con la mano blanca y un "!" |
+| `cap12_n04`, `cap12_r04` | `algo_bajo_muebles` | El salón de noche: puntitas de dedos bajo el sofá, "tic tic" en el piso y un bulto que avanza bajo el tapete; Coraline con un signo de pregunta |
+| `cap12_n05`, `cap12_r05` | `mano_noche` | El cuarto de noche: Coraline acostada fingiendo dormir, con la llave junto al cuello; la mano corre por el piso, se detiene a escuchar y sigue (ciclo de 8 s) |
+| `cap12_m01` | `mano_cobija` | La cobija de noche vista desde arriba, con la sombra de la ventana y la llave en medio (la mano la dibuja el minijuego `esquivar`) |
+
+## Escenas del capítulo 13
+
+`jardin_pozo.py` tiene el prado detrás de la casa (cielo de tarde o de atardecer, la cancha de tenis vieja, un árbol grande, la casa a lo lejos), el pozo (`"abierto"`, `"mantel"` o `"tablas"`), el mantel, las tacitas y el pasto alto que se mece.
+
+| Nodo | Fondo | Qué se ve |
+|---|---|---|
+| `cap13_n01`, `cap13_r01` | `plan_picnic` | La cocina de verdad (`cocina_sola`, cap. 3) de día; la mamá le da el mantel viejo, Coraline carga las tacitas, en la mesa las muñecas y el cordel; una nube muestra el plan |
+| `cap13_m01` | `pozo_jardin` | El pozo visto desde arriba en el pasto, justo donde el minijuego `arrastrar` espera el mantel |
+| `cap13_n02`, `cap13_r02` | `te_pozo` | El mantel sobre el pozo con las tacitas; Coraline sentada con dos muñecas canta (notitas); en el pasto alto brilla una uña roja |
+| `cap13_n03`, `cap13_r03` | `mano_cae` | El pozo de cerca: la mano salta desde el pasto hacia la llave que cuelga del cordel, el mantel cede y se hunde con las tacitas (ciclo de 7 s) |
+| `cap13_n04`, `cap13_r04` | `pozo_tablas` | Atardecer: el pozo tapado con tablas, el eco "pum" del fondo, luciérnagas y Coraline que vuelve a la casa rosa con las luces prendidas |
+| `cap13_n05`, `cap13_r05` | `invitacion_circo` | Mañana de escuela junto a la escalera de afuera: el anciano del ático (`atico_ratones`) levanta la invitación, los ratones desfilan por el barandal con banderitas y Coraline lleva su mochila |
+
+En `personajes.py` se agregaron las ratas negras de ojos rojos (`dibujar_rata_negra`), el gato cargado en brazos (`dibujar_gato_en_brazos`), Coraline con los ojos cerrados (`sprite_coraline_ojos_cerrados`) y la mano de la otra madre (`dibujar_mano_otra_madre`). En `salon_otro.dibujar_bola_nieve` la bola puede ir vacía (`con_papas=False`) y en `escalera_otra.dibujar_coraline_sentada` Coraline puede tener los ojos abiertos. Lo que ya existía no cambió.
 
 ## Estructura
 

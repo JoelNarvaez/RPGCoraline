@@ -76,6 +76,39 @@ from interfaz.fondos import padre_derretido
 from interfaz.fondos import sotano_cazando
 from interfaz.fondos import mundo_gris
 
+# CAPITULO 10: LAS RATAS DEL ATICO
+from interfaz.fondos import atico_voz
+from interfaz.fondos import atico_ratas
+from interfaz.fondos import hombre_ratas
+from interfaz.fondos import escalera_otra
+from interfaz.fondos import gato_canica
+from interfaz.fondos import casa_carboncillo
+
+# CAPITULO 11: EL ULTIMO TRUCO
+from interfaz.fondos import salon_reclamo
+from interfaz.fondos import bola_nieve
+from interfaz.fondos import puerta_pasillo
+from interfaz.fondos import salon_gato
+from interfaz.fondos import aranazo_huida
+from interfaz.fondos import puerta_empuje
+from interfaz.fondos import manos_fantasma
+
+# CAPITULO 12: DE VUELTA EN CASA
+from interfaz.fondos import despertar_sillon
+from interfaz.fondos import bolsillos_vacios
+from interfaz.fondos import picnic_prado
+from interfaz.fondos import algo_bajo_muebles
+from interfaz.fondos import mano_noche
+from interfaz.fondos import mano_cobija
+
+# CAPITULO 13: EL POZO
+from interfaz.fondos import plan_picnic
+from interfaz.fondos import pozo_jardin
+from interfaz.fondos import te_pozo
+from interfaz.fondos import mano_cae
+from interfaz.fondos import pozo_tablas
+from interfaz.fondos import invitacion_circo
+
 FONDOS = {
     "estudio_lluvioso": estudio_lluvioso,
     "salon_puerta": salon_puerta,
@@ -141,4 +174,37 @@ FONDOS = {
     "padre_derretido": padre_derretido,
     "sotano_cazando": sotano_cazando,
     "mundo_gris": mundo_gris,
+
+    # CAPITULO 10
+    "atico_voz": atico_voz,
+    "atico_ratas": atico_ratas,
+    "hombre_ratas": hombre_ratas,
+    "escalera_otra": escalera_otra,
+    "gato_canica": gato_canica,
+    "casa_carboncillo": casa_carboncillo,
+
+    # CAPITULO 11
+    "salon_reclamo": salon_reclamo,
+    "bola_nieve": bola_nieve,
+    "puerta_pasillo": puerta_pasillo,
+    "salon_gato": salon_gato,
+    "aranazo_huida": aranazo_huida,
+    "puerta_empuje": puerta_empuje,
+    "manos_fantasma": manos_fantasma,
+
+    # CAPITULO 12
+    "despertar_sillon": despertar_sillon,
+    "bolsillos_vacios": bolsillos_vacios,
+    "picnic_prado": picnic_prado,
+    "algo_bajo_muebles": algo_bajo_muebles,
+    "mano_noche": mano_noche,
+    "mano_cobija": mano_cobija,
+
+    # CAPITULO 13
+    "plan_picnic": plan_picnic,
+    "pozo_jardin": pozo_jardin,
+    "te_pozo": te_pozo,
+    "mano_cae": mano_cae,
+    "pozo_tablas": pozo_tablas,
+    "invitacion_circo": invitacion_circo,
 }

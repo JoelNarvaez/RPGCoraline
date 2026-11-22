@@ -5,6 +5,10 @@
   "nodos": {
     "cap12_n01": {
       "texto": "Coraline despierta en el sillón de su abuela. Su mamá la sacude con cariño: la estaban buscando por toda la casa. Sus padres están bien y no recuerdan nada de lo que pasó.",
+      "diseno": "exploracion",
+      "fondo": "despertar_sillon",
+      "titulo_escena": "El sillón de la abuela",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -27,11 +31,14 @@
             }
           }
         }
-      ],
-      "imagen": "salon.jpg"
+      ]
     },
     "cap12_r01": {
       "texto": "[ESQUELETO DE RAMA] Sus papás se miran y se ríen: seguro fue un sueño. Coraline los abraza de todos modos.",
+      "diseno": "exploracion",
+      "fondo": "despertar_sillon",
+      "titulo_escena": "Seguro fue un sueño",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": false,
       "opciones": [
         {
@@ -44,11 +51,14 @@
             }
           }
         }
-      ],
-      "imagen": "salon.jpg"
+      ]
     },
     "cap12_n02": {
       "texto": "En su cuarto, Coraline vacía los bolsillos: tres canicas, la piedra con agujero, la llave negra y una bola de nieve vacía. La agita y ve caer los copos sobre nada.",
+      "diseno": "exploracion",
+      "fondo": "bolsillos_vacios",
+      "titulo_escena": "Lo que trajo en los bolsillos",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -66,11 +76,14 @@
             }
           }
         }
-      ],
-      "imagen": "cuarto.jpg"
+      ]
     },
     "cap12_r02": {
       "texto": "[ESQUELETO DE RAMA] Esa noche no puede dormir pensando en la llave. Se levanta, la saca del cajón y se la cuelga al cuello.",
+      "diseno": "exploracion",
+      "fondo": "bolsillos_vacios",
+      "titulo_escena": "Una noche sin dormir",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": false,
       "opciones": [
         {
@@ -78,11 +91,14 @@
           "destino": "cap12_n03",
           "canonica": true
         }
-      ],
-      "imagen": "cuarto.jpg"
+      ]
     },
     "cap12_n03": {
       "texto": "Esa noche sueña con un prado y un picnic con los tres niños fantasma, por fin libres. Juegan y ríen. Al despedirse le advierten que todavía no termina: que tenga cuidado, que sea valiente y que haga trampa si es necesario.",
+      "diseno": "exploracion",
+      "fondo": "picnic_prado",
+      "titulo_escena": "Un picnic en el prado",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -100,11 +116,14 @@
             }
           }
         }
-      ],
-      "imagen": "prado.jpg"
+      ]
     },
     "cap12_r03": {
       "texto": "[ESQUELETO DE RAMA] Los niños le dicen que la otra madre nunca jugó limpio. Coraline promete tener cuidado.",
+      "diseno": "exploracion",
+      "fondo": "picnic_prado",
+      "titulo_escena": "Nunca jugó limpio",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": false,
       "opciones": [
         {
@@ -112,11 +131,14 @@
           "destino": "cap12_n04",
           "canonica": true
         }
-      ],
-      "imagen": "prado.jpg"
+      ]
     },
     "cap12_n04": {
       "texto": "En los días siguientes Coraline nota cosas raras: algo se arrastra debajo de los muebles y se oyen golpecitos en el piso. Sabe que algo cruzó la puerta antes de que se cerrara.",
+      "diseno": "exploracion",
+      "fondo": "algo_bajo_muebles",
+      "titulo_escena": "Golpecitos en el piso",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -134,11 +156,14 @@
           "destino": "cap12_r04",
           "canonica": false
         }
-      ],
-      "imagen": "salon.jpg"
+      ]
     },
     "cap12_r04": {
       "texto": "[ESQUELETO DE RAMA] Su papá revisa debajo de los muebles y no encuentra nada. Coraline decide que tendrá que resolverlo sola.",
+      "diseno": "exploracion",
+      "fondo": "algo_bajo_muebles",
+      "titulo_escena": "Debajo de los muebles",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": false,
       "opciones": [
         {
@@ -151,11 +176,14 @@
             }
           }
         }
-      ],
-      "imagen": "salon.jpg"
+      ]
     },
     "cap12_n05": {
       "texto": "Una noche, desde la cama, oye algo que corre por el piso con demasiados dedos. Es la mano derecha de la otra madre: blanca como hueso, con uñas rojas. Viene por la llave negra.",
+      "diseno": "exploracion",
+      "fondo": "mano_noche",
+      "titulo_escena": "Demasiados dedos",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -178,11 +206,14 @@
             }
           }
         }
-      ],
-      "imagen": "noche.jpg"
+      ]
     },
     "cap12_r05": {
       "texto": "[ESQUELETO DE RAMA] La mano huye debajo de la cama y desaparece. Ahora Coraline sabe que la vigila, y que volverá.",
+      "diseno": "exploracion",
+      "fondo": "mano_noche",
+      "titulo_escena": "La mano la vigila",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": false,
       "opciones": [
         {
@@ -195,13 +226,15 @@
             }
           }
         }
-      ],
-      "imagen": "noche.jpg"
+      ]
     },
     "cap12_m01": {
       "texto": "La mano trepa por la cobija buscando la llave que cuelga del cuello de Coraline. Si la atrapa, todo habrá sido en vano.",
+      "diseno": "exploracion",
+      "fondo": "mano_cobija",
+      "titulo_escena": "Sobre la cobija",
+      "pregunta": "¿TE ANIMAS?",
       "canonico": true,
-      "imagen": "noche.jpg",
       "opciones": [],
       "minijuego": {
         "tipo": "esquivar",
