@@ -52,4 +52,4 @@ MAXIMO_LETRAS_TEXTO: int = 600
 
 # True: solo se muestran las opciones de la ruta canónica (la del libro) y el
 # jugador no puede tomar ramas. Las ramas siguen en los JSON; con False vuelven.
-SOLO_RUTA_CANONICA: bool = True
+SOLO_RUTA_CANONICA: bool = False

@@ -36,6 +36,27 @@ from interfaz.fondos import cocina_propuesta
 from interfaz.fondos import huida_pasillo
 from interfaz.fondos import salon_regreso
 
+# CAPITULO 1: RAMAS
+from interfaz.fondos import sala_tele
+from interfaz.fondos import tele_mama
+from interfaz.fondos import pozo_borde
+from interfaz.fondos import rescate_pozo
+from interfaz.fondos import puerta_atico
+from interfaz.fondos import mama_papeles
+from interfaz.fondos import cocina_llave
+from interfaz.fondos import bajo_sillon
+from interfaz.fondos import recamara_papas
+
+# CAPITULO 2: RAMAS
+from interfaz.fondos import gato_niebla
+from interfaz.fondos import puerta_vecinas
+from interfaz.fondos import piedra_sala
+
+# CAPITULO 3: RAMAS
+from interfaz.fondos import ojo_cerradura
+from interfaz.fondos import pasillo_piedra
+from interfaz.fondos import rata_cancion
+
 # CAPITULO 5: UNA FAMILIA DE UNA SOLA PERSONA
 from interfaz.fondos import cena_sola
 from interfaz.fondos import jardin_noche
@@ -134,6 +155,27 @@ FONDOS = {
     "cocina_propuesta": cocina_propuesta,
     "huida_pasillo": huida_pasillo,
     "salon_regreso": salon_regreso,
+
+    # CAPITULO 1: RAMAS
+    "sala_tele": sala_tele,
+    "tele_mama": tele_mama,
+    "pozo_borde": pozo_borde,
+    "rescate_pozo": rescate_pozo,
+    "puerta_atico": puerta_atico,
+    "mama_papeles": mama_papeles,
+    "cocina_llave": cocina_llave,
+    "bajo_sillon": bajo_sillon,
+    "recamara_papas": recamara_papas,
+
+    # CAPITULO 2: RAMAS
+    "gato_niebla": gato_niebla,
+    "puerta_vecinas": puerta_vecinas,
+    "piedra_sala": piedra_sala,
+
+    # CAPITULO 3: RAMAS
+    "ojo_cerradura": ojo_cerradura,
+    "pasillo_piedra": pasillo_piedra,
+    "rata_cancion": rata_cancion,
 
     # CAPITULO 5
     "cena_sola": cena_sola,

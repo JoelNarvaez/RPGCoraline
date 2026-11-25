@@ -29,9 +29,10 @@ COLOR_MUEBLE_SOMBRA = (90, 104, 92)
 CAPAS = {}
 
 
-def dibujar_cocina(lienzo: pygame.Surface) -> None:
+def dibujar_cocina(lienzo: pygame.Surface, con_silla: bool = True) -> None:
 
-    """PARED CREMA, ALACENA, BARRA CON FREGADERO, VENTANA GRIS, RELOJ Y PISO."""
+    """PARED CREMA, ALACENA, BARRA CON FREGADERO, VENTANA GRIS, RELOJ Y PISO.
+    con_silla=False la deja sin la silla (cocina_llave.py la pone encima de la mesa)."""
 
     degradado(lienzo, pygame.Rect(0, 0, ANCHO, Y_PISO), (130, 124, 104), COLOR_PARED, 14)
 
@@ -79,11 +80,12 @@ def dibujar_cocina(lienzo: pygame.Surface) -> None:
         pygame.draw.line(lienzo, (120, 110, 94), (0, y), (ANCHO, y))
 
     # SILLA DE MADERA JUNTO A CORALINE
-    pygame.draw.rect(lienzo, (120, 76, 48), (520, 256, 30, 5))
-    pygame.draw.rect(lienzo, (120, 76, 48), (546, 214, 4, 44))
-    pygame.draw.rect(lienzo, (120, 76, 48), (546, 216, 4, 4))
-    pygame.draw.line(lienzo, (96, 60, 40), (522, 260), (522, Y_PISO), 3)
-    pygame.draw.line(lienzo, (96, 60, 40), (548, 260), (548, Y_PISO), 3)
+    if con_silla:
+        pygame.draw.rect(lienzo, (120, 76, 48), (520, 256, 30, 5))
+        pygame.draw.rect(lienzo, (120, 76, 48), (546, 214, 4, 44))
+        pygame.draw.rect(lienzo, (120, 76, 48), (546, 216, 4, 4))
+        pygame.draw.line(lienzo, (96, 60, 40), (522, 260), (522, Y_PISO), 3)
+        pygame.draw.line(lienzo, (96, 60, 40), (548, 260), (548, Y_PISO), 3)
 
     # RELOJ DE PARED (LAS MANECILLAS VAN APARTE)
     pygame.draw.circle(lienzo, (80, 60, 50), RELOJ, 16)

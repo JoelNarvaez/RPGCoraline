@@ -30,21 +30,109 @@
       ]
     },
     "cap08_r01": {
-      "texto": "[ESQUELETO DE RAMA] Coraline come sin decir nada. La otra madre se aburre y empieza a hablar de juegos ella sola. Es la oportunidad perfecta.",
+      "texto": "Coraline come sin decir nada. La otra madre habla sola: del clima perfecto, de lo bien que le queda la ropa nueva, de los juegos que jugaban las niñas antes. Esa última palabra queda flotando.",
+      "canonico": false,
       "diseno": "exploracion_derecha",
       "fondo": "desayuno_otra_madre",
       "espejo": true,
-      "titulo_escena": "Comer en silencio",
+      "titulo_escena": "Juegos de antes",
       "pregunta": "¿QUÉ HACES?",
-      "canonico": false,
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Preguntarle por esos juegos",
           "destino": "cap08_n02",
           "canonica": true,
           "efectos": {
             "estadisticas": {
               "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Preguntarle por las otras niñas",
+          "destino": "cap08_r06",
+          "canonica": false
+        }
+      ]
+    },
+    "cap08_r06": {
+      "texto": "La otra madre se queda quieta un segundo de más. «¿Qué niñas?», dice, y vuelve a sonreír. «Aquí solo has estado tú. Siempre has sido tú». Le sirve más jugo.",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "desayuno_otra_madre",
+      "espejo": true,
+      "titulo_escena": "¿Qué niñas?",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Hacerse la tonta y hablar de juegos",
+          "destino": "cap08_n02",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Decirle que conoció a los fantasmas",
+          "destino": "cap08_r07",
+          "canonica": false
+        }
+      ]
+    },
+    "cap08_r07": {
+      "texto": "Los botones de la otra madre se oscurecen. «Esos ingratos», dice muy bajo. «Les di todo». Luego se arregla el pelo y sonríe otra vez, como si nada. «¿Más pan tostado?».",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "desayuno_otra_madre",
+      "espejo": true,
+      "titulo_escena": "Ingratos",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Aprovechar y proponerle un juego",
+          "destino": "cap08_n02",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Decirle que ella solo quiere a sus padres",
+          "destino": "cap08_r08",
+          "canonica": false
+        }
+      ]
+    },
+    "cap08_r08": {
+      "texto": "«Claro que los quieres», dice la otra madre. «Y por eso te vas a quedar: para no perderlos otra vez». Coraline aprieta los puños debajo de la mesa.",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "desayuno_otra_madre",
+      "espejo": true,
+      "titulo_escena": "Para no perderlos",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Proponerle un juego",
+          "destino": "cap08_n02",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Decirle que nunca se va a quedar",
+          "destino": "cap08_n02",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 2
             }
           }
         }
@@ -72,18 +160,101 @@
       ]
     },
     "cap08_r02": {
-      "texto": "[ESQUELETO DE RAMA] La otra madre le dice, divertida, que una pista arruinaría el juego. Coraline no insiste y empieza a buscar.",
+      "texto": "La otra madre dice, divertida, que una pista arruinaría el juego. Luego lo piensa mejor y se inclina hacia ella: «Están en algún lugar de este mundo. ¿Ves? Qué generosa soy».",
+      "canonico": false,
       "diseno": "exploracion_derecha",
       "fondo": "trato_juego",
       "espejo": true,
-      "titulo_escena": "Sin pistas",
+      "titulo_escena": "Qué generosa",
       "pregunta": "¿QUÉ HACES?",
-      "canonico": false,
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Cerrar el trato y empezar",
           "destino": "cap08_m01",
           "canonica": true
+        },
+        {
+          "texto": "Pedirle que lo jure",
+          "destino": "cap08_r09",
+          "canonica": false
+        },
+        {
+          "texto": "Preguntar cuánto tiempo tiene",
+          "destino": "cap08_r10",
+          "canonica": false
+        }
+      ]
+    },
+    "cap08_r09": {
+      "texto": "«Lo juro por la tumba de mi madre», dice. Coraline le pide que lo jure por otra cosa. Ella sonríe más: «Lo juro por mi mano derecha». Coraline no sabe por qué, pero le cree.",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "trato_juego",
+      "espejo": true,
+      "titulo_escena": "Por su mano derecha",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Empezar a buscar",
+          "destino": "cap08_m01",
+          "canonica": true
+        },
+        {
+          "texto": "Pedirle que lo repita",
+          "destino": "cap08_r11",
+          "canonica": false
+        }
+      ]
+    },
+    "cap08_r11": {
+      "texto": "La otra madre levanta la mano derecha y lo repite, despacio, sin dejar de sonreír. Sus dedos largos se mueven solos un momento, como si tuvieran prisa por algo.",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "trato_juego",
+      "espejo": true,
+      "titulo_escena": "Dedos con prisa",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Empezar a buscar",
+          "destino": "cap08_m01",
+          "canonica": true
+        },
+        {
+          "texto": "Preguntar por qué su mano se mueve así",
+          "destino": "cap08_m01",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1
+            }
+          }
+        }
+      ]
+    },
+    "cap08_r10": {
+      "texto": "«Tienes hasta que te canses», dice la otra madre. «O hasta que yo me aburra». Y se ríe como si fuera un chiste. A Coraline no le hace gracia.",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "trato_juego",
+      "espejo": true,
+      "titulo_escena": "Hasta que se aburra",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Empezar de inmediato",
+          "destino": "cap08_m01",
+          "canonica": true
+        },
+        {
+          "texto": "Pedirle un reloj",
+          "destino": "cap08_m01",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1
+            }
+          }
         }
       ]
     },
@@ -144,18 +315,83 @@
       ]
     },
     "cap08_r03": {
-      "texto": "[ESQUELETO DE RAMA] En la cocina solo hay comida que huele demasiado bien. Coraline regresa al cuarto, mira por la piedra y encuentra la canica que brilla.",
+      "texto": "En la cocina solo hay comida que huele demasiado bien. Por la piedra, todo se ve gris y viejo, y nada brilla. Coraline está por salir cuando oye algo rodar en el otro cuarto.",
+      "canonico": false,
       "diseno": "exploracion",
       "fondo": "vista_piedra",
-      "titulo_escena": "Comida que huele demasiado bien",
+      "titulo_escena": "Nada brilla",
       "pregunta": "¿QUÉ HACES?",
-      "canonico": false,
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Volver al cuarto y tomar la canica que arde",
           "destino": "cap08_n04",
           "canonica": true,
           "efectos": {
+            "agregar_objetos": [
+              "canica_del_cuarto"
+            ]
+          }
+        },
+        {
+          "texto": "Revisar el refrigerador por la piedra",
+          "destino": "cap08_r12",
+          "canonica": false
+        }
+      ]
+    },
+    "cap08_r12": {
+      "texto": "Por la piedra, el refrigerador está lleno de escarabajos que se mueven despacio, aunque sin la piedra solo se ven pasteles. Coraline cierra la puerta con asco.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "otra_cocina",
+      "imagen": "cocina.jpg",
+      "titulo_escena": "Escarabajos",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Regresar al cuarto",
+          "destino": "cap08_n04",
+          "canonica": true,
+          "efectos": {
+            "agregar_objetos": [
+              "canica_del_cuarto"
+            ]
+          }
+        },
+        {
+          "texto": "Ver la mesa por la piedra",
+          "destino": "cap08_r13",
+          "canonica": false
+        }
+      ]
+    },
+    "cap08_r13": {
+      "texto": "La mesa del desayuno, por la piedra, está cubierta de polvo y telarañas, como si nadie hubiera comido ahí en cien años. Coraline siente el estómago revuelto.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "otra_cocina",
+      "imagen": "cocina.jpg",
+      "titulo_escena": "Cien años de polvo",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Regresar al cuarto por la canica",
+          "destino": "cap08_n04",
+          "canonica": true,
+          "efectos": {
+            "agregar_objetos": [
+              "canica_del_cuarto"
+            ]
+          }
+        },
+        {
+          "texto": "Buscar más canicas en la cocina",
+          "destino": "cap08_n04",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1
+            },
             "agregar_objetos": [
               "canica_del_cuarto"
             ]
@@ -202,21 +438,139 @@
       ]
     },
     "cap08_r04": {
-      "texto": "[ESQUELETO DE RAMA] La luz le enseña la criatura entera, y Coraline casi se desmaya. Aun así, mete la mano en la telaraña y saca la segunda canica.",
+      "texto": "La luz le enseña la criatura entera: dos cuerpos pegados, pálidos, con muchos brazos. Coraline casi se desmaya. La criatura se tapa los ojos, molesta por la luz.",
+      "canonico": false,
       "diseno": "exploracion",
       "fondo": "teatro_abandonado",
-      "titulo_escena": "La criatura entera",
+      "imagen": "salon.jpg",
+      "titulo_escena": "La luz",
       "pregunta": "¿QUÉ HACES?",
-      "canonico": false,
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Meter la mano en la telaraña y sacar la canica",
           "destino": "cap08_n05",
           "canonica": true,
           "efectos": {
             "estadisticas": {
               "valentia": 1,
               "cordura": -1
+            },
+            "agregar_objetos": [
+              "canica_del_teatro"
+            ]
+          }
+        },
+        {
+          "texto": "Apagar la linterna",
+          "destino": "cap08_r14",
+          "canonica": false
+        },
+        {
+          "texto": "Hablarle a la criatura",
+          "destino": "cap08_r15",
+          "canonica": false
+        }
+      ]
+    },
+    "cap08_r14": {
+      "texto": "En la oscuridad, la criatura deja de taparse y empieza a arrastrarse hacia ella, muy despacio. Se oye como algo mojado sobre la madera. Coraline tiene que moverse ya.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "teatro_abandonado",
+      "imagen": "salon.jpg",
+      "titulo_escena": "Algo mojado",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Sacar la canica a ciegas",
+          "destino": "cap08_n05",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": -1
+            },
+            "agregar_objetos": [
+              "canica_del_teatro"
+            ]
+          }
+        },
+        {
+          "texto": "Volver a prender la linterna",
+          "destino": "cap08_n05",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": -2
+            },
+            "agregar_objetos": [
+              "canica_del_teatro"
+            ]
+          }
+        }
+      ]
+    },
+    "cap08_r15": {
+      "texto": "«¿Quién eres?», pregunta Coraline. La criatura contesta con dos voces a la vez, parecidas a las de las vecinas: «Somos lo que ella dejó». Coraline siente más lástima que miedo.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "teatro_abandonado",
+      "imagen": "salon.jpg",
+      "titulo_escena": "Lo que ella dejó",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Sacar la canica de la telaraña",
+          "destino": "cap08_n05",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": -1
+            },
+            "agregar_objetos": [
+              "canica_del_teatro"
+            ]
+          }
+        },
+        {
+          "texto": "Preguntarles si la pueden ayudar",
+          "destino": "cap08_r16",
+          "canonica": false
+        }
+      ]
+    },
+    "cap08_r16": {
+      "texto": "Las dos voces se ríen, tristes. «Nadie ayuda aquí. Toma lo que viniste a buscar y vete». La criatura voltea hacia otro lado, como para no ver.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "teatro_abandonado",
+      "imagen": "salon.jpg",
+      "titulo_escena": "Toma lo que viniste a buscar",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Meter la mano en la telaraña",
+          "destino": "cap08_n05",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": -1
+            },
+            "agregar_objetos": [
+              "canica_del_teatro"
+            ]
+          }
+        },
+        {
+          "texto": "Darles las gracias antes",
+          "destino": "cap08_n05",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
             },
             "agregar_objetos": [
               "canica_del_teatro"
@@ -251,12 +605,56 @@
       ]
     },
     "cap08_r05": {
-      "texto": "[ESQUELETO DE RAMA] Al acercarse, la criatura se mueve. Coraline cambia de idea y sale corriendo sin mirar atrás.",
+      "texto": "Al acercarse al escenario, la criatura se mueve. En el suelo está su linterna... junto a uno de esos brazos pálidos. Los perros del público voltean a verla todos a la vez.",
+      "canonico": false,
       "diseno": "exploracion",
       "fondo": "huida_teatro",
-      "titulo_escena": "Sin mirar atrás",
+      "titulo_escena": "La linterna",
       "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Olvidar la linterna y correr",
+          "destino": "cap09_n01",
+          "canonica": true
+        },
+        {
+          "texto": "Estirarse por la linterna",
+          "destino": "cap08_r17",
+          "canonica": false
+        }
+      ]
+    },
+    "cap08_r17": {
+      "texto": "Coraline toma la linterna de un jalón. El brazo pálido la roza, frío y pegajoso, pero no la atrapa. Las dos voces gritan algo que no entiende. Las canicas le chocan en el bolsillo.",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "huida_teatro",
+      "titulo_escena": "Un brazo pegajoso",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Correr sin parar hasta afuera",
+          "destino": "cap09_n01",
+          "canonica": true
+        },
+        {
+          "texto": "Esconderse detrás de las butacas",
+          "destino": "cap08_r18",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1
+            }
+          }
+        }
+      ]
+    },
+    "cap08_r18": {
+      "texto": "Los perros se asoman por encima de las butacas, uno por uno, mirándola sin parpadear. No hay dónde esconderse de ellos. Coraline corre hacia la salida.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "huida_teatro",
+      "titulo_escena": "Ojos de perro",
       "opciones": [
         {
           "texto": "Continuar",

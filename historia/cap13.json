@@ -34,17 +34,124 @@
       ]
     },
     "cap13_r01": {
-      "texto": "[ESQUELETO DE RAMA] Coraline tira la llave, pero la mano la sacaría de ahí en un minuto. La rescata y vuelve a su plan del picnic.",
+      "texto": "Coraline tira la llave al bote de basura y cierra la tapa. Un minuto después oye la tapa moverse sola, muy despacio. La mano la sacaría de ahí en un instante.",
+      "canonico": false,
       "diseno": "exploracion",
       "fondo": "plan_picnic",
-      "titulo_escena": "La llave en la basura",
+      "titulo_escena": "La tapa se mueve",
       "pregunta": "¿QUÉ HACES?",
-      "canonico": false,
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Rescatarla y seguir con el plan",
           "destino": "cap13_m01",
           "canonica": true
+        },
+        {
+          "texto": "Enterrarla en el jardín",
+          "destino": "cap13_r06",
+          "canonica": false
+        },
+        {
+          "texto": "Dársela a las vecinas",
+          "destino": "cap13_r07",
+          "canonica": false
+        }
+      ]
+    },
+    "cap13_r06": {
+      "texto": "Coraline hace un hoyo junto a los rosales y entierra la llave. Esa noche, desde la ventana, ve la tierra moviéndose, como si alguien escarbara con muchos dedos.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "plan_picnic",
+      "titulo_escena": "La tierra se mueve",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Desenterrarla y volver al plan",
+          "destino": "cap13_m01",
+          "canonica": true
+        },
+        {
+          "texto": "Quedarse vigilando",
+          "destino": "cap13_r08",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1
+            }
+          }
+        }
+      ]
+    },
+    "cap13_r08": {
+      "texto": "Vigila hasta que se le cierran los ojos. En la mañana, el hoyo está abierto y la llave cuelga de la perilla de su cuarto, como si alguien la hubiera regresado para burlarse.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "plan_picnic",
+      "titulo_escena": "En la perilla",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Volver a su plan del picnic",
+          "destino": "cap13_m01",
+          "canonica": true
+        },
+        {
+          "texto": "Colgársela al cuello y no quitársela",
+          "destino": "cap13_m01",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        }
+      ]
+    },
+    "cap13_r07": {
+      "texto": "Las vecinas le abren encantadas. Coraline les pide que le guarden algo muy importante. La señorita Spink mira la llave y se pone seria: «Esto no lo podemos guardar nosotras, linda».",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "puerta_vecinas",
+      "imagen": "salon.jpg",
+      "titulo_escena": "Esto no, linda",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Volver a su plan",
+          "destino": "cap13_m01",
+          "canonica": true
+        },
+        {
+          "texto": "Pedirles un consejo",
+          "destino": "cap13_r09",
+          "canonica": false
+        }
+      ]
+    },
+    "cap13_r09": {
+      "texto": "La señorita Forcible le dice que las cosas malas se van por donde vinieron... o por un lugar muy hondo. Coraline piensa en el pozo.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "puerta_vecinas",
+      "imagen": "salon.jpg",
+      "titulo_escena": "Un lugar muy hondo",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Darles las gracias y correr a casa",
+          "destino": "cap13_m01",
+          "canonica": true
+        },
+        {
+          "texto": "Pedirles un mantel viejo",
+          "destino": "cap13_m01",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
         }
       ]
     },
@@ -101,20 +208,116 @@
       ]
     },
     "cap13_r02": {
-      "texto": "[ESQUELETO DE RAMA] Lo toca con la punta del pie y casi se le cae una tacita. Lo acomoda de nuevo, con el corazón a mil, y espera.",
+      "texto": "Lo toca con la punta del pie y casi se le cae una tacita. El corazón le late a mil. Lo acomoda otra vez, con mucho cuidado, y sigue sirviendo té de mentiritas a sus muñecas.",
+      "canonico": false,
       "diseno": "exploracion",
       "fondo": "te_pozo",
-      "titulo_escena": "El corazón a mil",
+      "titulo_escena": "Una tacita",
       "pregunta": "¿QUÉ HACES?",
-      "canonico": false,
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Esperar sin mirar atrás",
           "destino": "cap13_n03",
           "canonica": true,
           "efectos": {
             "estadisticas": {
               "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Hablar más fuerte para que la oiga",
+          "destino": "cap13_r10",
+          "canonica": false
+        },
+        {
+          "texto": "Mirar entre la hierba",
+          "destino": "cap13_r11",
+          "canonica": false
+        }
+      ]
+    },
+    "cap13_r10": {
+      "texto": "«¿Más té, señorita Muñeca? ¿Un pastelito?», dice Coraline con su voz más alegre, casi gritando. Entre la hierba algo se mueve, muy despacio, como si se acercara de puntitas.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "te_pozo",
+      "titulo_escena": "¿Más té?",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Seguir con el juego sin voltear",
+          "destino": "cap13_n03",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Levantar la llave para que la vea",
+          "destino": "cap13_n03",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 2,
+              "cordura": -1
+            }
+          }
+        }
+      ]
+    },
+    "cap13_r11": {
+      "texto": "Entre la hierba no se ve nada... pero se oye: un tic, tic, tic, como de uñas sobre la tierra. Viene del lado de la casa.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "te_pozo",
+      "titulo_escena": "Tic, tic, tic",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Hacerse la distraída",
+          "destino": "cap13_n03",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Tomar una tacita como arma",
+          "destino": "cap13_r12",
+          "canonica": false
+        }
+      ]
+    },
+    "cap13_r12": {
+      "texto": "Coraline aprieta una tacita de plástico. Se siente un poco tonta, pero también un poco más valiente.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "te_pozo",
+      "titulo_escena": "Una tacita de plástico",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Dejarla en su lugar y esperar",
+          "destino": "cap13_n03",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Servirle té de mentiritas a la mano",
+          "destino": "cap13_n03",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 2
             }
           }
         }
@@ -154,18 +357,81 @@
       ]
     },
     "cap13_r03": {
-      "texto": "[ESQUELETO DE RAMA] La mano se aferra al cordel y casi arrastra a Coraline. Ella abre los dedos y deja que la llave caiga al pozo.",
+      "texto": "La mano se aferra al cordel con todos sus dedos y casi arrastra a Coraline al pozo. Las uñas rojas se le clavan en la mano. El cordel se le resbala entre los dedos.",
+      "canonico": false,
       "diseno": "exploracion",
       "fondo": "mano_cae",
-      "titulo_escena": "La mano se aferra",
+      "titulo_escena": "El cordel",
       "pregunta": "¿QUÉ HACES?",
-      "canonico": false,
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Soltar la llave",
           "destino": "cap13_n04",
           "canonica": true,
           "efectos": {
+            "quitar_objetos": [
+              "llave_negra"
+            ]
+          }
+        },
+        {
+          "texto": "Jalar con todas sus fuerzas",
+          "destino": "cap13_r13",
+          "canonica": false
+        }
+      ]
+    },
+    "cap13_r13": {
+      "texto": "Coraline jala, pero la mano es más fuerte de lo que parece. Se resbala en el pasto, hacia el borde. Por un segundo ve la oscuridad del pozo justo debajo de ella.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "mano_cae",
+      "titulo_escena": "Al borde",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Abrir los dedos y soltar",
+          "destino": "cap13_n04",
+          "canonica": true,
+          "efectos": {
+            "quitar_objetos": [
+              "llave_negra"
+            ]
+          }
+        },
+        {
+          "texto": "Patear la mano",
+          "destino": "cap13_r14",
+          "canonica": false
+        }
+      ]
+    },
+    "cap13_r14": {
+      "texto": "Le da una patada con la bota. La mano suelta un dedo, luego otro, y cae al pozo con la llave, el cordel y las tacitas. Coraline se queda tirada en el pasto, jadeando.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "mano_cae",
+      "titulo_escena": "Una patada",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Levantarse",
+          "destino": "cap13_n04",
+          "canonica": true,
+          "efectos": {
+            "quitar_objetos": [
+              "llave_negra"
+            ]
+          }
+        },
+        {
+          "texto": "Quedarse un momento mirando el cielo",
+          "destino": "cap13_n04",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 1
+            },
             "quitar_objetos": [
               "llave_negra"
             ]
@@ -194,17 +460,91 @@
       ]
     },
     "cap13_r04": {
-      "texto": "[ESQUELETO DE RAMA] No se oye nada más. Coraline respira hondo, por fin tranquila, y regresa a casa.",
+      "texto": "No se oye nada más. Las tablas están bien puestas. Coraline se sienta a un lado y, por primera vez en mucho tiempo, respira tranquila. El sol se pone detrás de la casa.",
+      "canonico": false,
       "diseno": "exploracion",
       "fondo": "pozo_tablas",
       "titulo_escena": "Por fin tranquila",
       "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Regresar a casa",
+          "destino": "cap13_n05",
+          "canonica": true
+        },
+        {
+          "texto": "Poner piedras encima de las tablas",
+          "destino": "cap13_r15",
+          "canonica": false
+        },
+        {
+          "texto": "Decirle algo al pozo",
+          "destino": "cap13_r16",
+          "canonica": false
+        }
+      ]
+    },
+    "cap13_r15": {
+      "texto": "Coraline acarrea tres piedras grandes y las pone sobre las tablas. Le duelen los brazos, pero así está mejor: que nadie caiga, ni que nada salga. Nunca.",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "pozo_tablas",
+      "titulo_escena": "Que nada salga",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Regresar a casa",
+          "destino": "cap13_n05",
+          "canonica": true
+        },
+        {
+          "texto": "Revisar otra vez que no se muevan",
+          "destino": "cap13_n05",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1
+            }
+          }
+        }
+      ]
+    },
+    "cap13_r16": {
+      "texto": "«Adiós», le dice Coraline al pozo. No sabe a quién se lo dice: a la mano, a la llave o a la otra madre. El pozo no contesta, y eso está muy bien.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "pozo_tablas",
+      "titulo_escena": "Adiós",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Regresar a casa a cenar",
+          "destino": "cap13_n05",
+          "canonica": true
+        },
+        {
+          "texto": "Quedarse a ver las primeras estrellas",
+          "destino": "cap13_r17",
+          "canonica": false
+        }
+      ]
+    },
+    "cap13_r17": {
+      "texto": "Salen las primeras estrellas. Coraline saca la piedra con agujero y mira una por el hueco: se ve igual, brillante y de verdad. Sonríe y regresa a cenar.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "pozo_tablas",
+      "titulo_escena": "De verdad",
       "opciones": [
         {
           "texto": "Continuar",
           "destino": "cap13_n05",
-          "canonica": true
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 1
+            }
+          }
         }
       ]
     },
@@ -229,17 +569,77 @@
       ]
     },
     "cap13_r05": {
-      "texto": "[ESQUELETO DE RAMA] Coraline se va a la escuela, pero en la tarde no se le olvida la invitación.",
+      "texto": "Coraline le dice al anciano que tiene prisa: es su primer día de clases. Él asiente, muy serio, y le dice que los ratones la esperan esta noche, a las ocho en punto.",
+      "canonico": false,
       "diseno": "exploracion",
       "fondo": "invitacion_circo",
-      "titulo_escena": "Camino a la escuela",
+      "titulo_escena": "A las ocho en punto",
       "pregunta": "¿QUÉ HACES?",
-      "canonico": false,
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Prometer que irá",
           "destino": "final_canonico",
           "canonica": true
+        },
+        {
+          "texto": "Preguntar si los ratones saben lo que pasó",
+          "destino": "cap13_r18",
+          "canonica": false
+        },
+        {
+          "texto": "Contar en la escuela lo del circo",
+          "destino": "cap13_r19",
+          "canonica": false
+        }
+      ]
+    },
+    "cap13_r18": {
+      "texto": "El anciano se rasca el bigote. «Los ratones saben muchas cosas», dice. «Dicen que eres muy valiente. Y que ya no hay que preocuparse por la puerta».",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "invitacion_circo",
+      "titulo_escena": "Lo que saben los ratones",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Prometer que irá al circo",
+          "destino": "final_canonico",
+          "canonica": true
+        },
+        {
+          "texto": "Pedirle que les dé las gracias",
+          "destino": "final_canonico",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 1
+            }
+          }
+        }
+      ]
+    },
+    "cap13_r19": {
+      "texto": "En la escuela, Coraline cuenta que esta noche verá un circo de ratones. Nadie le cree, claro. Por primera vez, no le importa.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "invitacion_circo",
+      "titulo_escena": "No le importa",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Volver a casa para la función",
+          "destino": "final_canonico",
+          "canonica": true
+        },
+        {
+          "texto": "Invitar a una compañera nueva",
+          "destino": "final_canonico",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 1
+            }
+          }
         }
       ]
     }

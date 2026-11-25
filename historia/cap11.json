@@ -34,20 +34,116 @@
       ]
     },
     "cap11_r01": {
-      "texto": "[ESQUELETO DE RAMA] La otra madre le dice que el tiempo se acabó. Coraline tiene que adivinar ahora.",
+      "texto": "«El tiempo se acabó», dice la otra madre, golpeando el piso con la punta del zapato. «Tienes las almas, muy bien. Ahora dime dónde están tus padres. Una sola oportunidad».",
+      "canonico": false,
       "diseno": "exploracion",
       "fondo": "salon_reclamo",
-      "titulo_escena": "El tiempo se acabó",
+      "titulo_escena": "Una sola oportunidad",
       "pregunta": "¿QUÉ HACES?",
-      "canonico": false,
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Decir que ya sabe dónde están",
           "destino": "cap11_n02",
           "canonica": true,
           "efectos": {
             "estadisticas": {
               "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Pedir una pista",
+          "destino": "cap11_r06",
+          "canonica": false
+        },
+        {
+          "texto": "Enseñarle las canicas",
+          "destino": "cap11_r07",
+          "canonica": false
+        }
+      ]
+    },
+    "cap11_r06": {
+      "texto": "«¿Una pista? Ya te di una y no la quisiste», dice ella. «No hay más regalos». Sus dedos se mueven solos, impacientes, tamborileando sobre la chimenea.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "salon_reclamo",
+      "titulo_escena": "Sin más regalos",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Decir que ya lo sabe",
+          "destino": "cap11_n02",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Mirar dónde tamborilean sus dedos",
+          "destino": "cap11_r08",
+          "canonica": false
+        }
+      ]
+    },
+    "cap11_r08": {
+      "texto": "Sus dedos tamborilean justo junto a la bola de nieve. Coraline aparta la vista rápido, antes de que la otra madre lo note.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "salon_reclamo",
+      "titulo_escena": "Junto a la bola de nieve",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Decir que ya sabe dónde están",
+          "destino": "cap11_n02",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Decir que no necesita pistas",
+          "destino": "cap11_n02",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 2
+            }
+          }
+        }
+      ]
+    },
+    "cap11_r07": {
+      "texto": "Coraline saca una canica del bolsillo. Los botones de la otra madre se clavan en ella, hambrientos. «Esas son mías», dice muy despacio. Coraline la guarda otra vez.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "salon_reclamo",
+      "titulo_escena": "Esas son mías",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Decir que ya sabe dónde están sus padres",
+          "destino": "cap11_n02",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Decirle que ya no son suyas",
+          "destino": "cap11_n02",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 2,
+              "cordura": -1
             }
           }
         }
@@ -80,18 +176,70 @@
       ]
     },
     "cap11_r02": {
-      "texto": "[ESQUELETO DE RAMA] La otra madre se pone delante de la chimenea antes de que Coraline pueda moverse. Coraline cambia de táctica: dice que están detrás de la puerta.",
+      "texto": "Coraline casi la señala, pero la otra madre se pone delante de la chimenea antes de que pueda moverse. Su sonrisa se tensa. Coraline entiende que eso fue un error.",
+      "canonico": false,
       "diseno": "exploracion_derecha",
       "fondo": "bola_nieve",
       "espejo": true,
-      "titulo_escena": "Cambio de táctica",
+      "titulo_escena": "Un error",
       "pregunta": "¿QUÉ HACES?",
-      "canonico": false,
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Cambiar de táctica: están detrás de la puerta",
           "destino": "cap11_n03",
           "canonica": true
+        },
+        {
+          "texto": "Insistir en la bola de nieve",
+          "destino": "cap11_r09",
+          "canonica": false
+        }
+      ]
+    },
+    "cap11_r09": {
+      "texto": "«¿La bola de nieve?», dice la otra madre, y se ríe demasiado fuerte. «Qué tontería». Pero no se quita de enfrente. Coraline necesita que abra la puerta, y que se distraiga.",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "bola_nieve",
+      "espejo": true,
+      "titulo_escena": "Qué tontería",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Decir que en realidad están detrás de la puerta",
+          "destino": "cap11_n03",
+          "canonica": true
+        },
+        {
+          "texto": "Decir que era una broma",
+          "destino": "cap11_r10",
+          "canonica": false
+        }
+      ]
+    },
+    "cap11_r10": {
+      "texto": "«Era broma», dice Coraline. «Están detrás de la puerta, claro». La otra madre la mira un largo rato, sin saber si creerle. Luego sonríe y saca la llave.",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "bola_nieve",
+      "espejo": true,
+      "titulo_escena": "Era broma",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Esperar a que abra",
+          "destino": "cap11_n03",
+          "canonica": true
+        },
+        {
+          "texto": "Sonreírle igual que ella",
+          "destino": "cap11_n03",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
         }
       ]
     },
@@ -126,20 +274,92 @@
       ]
     },
     "cap11_r03": {
-      "texto": "[ESQUELETO DE RAMA] La otra madre la alcanza a tomar del brazo. El gato salta solo, sin que nadie se lo pida, y Coraline queda libre.",
+      "texto": "La otra madre la alcanza a tomar del brazo con sus dedos largos. «¿Adónde vas, tesoro?». En ese instante, el gato salta solo, sin que nadie se lo pida.",
+      "canonico": false,
       "diseno": "exploracion",
       "fondo": "puerta_pasillo",
-      "titulo_escena": "El gato salta solo",
+      "titulo_escena": "Tesoro",
       "pregunta": "¿QUÉ HACES?",
-      "canonico": false,
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Ayudar al gato",
           "destino": "cap11_m01",
           "canonica": true,
           "efectos": {
             "estadisticas": {
               "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Patear a la otra madre",
+          "destino": "cap11_r11",
+          "canonica": false
+        },
+        {
+          "texto": "Gritarle al gato",
+          "destino": "cap11_r12",
+          "canonica": false
+        }
+      ]
+    },
+    "cap11_r11": {
+      "texto": "Coraline patea con todas sus fuerzas. La otra madre ni se inmuta, pero el golpe hace que afloje los dedos un instante. Es suficiente: el gato está en el aire.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "puerta_pasillo",
+      "titulo_escena": "Un instante",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Sostener al gato",
+          "destino": "cap11_m01",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Aprovechar para huir",
+          "destino": "cap11_m01",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": -1
+            }
+          }
+        }
+      ]
+    },
+    "cap11_r12": {
+      "texto": "«¡Gato!», grita Coraline. El gato no necesita que le digan nada: ya está en el aire, con las uñas por delante, directo a la cara de la otra madre.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "puerta_pasillo",
+      "titulo_escena": "Uñas por delante",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Agarrarlo y apuntar bien",
+          "destino": "cap11_m01",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Agacharse",
+          "destino": "cap11_m01",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": -1
             }
           }
         }
@@ -212,18 +432,86 @@
       ]
     },
     "cap11_r04": {
-      "texto": "[ESQUELETO DE RAMA] El gato no necesita ayuda: pasa como rayo junto a ella. Coraline vuelve a correr con la bola de nieve apretada.",
+      "texto": "El gato no necesita ayuda: pasa como un rayo junto a ella. Detrás, la otra madre grita con una voz que ya no suena dulce. Coraline aprieta la bola de nieve y la llave.",
+      "canonico": false,
       "diseno": "exploracion",
       "fondo": "aranazo_huida",
       "titulo_escena": "Como un rayo",
       "pregunta": "¿QUÉ HACES?",
-      "canonico": false,
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Correr a la puerta",
           "destino": "cap11_m02",
           "canonica": true,
           "efectos": {
+            "agregar_objetos": [
+              "bola_de_cristal"
+            ]
+          }
+        },
+        {
+          "texto": "Voltear a ver a la otra madre",
+          "destino": "cap11_r13",
+          "canonica": false
+        }
+      ]
+    },
+    "cap11_r13": {
+      "texto": "La otra madre ya no se parece a su mamá: es altísima, flaca como un insecto, con el pelo moviéndose solo. Sus botones la buscan. Coraline nunca olvidará esa cara.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "aranazo_huida",
+      "titulo_escena": "Esa cara",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Correr a la puerta",
+          "destino": "cap11_m02",
+          "canonica": true,
+          "efectos": {
+            "agregar_objetos": [
+              "bola_de_cristal"
+            ]
+          }
+        },
+        {
+          "texto": "Gritarle que perdió",
+          "destino": "cap11_r14",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1
+            }
+          }
+        }
+      ]
+    },
+    "cap11_r14": {
+      "texto": "«¡Perdiste!», grita Coraline. La otra madre se lanza hacia ella con un chillido.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "aranazo_huida",
+      "titulo_escena": "Un chillido",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Correr",
+          "destino": "cap11_m02",
+          "canonica": true,
+          "efectos": {
+            "agregar_objetos": [
+              "bola_de_cristal"
+            ]
+          }
+        },
+        {
+          "texto": "Correr sin mirar atrás",
+          "destino": "cap11_m02",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            },
             "agregar_objetos": [
               "bola_de_cristal"
             ]
@@ -283,17 +571,107 @@
       ]
     },
     "cap11_r05": {
-      "texto": "[ESQUELETO DE RAMA] Algo pálido intenta colarse por la rendija. Coraline cierra de golpe y le echa llave.",
+      "texto": "Por la rendija, algo pálido intenta colarse: unos dedos largos, con uñas rojas. Las manos de los fantasmas empujan otra vez junto con ella.",
+      "canonico": false,
       "diseno": "exploracion",
       "fondo": "manos_fantasma",
-      "titulo_escena": "Algo pálido en la rendija",
+      "titulo_escena": "Uñas rojas",
       "pregunta": "¿QUÉ HACES?",
-      "canonico": false,
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Cerrar de golpe y echar llave",
           "destino": "cap12_n01",
           "canonica": true
+        },
+        {
+          "texto": "Darles las gracias a los fantasmas",
+          "destino": "cap11_r15",
+          "canonica": false
+        },
+        {
+          "texto": "Mirar por la piedra a través de la rendija",
+          "destino": "cap11_r17",
+          "canonica": false,
+          "requiere": {
+            "objetos": [
+              "piedra_con_agujero"
+            ]
+          }
+        }
+      ]
+    },
+    "cap11_r15": {
+      "texto": "«Gracias», susurra Coraline. Las manos heladas le aprietan los hombros un momento, como un abrazo, y se desvanecen. La puerta está cerrada. Algo, del otro lado, golpea una vez.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "manos_fantasma",
+      "titulo_escena": "Un abrazo helado",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Echar llave y guardarla",
+          "destino": "cap12_n01",
+          "canonica": true
+        },
+        {
+          "texto": "Pegar la oreja a la puerta",
+          "destino": "cap11_r16",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1
+            }
+          }
+        }
+      ]
+    },
+    "cap11_r16": {
+      "texto": "Del otro lado se oye un ruido pequeño, de muchos dedos rascando la madera. Luego, nada.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "manos_fantasma",
+      "titulo_escena": "Muchos dedos",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Echar llave",
+          "destino": "cap12_n01",
+          "canonica": true
+        },
+        {
+          "texto": "Echar llave dos veces",
+          "destino": "cap12_n01",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 1
+            }
+          }
+        }
+      ]
+    },
+    "cap11_r17": {
+      "texto": "Por la piedra, la mano que se cuela no es blanca: es gris y vieja, seca como una hoja. Detrás, en el pasillo, la otra madre ya no tiene cara: solo dos botones.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "manos_fantasma",
+      "titulo_escena": "Como es de verdad",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Cerrar de golpe",
+          "destino": "cap12_n01",
+          "canonica": true
+        },
+        {
+          "texto": "Cerrar y llorar de alivio",
+          "destino": "cap12_n01",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 1
+            }
+          }
         }
       ]
     }
