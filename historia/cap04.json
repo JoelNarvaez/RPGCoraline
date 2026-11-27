@@ -32,7 +32,7 @@
       "texto": "Coraline sigue de largo. Todo es igual que en su casa, pero más brillante, como recién pintado. El gato la sigue de lejos, saltando de muro en muro, como quien no quiere la cosa.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "exterior_gato",
+      "fondo": "jardin_pintado",
       "titulo_escena": "Un jardín recién pintado",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -67,7 +67,7 @@
       "texto": "Aquí las flores voltean a verla cuando pasa. Al fondo, el jardín se vuelve borroso, como un dibujo sin terminar. El gato está sentado justo en la orilla, esperándola.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "exterior_gato",
+      "fondo": "orilla_jardin",
       "titulo_escena": "Donde se acaba el jardín",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -97,7 +97,7 @@
       "texto": "De cerca, lo borroso es como niebla sin olor. Coraline mete la mano y no siente nada, ni frío ni calor: nada. La saca rápido. El gato la mira con algo parecido a la lástima.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "exterior_gato",
+      "fondo": "mano_nada",
       "titulo_escena": "Nada",
       "opciones": [
         {
@@ -116,7 +116,7 @@
       "texto": "El gato la esquiva sin esfuerzo y sube a lo alto del muro. Desde ahí la mira con desprecio. «Qué modales», dice. Coraline se queda con la boca abierta: aquí el gato habla.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "exterior_gato",
+      "fondo": "gato_modales",
       "titulo_escena": "Qué modales",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -171,7 +171,7 @@
       "texto": "El gato la mira con desprecio: los nombres son para la gente que no sabe quién es. Él sabe perfectamente quién es. Mueve la cola, molesto, y hace como que se va.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "gato_dialogo",
+      "fondo": "gato_nombres",
       "titulo_escena": "Los nombres",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -196,7 +196,7 @@
       "texto": "El gato se lame una pata antes de contestar. «Que a ella le gusta tener algo que querer», dice. «Algo que no sea ella. Y cuando se cansa de quererlo... bueno. Tú sabrás».",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "gato_dialogo",
+      "fondo": "gato_advertencia",
       "titulo_escena": "Algo que querer",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -221,7 +221,7 @@
       "texto": "«Yo no ayudo a nadie», dice el gato. «Yo hago lo que quiero». Pero cuando Coraline camina hacia el departamento de las vecinas, él va trotando a su lado.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "gato_dialogo",
+      "fondo": "camino_teatro",
       "titulo_escena": "Lo que quiere un gato",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -277,7 +277,7 @@
       "texto": "Coraline sube al escenario. Los perros gruñen al mismo tiempo, como un solo perro. Las actrices jóvenes se detienen a media frase y la miran sin parpadear, con una sonrisa pintada.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "teatro_vecinas",
+      "fondo": "escenario_coraline",
       "titulo_escena": "En el escenario",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -297,7 +297,7 @@
       "texto": "Silencio. Luego los perros aplauden con las patas, todos a la vez, y las actrices la toman de las manos para que siga en la obra. Sus manos están frías, como de porcelana.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "teatro_vecinas",
+      "fondo": "escenario_aplausos",
       "titulo_escena": "Aplausos de perro",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -322,7 +322,7 @@
       "texto": "Las actrices le dan una línea que decir, pero cuando Coraline abre la boca no se acuerda de nada. El público espera. Un perro tose. Las actrices sonríen sin moverse.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "teatro_vecinas",
+      "fondo": "escenario_sin_linea",
       "titulo_escena": "Sin línea",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -372,7 +372,7 @@
       "texto": "Coraline aplaude y aplaude. Le arden las manos y no puede parar: por un momento ya no sabe por qué lo hace. El perro de junto le sonríe y le ofrece otro chocolate.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "teatro_funcion",
+      "fondo": "butaca_aplausos",
       "titulo_escena": "Aplaudir",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -397,7 +397,7 @@
       "texto": "El chocolate sabe delicioso... y luego a nada, como si se deshiciera antes de tocarle la lengua. El perro la mira con atención, esperando algo.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "teatro_funcion",
+      "fondo": "chocolate_nada",
       "titulo_escena": "Chocolate de nada",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -417,7 +417,7 @@
       "texto": "El perro le explica, con voz de perro educado, que la función siempre es igual: el truco sale mal, todos aplauden y vuelve a empezar. Para siempre. Coraline se levanta y sale.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "teatro_funcion",
+      "fondo": "funcion_eterna",
       "titulo_escena": "Para siempre",
       "opciones": [
         {
@@ -431,7 +431,7 @@
       "texto": "No hay gatos en el teatro: solo perros, y todos la miran. Coraline entiende que ahí nadie está de su lado y sale por la puerta de atrás.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "teatro_funcion",
+      "fondo": "perros_miran",
       "titulo_escena": "Ningún gato",
       "opciones": [
         {
@@ -481,7 +481,7 @@
       "texto": "La otra madre sonríe: aquí el tiempo sobra. Deja la cajita con los botones abierta sobre la mesa y le acaricia el pelo. «Piénsalo mientras cenas».",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "otra_cocina",
+      "fondo": "cena_botones",
       "imagen": "cocina.jpg",
       "titulo_escena": "Tiempo de sobra",
       "pregunta": "¿QUÉ HACES?",
@@ -512,7 +512,7 @@
       "texto": "La aguja es larga, plateada y muy afilada. Al tocarla, Coraline siente un pinchazo... aunque la aguja ni siquiera le rozó el dedo. La otra madre se ríe bajito.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "cocina_propuesta",
+      "fondo": "aguja_cerca",
       "imagen": "cocina.jpg",
       "titulo_escena": "La aguja",
       "pregunta": "¿QUÉ HACES?",
@@ -538,7 +538,7 @@
       "texto": "Coraline la esconde... pero al meter la mano al bolsillo, la aguja ya no está. Sobre la mesa, la cajita vuelve a estar completa. La otra madre ni siquiera se movió.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "cocina_propuesta",
+      "fondo": "cajita_completa",
       "imagen": "cocina.jpg",
       "titulo_escena": "De vuelta en su lugar",
       "pregunta": "¿QUÉ HACES?",
@@ -565,7 +565,7 @@
       "texto": "«Es mi casa», dice la otra madre. «Aquí todo vuelve a donde debe estar. Tú también». Coraline no espera a oír más y corre hacia el pasillo.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "cocina_propuesta",
+      "fondo": "cocina_todo_vuelve",
       "imagen": "cocina.jpg",
       "titulo_escena": "Todo vuelve",
       "opciones": [
@@ -586,7 +586,7 @@
       "texto": "«¿Doler?», repite la otra madre, como si nunca hubiera oído la palabra. «Ni un poquito. Y después ya nunca nada te va a doler». Le acerca la cajita un poco más.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "cocina_propuesta",
+      "fondo": "cajita_acerca",
       "imagen": "cocina.jpg",
       "titulo_escena": "¿Duele?",
       "pregunta": "¿QUÉ HACES?",
@@ -671,7 +671,7 @@
       "texto": "Detrás de la puerta solo hay ladrillos rojos. Pero Coraline jura que, un segundo antes, algo pálido se asomaba entre ellos. La llave negra le pesa en la mano.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "salon_regreso",
+      "fondo": "ladrillos_palido",
       "titulo_escena": "Mirar atrás",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -701,7 +701,7 @@
       "texto": "Los ladrillos están fríos y secos, como siempre. Pero en uno hay una marca nueva: cuatro rayitas, como de unas uñas largas. Coraline cierra con llave y se aleja de la puerta.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "salon_regreso",
+      "fondo": "rayitas_ladrillo",
       "titulo_escena": "Cuatro rayitas",
       "opciones": [
         {
@@ -715,7 +715,7 @@
       "texto": "Coraline recorre el departamento llamando a sus papás. Nadie contesta. En la cocina, la taza de café de su mamá sigue a la mitad, fría. Vuelve al salón y cierra con llave.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "salon_regreso",
+      "fondo": "taza_fria",
       "titulo_escena": "Nadie contesta",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -740,7 +740,7 @@
       "texto": "La computadora sigue prendida, con un documento a medio escribir. La última línea dice: «Coraline, ¿ya viste dónde...». Y nada más. Coraline se queda mirando el cursor que parpadea.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "salon_regreso",
+      "fondo": "computadora_papa",
       "titulo_escena": "Una frase a medias",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [

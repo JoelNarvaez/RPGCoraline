@@ -85,6 +85,102 @@ Igual que el capítulo 5: diseño `exploracion` y un fondo en pixel art de `inte
 
 En `personajes.py` se agregaron la pose `"escarabajo"` de la otra madre (con `mano_escarabajo`) y la pose `"quieto"` del otro padre; las poses que ya existían no cambiaron.
 
+## Escenas de las ramas de los capítulos 4, 5 y 6
+
+Antes, las ramas de estos capítulos repetían el fondo de su escena canónica (por ejemplo, las cuatro ramas del jardín usaban `exterior_gato`). Ahora cada rama tiene su propia puesta en escena. Cuando la rama pasa en el mismo lugar que la canónica, se reutiliza ese cuarto con otra composición (otra luz, otras posiciones, un acercamiento o un detalle nuevo); cuando pasa en otro lugar, el fondo es nuevo. Todos usan el diseño `exploracion` y los personajes de `personajes.py`, igual que los capítulos 1 al 6. En los JSON solo cambió el campo `"fondo"` de esas ramas: los textos, opciones, destinos, `diseno` y `espejo` siguen igual. `cap05_r01` (`jardin_noche`) y `cap05_r02` (`te_actrices`) ya tenían un fondo que les corresponde y se quedaron así.
+
+Partes compartidas (nuevas, no cambian nada de lo que ya existía):
+
+| Archivo | Qué tiene |
+|---|---|
+| `detalles_ramas.py` | Globos de diálogo y de pensamiento, letras de pixel de 3 × 5, marcas (enojo, sorpresa, gotita, aplausos, ondas, corazón), acercamientos (`camara`, `acercar`), desenfoque, `luz()` (la de `pintura.brillo` guardada para lo que se mueve), Coraline en bata y la silueta punteada del gato |
+| `teatro_ramas.py` | Los perros del teatro (todos juntos, con ojos que brillan o volteados) y Coraline sentada en una butaca |
+| `mundo_blanco.py` | El cielo, el pasto, la blancura y la casa rosa completa para las ramas del fin del mundo |
+| `estudio_ramas.py` | El estudio del otro padre armado para sus ramas |
+
+Las ramas del fin del mundo y del estudio usan `"espejo": true` (como `cap06_n02` y `cap06_n03`): se dibujan con la acción a la derecha y no llevan letras, porque se voltean.
+
+### Capítulo 4
+
+| Nodo | Fondo | Qué se ve |
+|---|---|---|
+| `cap04_r01` | `jardin_pintado` | La casa de `exterior_gato` más brillante, como recién pintada; Coraline sigue de largo y el gato brinca por el muro |
+| `cap04_r07` | `orilla_jardin` | Flores con ojitos que voltean a verla; al fondo el jardín se desenfoca como dibujo sin terminar y el gato espera en la orilla |
+| `cap04_r09` | `mano_nada` | Acercamiento: la mano de Coraline entra a lo borroso y se deshace; el gato la mira con lástima |
+| `cap04_r08` | `gato_modales` | El gato en un pilar alto del muro dice «¡QUÉ MODALES!»; Coraline abajo, con la boca abierta |
+| `cap04_r02` | `gato_nombres` | El gato le da la espalda y se aleja por el muro; nube con una etiqueta de nombre tachada |
+| `cap04_r10` | `gato_advertencia` | La noche se enfría; el gato se lame la pata y en su nube la otra madre abraza un corazón que se parte |
+| `cap04_r11` | `camino_teatro` | La entrada del departamento de las vecinas con su marquesina SPINK Y FORCIBLE; el gato trota junto a Coraline |
+| `cap04_r03` | `escenario_coraline` | Coraline sola bajo un reflector en el escenario; los perros gruñen al mismo tiempo, con ojos rojos |
+| `cap04_r12` | `escenario_aplausos` | Las actrices la toman de las manos de porcelana; los perros aplauden |
+| `cap04_r13` | `escenario_sin_linea` | Sala a oscuras, globo vacío con un cursor, un perro tose «COF» |
+| `cap04_r04` | `butaca_aplausos` | Acercamiento a las butacas: Coraline aplaude sin parar y el perro de junto le ofrece chocolates |
+| `cap04_r14` | `chocolate_nada` | Más cerca: el chocolate se deshace en motitas; el perro espera |
+| `cap04_r15` | `funcion_eterna` | Una flecha gira sin fin alrededor del escenario; el perro dice PARA SIEMPRE y Coraline va hacia la SALIDA |
+| `cap04_r16` | `perros_miran` | Todos los perros voltean hacia la puerta de atrás; en una butaca, la silueta punteada del gato que no está |
+| `cap04_r05` | `cena_botones` | La otra madre le acaricia el pelo; en la mesa, la cena y la cajita de botones abierta |
+| `cap04_r17` | `aguja_cerca` | De cerca: la mano de Coraline con la aguja, el «pinchazo» y la cajita sobre el mantel |
+| `cap04_r19` | `cajita_completa` | La mano sale vacía del bolsillo; la cajita vuelve a estar completa y brilla |
+| `cap04_r23` | `cocina_todo_vuelve` | La cocina roja, la sombra enorme de la otra madre en la pared, «TÚ TAMBIÉN» y Coraline corriendo |
+| `cap04_r18` | `cajita_acerca` | La cara de la otra madre de cerca, «¿DOLER?», y la cajita que se acerca a la pantalla |
+| `cap04_r06` | `ladrillos_palido` | El salón de verdad de noche; detrás de la puerta, ladrillos y unos dedos pálidos que se asoman |
+| `cap04_r20` | `rayitas_ladrillo` | De cerca: cuatro rayitas en un ladrillo y la mano con la llave negra |
+| `cap04_r21` | `taza_fria` | La cocina de verdad al anochecer; la taza de café fría y Coraline llamando «¿MAMÁ?» «¿PAPÁ?» |
+| `cap04_r22` | `computadora_papa` | La computadora del papá con «CORALINE, ¿YA VISTE DÓNDE...» y el cursor parpadeando |
+
+### Capítulo 5
+
+| Nodo | Fondo | Qué se ve |
+|---|---|---|
+| `cap05_r07` | `pozo_noche` | El prado de `jardin_pozo` de noche, el pozo negrísimo y una lechuza que ulula |
+| `cap05_r22` | `pozo_sin_eco` | El pozo visto desde arriba; los nombres MAMÁ y PAPÁ bajan, se encogen y no regresan |
+| `cap05_r08` | `spink_bata` | La señorita Spink en bata y gorro de dormir; detrás, los perros gruñen |
+| `cap05_r09` | `spink_bostezo` | Spink bosteza con la mano en la perilla y se imagina a los papás en el cine |
+| `cap05_r23` | `galleta_escalera` | La puerta cerrada con naricitas de perro abajo; Coraline sube sola con la galleta dura |
+| `cap05_r10` | `lectura_recorte` | Coraline lee el recorte en voz alta; las vecinas aplauden y lloran |
+| `cap05_r12` | `segunda_taza` | Coraline deja la taza y se va; las vecinas siguen platicando entre ellas |
+| `cap05_r11` | `te_advertencia` | La lámpara titubea, Spink advierte el peligro y Forcible sirve más té |
+| `cap05_r13` | `taza_volteada` | Forcible, pálida, con la taza boca abajo (en un círculo de acercamiento) y palmaditas en la mano |
+| `cap05_r03` | `escoba_gato` | Coraline con la escoba; las huellitas del gato que volvió al espejo |
+| `cap05_r14` | `gato_mira_espejo` | El gato grande voltea al espejo y luego a Coraline |
+| `cap05_r15` | `espejo_sabana` | El espejo tapado con una sábana; «TOC» desde adentro |
+| `cap05_r24` | `sabana_jalon` | La sábana cae y en el vidrio aparece «CORALINE...» |
+| `cap05_r04` | `reflejo_coraline` | El espejo de cerca: solo su reflejo, despeinada y con los ojos rojos; nudillos rojos |
+| `cap05_r16` | `vaho_espejo` | «VOY POR USTEDES» escrito en el vaho, que se borra letra por letra |
+| `cap05_r25` | `corazon_vaho` | Un corazoncito se dibuja en el vaho y se borra |
+| `cap05_r17` | `abrigo_bolsa` | El abrigo del papá en el perchero y la bolsa de la mamá en una silla |
+| `cap05_r18` | `lista_super` | La lista con la letra de la mamá: LECHE, PAN, GUANTES VERDES |
+| `cap05_r05` | `madre_burla` | La otra madre se ríe tapándose la boca; en su nube, los papás se van con maletas |
+| `cap05_r19` | `puerta_cuarto_sola` | La sonrisa enorme de la otra madre y la puerta del otro cuarto que se abre sola |
+| `cap05_r21` | `encerrada_cuarto` | El otro cuarto de noche, Coraline tapada en la cama y el «CLIC» de la llave |
+| `cap05_r20` | `gato_sombra` | Sobre un ropero, solo los ojos del gato que dicen que no; nube: juegos sí, gritos no |
+
+### Capítulo 6
+
+| Nodo | Fondo | Qué se ve |
+|---|---|---|
+| `cap06_r01` | `bata_piedra` | El cuarto de mañana; Coraline con su bata verde y la piedra en la mano |
+| `cap06_r06` | `armario_piedra` | La ropa nueva vista por la piedra: trapos grises con agujeros |
+| `cap06_r08` | `cajita_baul` | El baúl visto por la piedra: juguetes grises y una cajita con candadito |
+| `cap06_r07` | `desayuno_una` | La otra cocina vacía con el desayuno servido para una y el jugo helado |
+| `cap06_r09` | `plato_limpio` | El plato demasiado limpio y la cara de Coraline con un sabor raro |
+| `cap06_r02` | `gato_se_borra` | El gato camina solo hacia la blancura y se borra |
+| `cap06_r10` | `gato_vuelta` | Una isla de mundo con la casa; el gato se asoma por la otra esquina |
+| `cap06_r11` | `gato_lamiendo` | El gato se lame la pata; en su nube, la puerta cerrada con un botón |
+| `cap06_r23` | `regreso_casa_gato` | Coraline y el gato regresan juntos hacia la casa |
+| `cap06_r03` | `padre_llora` | El otro padre se tapa la cara; sus botones brillan como lágrimas |
+| `cap06_r12` | `padre_disco` | Su voz como disco rayado; luego un ojo cerrado y una flecha al rincón |
+| `cap06_r14` | `padre_sin_cuerda` | El otro padre gris, con una llave de cuerda que se detiene |
+| `cap06_r13` | `padre_hecho` | Costuras en el otro padre; en su nube, una aguja lo cose |
+| `cap06_r04` | `escondidas` | Coraline detrás de un sillón; la otra madre cuenta 8, 9, 10 justo detrás de ella |
+| `cap06_r15` | `madre_juegos` | Los juegos giran alrededor de la otra madre, con una coronita |
+| `cap06_r16` | `adivinanzas` | La otra madre contesta antes de que Coraline termine; venita de enojo |
+| `cap06_r17` | `pared_lisa` | Pared lisa donde estaba la puerta; «¡DIEZ!» y una sombra larga |
+| `cap06_r05` | `dedos_largos` | Los dedos largos agarran la manga; en un círculo, la patita de escarabajo |
+| `cap06_r18` | `mordida_cera` | Coraline muerde la mano, que suelta polvito |
+| `cap06_r19` | `llamar_gato` | Coraline grita al gato; solo está su silueta punteada |
+| `cap06_r20` | `espejo_puerta` | El espejo abierto como puerta, el hueco húmedo y la mano en la espalda |
+
 ## Escenas del capítulo 7
 
 Todo pasa en el hueco detrás del espejo. `hueco_espejo.py` tiene las partes que comparten las cinco escenas: el hueco (`dibujar_hueco`) y los tres niños fantasma (`dibujar_fantasma`: `"capa"`, `"cofia"` y `"pequeno"`). Cada rama usa el fondo de su escena canónica.

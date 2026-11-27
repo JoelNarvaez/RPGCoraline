@@ -130,6 +130,78 @@ from interfaz.fondos import mano_cae
 from interfaz.fondos import pozo_tablas
 from interfaz.fondos import invitacion_circo
 
+# CAPITULO 4: RAMAS
+from interfaz.fondos import jardin_pintado
+from interfaz.fondos import orilla_jardin
+from interfaz.fondos import mano_nada
+from interfaz.fondos import gato_modales
+from interfaz.fondos import gato_nombres
+from interfaz.fondos import gato_advertencia
+from interfaz.fondos import camino_teatro
+from interfaz.fondos import escenario_coraline
+from interfaz.fondos import escenario_aplausos
+from interfaz.fondos import escenario_sin_linea
+from interfaz.fondos import butaca_aplausos
+from interfaz.fondos import chocolate_nada
+from interfaz.fondos import funcion_eterna
+from interfaz.fondos import perros_miran
+from interfaz.fondos import cena_botones
+from interfaz.fondos import aguja_cerca
+from interfaz.fondos import cajita_completa
+from interfaz.fondos import cocina_todo_vuelve
+from interfaz.fondos import cajita_acerca
+from interfaz.fondos import ladrillos_palido
+from interfaz.fondos import rayitas_ladrillo
+from interfaz.fondos import taza_fria
+from interfaz.fondos import computadora_papa
+
+# CAPITULO 5: RAMAS
+from interfaz.fondos import pozo_noche
+from interfaz.fondos import pozo_sin_eco
+from interfaz.fondos import spink_bata
+from interfaz.fondos import spink_bostezo
+from interfaz.fondos import galleta_escalera
+from interfaz.fondos import lectura_recorte
+from interfaz.fondos import segunda_taza
+from interfaz.fondos import te_advertencia
+from interfaz.fondos import taza_volteada
+from interfaz.fondos import escoba_gato
+from interfaz.fondos import gato_mira_espejo
+from interfaz.fondos import espejo_sabana
+from interfaz.fondos import sabana_jalon
+from interfaz.fondos import reflejo_coraline
+from interfaz.fondos import vaho_espejo
+from interfaz.fondos import corazon_vaho
+from interfaz.fondos import abrigo_bolsa
+from interfaz.fondos import lista_super
+from interfaz.fondos import madre_burla
+from interfaz.fondos import puerta_cuarto_sola
+from interfaz.fondos import encerrada_cuarto
+from interfaz.fondos import gato_sombra
+
+# CAPITULO 6: RAMAS
+from interfaz.fondos import bata_piedra
+from interfaz.fondos import armario_piedra
+from interfaz.fondos import cajita_baul
+from interfaz.fondos import desayuno_una
+from interfaz.fondos import plato_limpio
+from interfaz.fondos import gato_se_borra
+from interfaz.fondos import gato_vuelta
+from interfaz.fondos import gato_lamiendo
+from interfaz.fondos import regreso_casa_gato
+from interfaz.fondos import padre_llora
+from interfaz.fondos import padre_disco
+from interfaz.fondos import padre_sin_cuerda
+from interfaz.fondos import padre_hecho
+from interfaz.fondos import escondidas
+from interfaz.fondos import madre_juegos
+from interfaz.fondos import adivinanzas
+from interfaz.fondos import pared_lisa
+from interfaz.fondos import dedos_largos
+from interfaz.fondos import mordida_cera
+from interfaz.fondos import llamar_gato
+from interfaz.fondos import espejo_puerta
+
 FONDOS = {
     "estudio_lluvioso": estudio_lluvioso,
     "salon_puerta": salon_puerta,
@@ -249,4 +321,76 @@ FONDOS = {
     "mano_cae": mano_cae,
     "pozo_tablas": pozo_tablas,
     "invitacion_circo": invitacion_circo,
+
+    # CAPITULO 4: RAMAS
+    "jardin_pintado": jardin_pintado,
+    "orilla_jardin": orilla_jardin,
+    "mano_nada": mano_nada,
+    "gato_modales": gato_modales,
+    "gato_nombres": gato_nombres,
+    "gato_advertencia": gato_advertencia,
+    "camino_teatro": camino_teatro,
+    "escenario_coraline": escenario_coraline,
+    "escenario_aplausos": escenario_aplausos,
+    "escenario_sin_linea": escenario_sin_linea,
+    "butaca_aplausos": butaca_aplausos,
+    "chocolate_nada": chocolate_nada,
+    "funcion_eterna": funcion_eterna,
+    "perros_miran": perros_miran,
+    "cena_botones": cena_botones,
+    "aguja_cerca": aguja_cerca,
+    "cajita_completa": cajita_completa,
+    "cocina_todo_vuelve": cocina_todo_vuelve,
+    "cajita_acerca": cajita_acerca,
+    "ladrillos_palido": ladrillos_palido,
+    "rayitas_ladrillo": rayitas_ladrillo,
+    "taza_fria": taza_fria,
+    "computadora_papa": computadora_papa,
+
+    # CAPITULO 5: RAMAS
+    "pozo_noche": pozo_noche,
+    "pozo_sin_eco": pozo_sin_eco,
+    "spink_bata": spink_bata,
+    "spink_bostezo": spink_bostezo,
+    "galleta_escalera": galleta_escalera,
+    "lectura_recorte": lectura_recorte,
+    "segunda_taza": segunda_taza,
+    "te_advertencia": te_advertencia,
+    "taza_volteada": taza_volteada,
+    "escoba_gato": escoba_gato,
+    "gato_mira_espejo": gato_mira_espejo,
+    "espejo_sabana": espejo_sabana,
+    "sabana_jalon": sabana_jalon,
+    "reflejo_coraline": reflejo_coraline,
+    "vaho_espejo": vaho_espejo,
+    "corazon_vaho": corazon_vaho,
+    "abrigo_bolsa": abrigo_bolsa,
+    "lista_super": lista_super,
+    "madre_burla": madre_burla,
+    "puerta_cuarto_sola": puerta_cuarto_sola,
+    "encerrada_cuarto": encerrada_cuarto,
+    "gato_sombra": gato_sombra,
+
+    # CAPITULO 6: RAMAS
+    "bata_piedra": bata_piedra,
+    "armario_piedra": armario_piedra,
+    "cajita_baul": cajita_baul,
+    "desayuno_una": desayuno_una,
+    "plato_limpio": plato_limpio,
+    "gato_se_borra": gato_se_borra,
+    "gato_vuelta": gato_vuelta,
+    "gato_lamiendo": gato_lamiendo,
+    "regreso_casa_gato": regreso_casa_gato,
+    "padre_llora": padre_llora,
+    "padre_disco": padre_disco,
+    "padre_sin_cuerda": padre_sin_cuerda,
+    "padre_hecho": padre_hecho,
+    "escondidas": escondidas,
+    "madre_juegos": madre_juegos,
+    "adivinanzas": adivinanzas,
+    "pared_lisa": pared_lisa,
+    "dedos_largos": dedos_largos,
+    "mordida_cera": mordida_cera,
+    "llamar_gato": llamar_gato,
+    "espejo_puerta": espejo_puerta,
 }
