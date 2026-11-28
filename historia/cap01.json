@@ -60,7 +60,7 @@
       "texto": "La señorita Spink abre la puerta rodeada de perros escoceses viejos. Detrás aparece la señorita Forcible, que la saluda como Caroline. Le cuentan que hace muchos años fueron actrices famosas y le ofrecen un caramelo duro que sabe un poco a polvo.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "te_actrices",
+      "fondo": "caramelo_polvo",
       "titulo_escena": "Las vecinas de abajo",
       "pregunta": "¿QUÉ LES DICES?",
       "opciones": [
@@ -85,7 +85,7 @@
       "texto": "Las dos asienten muy amables y le dicen que es un nombre precioso. Le platican de sus perros, de sus obras y de sus admiradores. Al despedirse en la puerta, le dicen a coro: «¡Adiós, Caroline!». Coraline sale al jardín resoplando.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "te_actrices",
+      "fondo": "adios_caroline",
       "titulo_escena": "Coraline, no Caroline",
       "opciones": [
         {
@@ -131,7 +131,7 @@
       "canonico": false,
       "imagen": "casa.jpg",
       "diseno": "exploracion",
-      "fondo": "tele_mama",
+      "fondo": "nadie_tiempo",
       "titulo_escena": "Nadie tiene tiempo",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -187,6 +187,7 @@
       "diseno": "exploracion",
       "mostrar_personaje": false,
       "imagen": "jardin_pozo.jpg",
+      "fondo": "fondo_pozo",
       "titulo_escena": "El fondo del pozo",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -263,7 +264,7 @@
       "texto": "El anciano de arriba le explica, muy serio, que está entrenando un circo de ratones saltarines. Todavía no están listos para el público: tocan mal la trompeta y se pelean por el queso. Algún día, promete, darán una gran función.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "atico_ratones",
+      "fondo": "circo_ratones",
       "titulo_escena": "El circo de ratones",
       "pregunta": "¿QUÉ LE PIDES?",
       "opciones": [
@@ -308,7 +309,7 @@
       "texto": "Coraline pega la oreja a la madera. Por un momento le parece que, entre los chillidos, alguien susurra su nombre. Se aparta de golpe. Seguro lo imaginó. Por la ventana de la escalera ve caer las primeras gotas de lluvia y baja corriendo.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "puerta_atico",
+      "fondo": "susurro_nombre",
       "titulo_escena": "Un susurro",
       "opciones": [
         {
@@ -343,7 +344,7 @@
       "texto": "Su papá ni siquiera voltea. Le dice que tiene que entregar un trabajo hoy y que, si lo interrumpe, cenarán a medianoche. Su mamá teclea en el otro cuarto. Afuera la lluvia golpea la ventana sin parar.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "estudio_lluvioso",
+      "fondo": "papa_ocupado",
       "imagen": "salon.jpg",
       "titulo_escena": "Papá está ocupado",
       "pregunta": "¿QUÉ HACES?",
@@ -369,7 +370,7 @@
       "texto": "Coraline se sienta junto al escritorio y lo mira fijamente. Su papá escribe un renglón, lo borra y lo vuelve a escribir. Al final le pregunta si quiere ayudarle a probar una receta nueva para la cena. Coraline conoce sus recetas.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "estudio_lluvioso",
+      "fondo": "un_renglon",
       "imagen": "salon.jpg",
       "titulo_escena": "Un renglón más",
       "pregunta": "¿QUÉ HACES?",
@@ -390,7 +391,7 @@
       "texto": "Su papá busca el ratón por todo el escritorio hasta que ve a Coraline aguantándose la risa. En lugar de enojarse, le da una libreta y un lápiz: «Trato hecho. Tú cuentas puertas y yo termino esto. Luego tú eliges la cena».",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "estudio_lluvioso",
+      "fondo": "trato_hecho",
       "imagen": "salon.jpg",
       "titulo_escena": "Trato hecho",
       "opciones": [
@@ -427,7 +428,7 @@
       "canonico": false,
       "imagen": "salon.jpg",
       "diseno": "exploracion",
-      "fondo": "mama_papeles",
+      "fondo": "dibujo_casa",
       "titulo_escena": "Un dibujo",
       "opciones": [
         {
@@ -493,7 +494,7 @@
       "texto": "Coraline acerca una silla a la puerta de la cocina y se para de puntitas. La llave negra está allá arriba, entre el polvo, a unos centímetros de sus dedos. Desde el estudio se oye a su mamá hablando por teléfono.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "cocina_sola",
+      "fondo": "de_puntitas",
       "imagen": "salon.jpg",
       "titulo_escena": "La llave en el marco",
       "pregunta": "¿CÓMO LA ALCANZAS?",
@@ -540,7 +541,7 @@
       "texto": "La cerradura cruje y la puerta se abre. Detrás solo hay una pared de ladrillos rojos. Su mamá aparece con los brazos cruzados: cuando dividieron la casa, taparon el paso al departamento vacío. Le quita la llave y la vuelve a subir al marco.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "salon_ladrillos",
+      "fondo": "una_pared",
       "imagen": "salon.jpg",
       "titulo_escena": "Una pared",
       "pregunta": "¿QUÉ HACES?",
@@ -613,7 +614,7 @@
       "texto": "Coraline pega un ojo a la rendija. Solo ve negro. Pero por un segundo le llega un olor a pollo asado y pan recién horneado que no viene de su cocina. Su mamá cierra la puerta y le dice que ya es hora de cenar.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "salon_ladrillos",
+      "fondo": "olor_dulce",
       "imagen": "salon.jpg",
       "titulo_escena": "Un olor dulce",
       "opciones": [
@@ -628,7 +629,7 @@
       "texto": "Su mamá le dice que es el otro departamento, el que está en venta y nadie ha querido comprar. Está vacío desde hace años. «No hay nada ni nadie ahí», le asegura, y cierra con llave. Coraline no se queda muy convencida.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "salon_ladrillos",
+      "fondo": "departamento_vacio",
       "imagen": "salon.jpg",
       "titulo_escena": "El departamento vacío",
       "pregunta": "¿QUÉ LE PREGUNTAS?",
@@ -649,7 +650,7 @@
       "texto": "Su mamá no lo sabe. Una vez oyó a las vecinas hablar de alguien que vivió en la casa hace mucho, mucho tiempo, antes que todos ellos. Luego cambia de tema: hoy cocina su papá, así que más vale ir preparando el estómago.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "salon_ladrillos",
+      "fondo": "hace_mucho",
       "imagen": "salon.jpg",
       "titulo_escena": "Hace mucho tiempo",
       "opciones": [
@@ -696,7 +697,7 @@
       "texto": "Coraline camina descalza por el pasillo. El salón está en penumbra y la puerta tallada sigue cerrada. Entonces algo pequeño y oscuro se escurre por la alfombra y se mete bajo el sillón. Coraline contiene la respiración.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "pasillo_noche",
+      "fondo": "algo_escurre",
       "imagen": "noche.jpg",
       "titulo_escena": "En la oscuridad",
       "pregunta": "¿QUÉ HACES?",

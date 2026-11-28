@@ -202,6 +202,153 @@ from interfaz.fondos import mordida_cera
 from interfaz.fondos import llamar_gato
 from interfaz.fondos import espejo_puerta
 
+# CAPITULO 7: RAMAS
+from interfaz.fondos import hueco_bolita
+from interfaz.fondos import golpes_vidrio
+from interfaz.fondos import cansada_vidrio
+from interfaz.fondos import mano_helada
+from interfaz.fondos import risa_fantasma
+from interfaz.fondos import silencio_fantasmas
+from interfaz.fondos import pequeno_timido
+from interfaz.fondos import cuanto_tiempo
+from interfaz.fondos import nadie_escapa
+from interfaz.fondos import casas_antiguas
+from interfaz.fondos import cuento_casa
+from interfaz.fondos import borrandose
+from interfaz.fondos import llanto_rodillas
+from interfaz.fondos import consuelo_fantasmas
+from interfaz.fondos import tres_consejos
+from interfaz.fondos import piedra_tibia
+from interfaz.fondos import ninos_de_verdad
+from interfaz.fondos import buenas_noches_fantasmas
+
+# CAPITULO 8: RAMAS
+from interfaz.fondos import desayuno_callada
+from interfaz.fondos import que_ninas
+from interfaz.fondos import ingratos
+from interfaz.fondos import para_no_perderlos
+from interfaz.fondos import que_generosa
+from interfaz.fondos import jura_mano
+from interfaz.fondos import dedos_prisa
+from interfaz.fondos import hasta_que_se_aburra
+from interfaz.fondos import cocina_gris
+from interfaz.fondos import refri_escarabajos
+from interfaz.fondos import mesa_polvo
+from interfaz.fondos import algo_mojado
+from interfaz.fondos import dos_voces
+from interfaz.fondos import toma_y_vete
+from interfaz.fondos import linterna_suelo
+from interfaz.fondos import brazo_pegajoso
+from interfaz.fondos import ojos_de_perro
+
+# CAPITULO 9: RAMAS
+from interfaz.fondos import flores_papel
+from interfaz.fondos import buscar_no_encontrar
+from interfaz.fondos import tierra_mentiras
+from interfaz.fondos import hueco_respira
+from interfaz.fondos import cuarto_vacio
+from interfaz.fondos import bano_sin_reflejo
+from interfaz.fondos import llamar_papas
+from interfaz.fondos import tercer_escalon
+from interfaz.fondos import todavia
+from interfaz.fondos import nadie_mira
+from interfaz.fondos import con_las_ratas
+from interfaz.fondos import corre_coraline
+from interfaz.fondos import tu_eres_real
+from interfaz.fondos import arbol_papel
+from interfaz.fondos import canicas_color
+from interfaz.fondos import sin_gato
+from interfaz.fondos import sin_eco
+
+# CAPITULO 10: RAMAS
+from interfaz.fondos import mundos_nuevos
+from interfaz.fondos import muchas_bocas
+from interfaz.fondos import cien_risitas
+from interfaz.fondos import cancion_orejas
+from interfaz.fondos import pan_rata
+from interfaz.fondos import somos_sus_ojos
+from interfaz.fondos import vas_a_perder
+from interfaz.fondos import tengo_amigos
+from interfaz.fondos import estrella_garras
+from interfaz.fondos import la_favorita
+from interfaz.fondos import tos_impaciente
+from interfaz.fondos import me_lo_como
+from interfaz.fondos import ni_la_tierra
+from interfaz.fondos import gato_ofendido
+from interfaz.fondos import invitacion_gato
+from interfaz.fondos import sin_plan
+from interfaz.fondos import a_veces
+
+# CAPITULO 1: UNA ESCENA PARA CADA RAMA
+from interfaz.fondos import fondo_pozo
+from interfaz.fondos import circo_ratones
+from interfaz.fondos import papa_ocupado
+from interfaz.fondos import de_puntitas
+from interfaz.fondos import algo_escurre
+from interfaz.fondos import caramelo_polvo
+from interfaz.fondos import nadie_tiempo
+from interfaz.fondos import susurro_nombre
+from interfaz.fondos import un_renglon
+from interfaz.fondos import trato_hecho
+from interfaz.fondos import dibujo_casa
+from interfaz.fondos import una_pared
+from interfaz.fondos import olor_dulce
+from interfaz.fondos import departamento_vacio
+from interfaz.fondos import hace_mucho
+from interfaz.fondos import adios_caroline
+
+# CAPITULO 2: UNA ESCENA PARA CADA RAMA
+from interfaz.fondos import arboles_borrados
+from interfaz.fondos import no_cruces
+from interfaz.fondos import mirada_lastima
+from interfaz.fondos import vecinas_exageran
+from interfaz.fondos import gato_cruza
+from interfaz.fondos import gato_bosteza
+from interfaz.fondos import flores_escenario
+from interfaz.fondos import perros_teatro
+from interfaz.fondos import ratones_saben
+from interfaz.fondos import la_puerta_ladrillos
+from interfaz.fondos import una_mano
+from interfaz.fondos import cuidado_raton
+from interfaz.fondos import ladrido_nariz
+from interfaz.fondos import pobrecita
+from interfaz.fondos import spink_sube
+from interfaz.fondos import hojas_no_mienten
+from interfaz.fondos import por_si_acaso
+from interfaz.fondos import jirafa_o_botones
+from interfaz.fondos import piedra_coqueta
+from interfaz.fondos import a_veces_si
+from interfaz.fondos import solo_esa
+from interfaz.fondos import papa_cocina
+from interfaz.fondos import mama_piedra
+from interfaz.fondos import mama_de_verdad
+
+# CAPITULO 3: UNA ESCENA PARA CADA RAMA
+from interfaz.fondos import guantes_caros
+from interfaz.fondos import zapping
+from interfaz.fondos import llave_helada
+from interfaz.fondos import pasillo_largo
+from interfaz.fondos import mas_postre
+from interfaz.fondos import detalles_otros
+from interfaz.fondos import trato_guantes
+from interfaz.fondos import guantes_escondidos
+from interfaz.fondos import chocolate_caliente
+from interfaz.fondos import camion_gris
+from interfaz.fondos import nota_puerta
+from interfaz.fondos import jardineria
+from interfaz.fondos import ensayo_conteo
+from interfaz.fondos import cuchara_olla
+from interfaz.fondos import olor_pollo
+from interfaz.fondos import pan_carton
+from interfaz.fondos import treinta_pasos
+from interfaz.fondos import llave_tiembla
+from interfaz.fondos import escondidas_armario
+from interfaz.fondos import quien_mas
+from interfaz.fondos import yo_soy_la_otra
+from interfaz.fondos import rata_postre
+from interfaz.fondos import nada_que_duela
+from interfaz.fondos import sonrisa_estirada
+
 FONDOS = {
     "estudio_lluvioso": estudio_lluvioso,
     "salon_puerta": salon_puerta,
@@ -393,4 +540,137 @@ FONDOS = {
     "mordida_cera": mordida_cera,
     "llamar_gato": llamar_gato,
     "espejo_puerta": espejo_puerta,
+    "hueco_bolita": hueco_bolita,
+    "golpes_vidrio": golpes_vidrio,
+    "cansada_vidrio": cansada_vidrio,
+    "mano_helada": mano_helada,
+    "risa_fantasma": risa_fantasma,
+    "silencio_fantasmas": silencio_fantasmas,
+    "pequeno_timido": pequeno_timido,
+    "cuanto_tiempo": cuanto_tiempo,
+    "nadie_escapa": nadie_escapa,
+    "casas_antiguas": casas_antiguas,
+    "cuento_casa": cuento_casa,
+    "borrandose": borrandose,
+    "llanto_rodillas": llanto_rodillas,
+    "consuelo_fantasmas": consuelo_fantasmas,
+    "tres_consejos": tres_consejos,
+    "piedra_tibia": piedra_tibia,
+    "ninos_de_verdad": ninos_de_verdad,
+    "buenas_noches_fantasmas": buenas_noches_fantasmas,
+    "desayuno_callada": desayuno_callada,
+    "que_ninas": que_ninas,
+    "ingratos": ingratos,
+    "para_no_perderlos": para_no_perderlos,
+    "que_generosa": que_generosa,
+    "jura_mano": jura_mano,
+    "dedos_prisa": dedos_prisa,
+    "hasta_que_se_aburra": hasta_que_se_aburra,
+    "cocina_gris": cocina_gris,
+    "refri_escarabajos": refri_escarabajos,
+    "mesa_polvo": mesa_polvo,
+    "algo_mojado": algo_mojado,
+    "dos_voces": dos_voces,
+    "toma_y_vete": toma_y_vete,
+    "linterna_suelo": linterna_suelo,
+    "brazo_pegajoso": brazo_pegajoso,
+    "ojos_de_perro": ojos_de_perro,
+    "flores_papel": flores_papel,
+    "buscar_no_encontrar": buscar_no_encontrar,
+    "tierra_mentiras": tierra_mentiras,
+    "hueco_respira": hueco_respira,
+    "cuarto_vacio": cuarto_vacio,
+    "bano_sin_reflejo": bano_sin_reflejo,
+    "llamar_papas": llamar_papas,
+    "tercer_escalon": tercer_escalon,
+    "todavia": todavia,
+    "nadie_mira": nadie_mira,
+    "con_las_ratas": con_las_ratas,
+    "corre_coraline": corre_coraline,
+    "tu_eres_real": tu_eres_real,
+    "arbol_papel": arbol_papel,
+    "canicas_color": canicas_color,
+    "sin_gato": sin_gato,
+    "sin_eco": sin_eco,
+    "mundos_nuevos": mundos_nuevos,
+    "muchas_bocas": muchas_bocas,
+    "cien_risitas": cien_risitas,
+    "cancion_orejas": cancion_orejas,
+    "pan_rata": pan_rata,
+    "somos_sus_ojos": somos_sus_ojos,
+    "vas_a_perder": vas_a_perder,
+    "tengo_amigos": tengo_amigos,
+    "estrella_garras": estrella_garras,
+    "la_favorita": la_favorita,
+    "tos_impaciente": tos_impaciente,
+    "me_lo_como": me_lo_como,
+    "ni_la_tierra": ni_la_tierra,
+    "gato_ofendido": gato_ofendido,
+    "invitacion_gato": invitacion_gato,
+    "sin_plan": sin_plan,
+    "a_veces": a_veces,
+    "fondo_pozo": fondo_pozo,
+    "circo_ratones": circo_ratones,
+    "papa_ocupado": papa_ocupado,
+    "de_puntitas": de_puntitas,
+    "algo_escurre": algo_escurre,
+    "caramelo_polvo": caramelo_polvo,
+    "nadie_tiempo": nadie_tiempo,
+    "susurro_nombre": susurro_nombre,
+    "un_renglon": un_renglon,
+    "trato_hecho": trato_hecho,
+    "dibujo_casa": dibujo_casa,
+    "una_pared": una_pared,
+    "olor_dulce": olor_dulce,
+    "departamento_vacio": departamento_vacio,
+    "hace_mucho": hace_mucho,
+    "adios_caroline": adios_caroline,
+    "arboles_borrados": arboles_borrados,
+    "no_cruces": no_cruces,
+    "mirada_lastima": mirada_lastima,
+    "vecinas_exageran": vecinas_exageran,
+    "gato_cruza": gato_cruza,
+    "gato_bosteza": gato_bosteza,
+    "flores_escenario": flores_escenario,
+    "perros_teatro": perros_teatro,
+    "ratones_saben": ratones_saben,
+    "la_puerta_ladrillos": la_puerta_ladrillos,
+    "una_mano": una_mano,
+    "cuidado_raton": cuidado_raton,
+    "ladrido_nariz": ladrido_nariz,
+    "pobrecita": pobrecita,
+    "spink_sube": spink_sube,
+    "hojas_no_mienten": hojas_no_mienten,
+    "por_si_acaso": por_si_acaso,
+    "jirafa_o_botones": jirafa_o_botones,
+    "piedra_coqueta": piedra_coqueta,
+    "a_veces_si": a_veces_si,
+    "solo_esa": solo_esa,
+    "papa_cocina": papa_cocina,
+    "mama_piedra": mama_piedra,
+    "mama_de_verdad": mama_de_verdad,
+    "guantes_caros": guantes_caros,
+    "zapping": zapping,
+    "llave_helada": llave_helada,
+    "pasillo_largo": pasillo_largo,
+    "mas_postre": mas_postre,
+    "detalles_otros": detalles_otros,
+    "trato_guantes": trato_guantes,
+    "guantes_escondidos": guantes_escondidos,
+    "chocolate_caliente": chocolate_caliente,
+    "camion_gris": camion_gris,
+    "nota_puerta": nota_puerta,
+    "jardineria": jardineria,
+    "ensayo_conteo": ensayo_conteo,
+    "cuchara_olla": cuchara_olla,
+    "olor_pollo": olor_pollo,
+    "pan_carton": pan_carton,
+    "treinta_pasos": treinta_pasos,
+    "llave_tiembla": llave_tiembla,
+    "escondidas_armario": escondidas_armario,
+    "quien_mas": quien_mas,
+    "yo_soy_la_otra": yo_soy_la_otra,
+    "rata_postre": rata_postre,
+    "nada_que_duela": nada_que_duela,
+    "sonrisa_estirada": sonrisa_estirada,
 }
