@@ -349,6 +349,66 @@ from interfaz.fondos import rata_postre
 from interfaz.fondos import nada_que_duela
 from interfaz.fondos import sonrisa_estirada
 
+# CAPITULO 11: RAMAS
+from interfaz.fondos import tiempo_acabado
+from interfaz.fondos import sin_regalos
+from interfaz.fondos import junto_bola
+from interfaz.fondos import canica_hambrienta
+from interfaz.fondos import madre_delante
+from interfaz.fondos import risa_tonteria
+from interfaz.fondos import mirada_larga
+from interfaz.fondos import tesoro_brazo
+from interfaz.fondos import patada_instante
+from interfaz.fondos import unas_por_delante
+from interfaz.fondos import como_rayo
+from interfaz.fondos import esa_cara
+from interfaz.fondos import chillido_perdiste
+from interfaz.fondos import rendija_unas
+from interfaz.fondos import abrazo_helado
+from interfaz.fondos import oreja_puerta
+from interfaz.fondos import piedra_rendija
+
+# CAPITULO 12: RAMAS
+from interfaz.fondos import sueno_raro
+from interfaz.fondos import canica_tibia
+from interfaz.fondos import frente_fiebre
+from interfaz.fondos import carcajada
+from interfaz.fondos import unas_madera
+from interfaz.fondos import ningun_lugar
+from interfaz.fondos import marca_palma
+from interfaz.fondos import flor_cofia
+from interfaz.fondos import enganala
+from interfaz.fondos import final_prado
+from interfaz.fondos import transparentes
+from interfaz.fondos import linterna_sofa
+from interfaz.fondos import trampa_vacia
+from interfaz.fondos import trampa_volteada
+from interfaz.fondos import soldaditos
+from interfaz.fondos import bajo_cama
+from interfaz.fondos import cabecera_papas
+from interfaz.fondos import luz_prendida
+
+# CAPITULO 13: RAMAS
+from interfaz.fondos import tapa_basura
+from interfaz.fondos import tierra_mueve
+from interfaz.fondos import llave_perilla
+from interfaz.fondos import spink_seria
+from interfaz.fondos import lugar_hondo
+from interfaz.fondos import tacita_pie
+from interfaz.fondos import mas_te
+from interfaz.fondos import tic_pasto
+from interfaz.fondos import tacita_arma
+from interfaz.fondos import cordel_tenso
+from interfaz.fondos import al_borde
+from interfaz.fondos import patada_bota
+from interfaz.fondos import respira_tranquila
+from interfaz.fondos import tres_piedras
+from interfaz.fondos import adios_pozo
+from interfaz.fondos import estrellas_piedra
+from interfaz.fondos import ocho_en_punto
+from interfaz.fondos import escuela_circo
+from interfaz.fondos import lo_que_saben
+
 FONDOS = {
     "estudio_lluvioso": estudio_lluvioso,
     "salon_puerta": salon_puerta,
@@ -673,4 +733,64 @@ FONDOS = {
     "rata_postre": rata_postre,
     "nada_que_duela": nada_que_duela,
     "sonrisa_estirada": sonrisa_estirada,
+
+    # CAPITULO 11: RAMAS
+    "tiempo_acabado": tiempo_acabado,
+    "sin_regalos": sin_regalos,
+    "junto_bola": junto_bola,
+    "canica_hambrienta": canica_hambrienta,
+    "madre_delante": madre_delante,
+    "risa_tonteria": risa_tonteria,
+    "mirada_larga": mirada_larga,
+    "tesoro_brazo": tesoro_brazo,
+    "patada_instante": patada_instante,
+    "unas_por_delante": unas_por_delante,
+    "como_rayo": como_rayo,
+    "esa_cara": esa_cara,
+    "chillido_perdiste": chillido_perdiste,
+    "rendija_unas": rendija_unas,
+    "abrazo_helado": abrazo_helado,
+    "oreja_puerta": oreja_puerta,
+    "piedra_rendija": piedra_rendija,
+
+    # CAPITULO 12: RAMAS
+    "sueno_raro": sueno_raro,
+    "canica_tibia": canica_tibia,
+    "frente_fiebre": frente_fiebre,
+    "carcajada": carcajada,
+    "unas_madera": unas_madera,
+    "ningun_lugar": ningun_lugar,
+    "marca_palma": marca_palma,
+    "flor_cofia": flor_cofia,
+    "enganala": enganala,
+    "final_prado": final_prado,
+    "transparentes": transparentes,
+    "linterna_sofa": linterna_sofa,
+    "trampa_vacia": trampa_vacia,
+    "trampa_volteada": trampa_volteada,
+    "soldaditos": soldaditos,
+    "bajo_cama": bajo_cama,
+    "cabecera_papas": cabecera_papas,
+    "luz_prendida": luz_prendida,
+
+    # CAPITULO 13: RAMAS
+    "tapa_basura": tapa_basura,
+    "tierra_mueve": tierra_mueve,
+    "llave_perilla": llave_perilla,
+    "spink_seria": spink_seria,
+    "lugar_hondo": lugar_hondo,
+    "tacita_pie": tacita_pie,
+    "mas_te": mas_te,
+    "tic_pasto": tic_pasto,
+    "tacita_arma": tacita_arma,
+    "cordel_tenso": cordel_tenso,
+    "al_borde": al_borde,
+    "patada_bota": patada_bota,
+    "respira_tranquila": respira_tranquila,
+    "tres_piedras": tres_piedras,
+    "adios_pozo": adios_pozo,
+    "estrellas_piedra": estrellas_piedra,
+    "ocho_en_punto": ocho_en_punto,
+    "escuela_circo": escuela_circo,
+    "lo_que_saben": lo_que_saben,
 }

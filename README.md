@@ -277,6 +277,89 @@ Ya es el mundo de verdad: se reutilizan el salón (`salon_puerta`), el cuarto (`
 
 En `personajes.py` se agregaron las ratas negras de ojos rojos (`dibujar_rata_negra`), el gato cargado en brazos (`dibujar_gato_en_brazos`), Coraline con los ojos cerrados (`sprite_coraline_ojos_cerrados`) y la mano de la otra madre (`dibujar_mano_otra_madre`). En `salon_otro.dibujar_bola_nieve` la bola puede ir vacía (`con_papas=False`) y en `escalera_otra.dibujar_coraline_sentada` Coraline puede tener los ojos abiertos. Lo que ya existía no cambió.
 
+## Escenas de las ramas de los capítulos 11, 12 y 13
+
+Igual que en los capítulos anteriores: antes, las ramas repetían el fondo de su escena canónica (por ejemplo, las cuatro ramas del salón usaban `salon_reclamo` y las cuatro del picnic `picnic_prado`), y `cap13_r07` y `cap13_r09` usaban `puerta_vecinas` del cap. 2. Ahora cada una de las 54 ramas tiene su propia puesta en escena: cuando pasa en el mismo lugar que la canónica se reutiliza ese cuarto con otra composición (acercamientos, otra luz, otras posiciones, un detalle nuevo); cuando pasa en otro lugar el fondo es nuevo (la recámara de los papás, la ventana al jardín de noche, la puerta abierta de las vecinas, el patio de la escuela...). En los JSON solo cambió el campo `"fondo"` de esas ramas: textos, opciones, destinos, `diseno` y `espejo` siguen igual. Las ramas con `"espejo": true` (`cap11_r02`, `r09` y `r10`) se dibujan con la acción a la derecha y sin letras, como `cap11_n02`.
+
+Partes compartidas (nuevas, no cambian nada de lo que ya existía):
+
+| Archivo | Qué tiene |
+|---|---|
+| `salon_otro_ramas.py` | El salón de la otra madre ya pintado, su brazo de dedos larguísimos (agarra, tamborilea o se abre), el gato en pleno salto con las uñas por delante, la otra madre "como es de verdad" (altísima, flaca como insecto, con el pelo que se mueve solo), las canicas y los recuadros de acercamiento |
+| `casa_ramas.py` | El papá de verdad de cuerpo entero (suéter verde, lentes; poses `"normal"`, `"brazos_cruzados"`, `"levanta"` y agachado con linterna), el salón de tarde, de noche y de mañana, el cuarto de noche, el prado del sueño (también al atardecer), los niños ya libres, las ratoneras y los "JA" de risa |
+| `pozo_ramas.py` | El prado y el claro del pozo tapado a distintas horas (atardecer, anochecer, noche con estrellas), la llave con su cordel, Coraline con el brazo estirado, las compañeras de la escuela (el sprite de Coraline con otro pelo y otro impermeable) y las piedras grandes |
+
+### Capítulo 11
+
+| Nodo | Fondo | Qué se ve |
+|---|---|---|
+| `cap11_r01` | `tiempo_acabado` | Más de cerca: la otra madre golpea el piso con la punta del zapato ("TAP"); en su burbuja, un reloj de arena vacío y un dedo: una sola oportunidad |
+| `cap11_r06` | `sin_regalos` | La esquina de la chimenea; la mano de dedos largos tamborilea en la repisa; burbuja con un regalo tachado |
+| `cap11_r08` | `junto_bola` | Muy de cerca: los dedos tamborilean junto a la bola de nieve con los papás; en un recuadro, Coraline aparta la vista con una gotita |
+| `cap11_r07` | `canica_hambrienta` | Luz rojiza; Coraline levanta una canica que brilla; rayas punteadas de los botones a la canica y "ESAS SON MÍAS" |
+| `cap11_r02` | `madre_delante` (con `espejo`) | La otra madre se planta delante de la chimenea con los brazos abiertos; la bola apenas se asoma; sonrisa tensa y Coraline con el brazo a medio levantar |
+| `cap11_r09` | `risa_tonteria` (con `espejo`) | Se ríe demasiado fuerte (se sacude, ondas y zigzags); Coraline piensa en la llave entrando en la cerradura |
+| `cap11_r10` | `mirada_larga` (con `espejo`) | La cara de la otra madre en grande, dudando ("..."); su sonrisa vuelve y saca la llave; Coraline sonríe en un recuadro |
+| `cap11_r03` | `tesoro_brazo` | El brazo larguísimo agarra a Coraline de la muñeca; el gato salta solo hacia la cara de la otra madre; "¿ADÓNDE VAS, TESORO?" |
+| `cap11_r11` | `patada_instante` | Acercamiento a las piernas: la patada (estrellita) en la espinilla, los dedos que se abren y el gato que ya va en el aire |
+| `cap11_r12` | `unas_por_delante` | Coraline grita "¡GATO!" desde abajo; el gato vuela con las uñas por delante a la cara de la otra madre |
+| `cap11_r04` | `como_rayo` | El pasillo frío: el gato pasa como rayo en primer plano; la luz de la puerta se vuelve rojiza y el grito es más oscuro |
+| `cap11_r13` | `esa_cara` | La puerta grande al fondo y la otra madre como insecto, encorvada, con el pelo vivo y los botones que buscan |
+| `cap11_r14` | `chillido_perdiste` | "¡PERDISTE!"; la otra madre-insecto se lanza con los brazos estirados; el chillido hace temblar la pantalla |
+| `cap11_r05` | `rendija_unas` | De cerca: dedos con uñas rojas agarrados de la orilla de la puerta; las manos de los fantasmas empujan con Coraline |
+| `cap11_r15` | `abrazo_helado` | Los fantasmas le aprietan los hombros y se desvanecen subiendo; luego un "TOC" del otro lado |
+| `cap11_r16` | `oreja_puerta` | Coraline con la oreja en la puerta; rasguitos de muchos dedos que se apagan y luego tres puntitos de silencio |
+| `cap11_r17` | `piedra_rendija` | Por la piedra (como `vista_piedra`): la mano gris y seca como hoja y, atrás, solo dos botones flotando; fuera del agujero los dedos se ven blancos |
+
+### Capítulo 12
+
+| Nodo | Fondo | Qué se ve |
+|---|---|---|
+| `cap12_r01` | `sueno_raro` | Coraline cuenta todo desde el sillón (puerta, botón, espejo en su nube); los papás se ríen ("JA") y el papá piensa en la pizza congelada |
+| `cap12_r06` | `canica_tibia` | El papá levanta una canica al rayo de sol (brilla cálida, ondas de calor); Coraline estira la mano para quitársela |
+| `cap12_r07` | `frente_fiebre` | La mamá le toca la frente (termómetro); el papá piensa en cocinar (gorro de chef, olla con corazones); un corazón late sobre Coraline |
+| `cap12_r08` | `carcajada` | Luz dorada; el papá ofendido de brazos cruzados ("HMF"); la mamá y Coraline se ríen |
+| `cap12_r02` | `unas_madera` | El cuarto de noche; Coraline abre el cajón de su cómoda, donde brilla la llave; "TIC" de uñas por el piso |
+| `cap12_r09` | `ningun_lugar` | Tres viñetas (colchón, zapato, libro): en cada una se asoman dedos blancos y una X tacha el escondite |
+| `cap12_r10` | `marca_palma` | De mañana, sobre la colcha: la mano de Coraline se abre y tiene marcada la forma de la llave |
+| `cap12_r03` | `flor_cofia` | Más de cerca en el prado: la niña de la cofia le pone una flor en el pelo; nube con una balanza chueca |
+| `cap12_r11` | `enganala` | El niño de la capa explica: en su nube, la otra madre con guantes de box y Coraline que guiña con la llave escondida |
+| `cap12_r12` | `final_prado` | El prado sin mantel hasta el horizonte, que se vuelve luz; los niños, de espaldas, miran hacia allá |
+| `cap12_r13` | `transparentes` | El prado al atardecer; los niños suben y se borran ("TEN CUIDADO"); Coraline dice adiós con la mano |
+| `cap12_r04` | `linterna_sofa` | El papá en cuatro patas alumbra debajo del sofá: polvo y un calcetín; Coraline piensa en un ratón tachado |
+| `cap12_r14` | `trampa_vacia` | La cocina de noche a ras del piso: la ratonera cerrada, vacía y rayada; la notita "FUMIGADOR MAÑANA" |
+| `cap12_r15` | `trampa_volteada` | De mañana: la trampa boca abajo con el queso encima, como burla; Coraline con una venita de coraje |
+| `cap12_r16` | `soldaditos` | Diez trampas volteadas en fila que "marchan"; Coraline suspira |
+| `cap12_r05` | `bajo_cama` | La mano se mete corriendo bajo la cama; entra la luz del pasillo y las sombras de los papás que llegan corriendo |
+| `cap12_r17` | `cabecera_papas` | La recámara de los papás (`recamara_papas`, cap. 1): Coraline en medio con los ojos abiertos y dedos que tamborilean en la cabecera ("TAC") |
+| `cap12_r18` | `luz_prendida` | La misma recámara con la lámpara prendida: los papás sentados con signos de pregunta; Coraline decidida |
+
+En `casa_ramas.py` se dibujó al papá de verdad de cuerpo entero, porque antes solo salía de espaldas, en el espejo o acostado.
+
+### Capítulo 13
+
+| Nodo | Fondo | Qué se ve |
+|---|---|---|
+| `cap13_r01` | `tapa_basura` | La cocina de día, de cerca: la tapa del bote de basura se levanta sola ("CRRR") y se asoman dedos |
+| `cap13_r06` | `tierra_mueve` | Desde la ventana del cuarto, de noche: junto a los rosales la tierra salta y se asoman dedos; el reflejo de Coraline en el vidrio |
+| `cap13_r08` | `llave_perilla` | De mañana: la llave cuelga de la perilla de su cuarto; Coraline dormida en el piso |
+| `cap13_r07` | `spink_seria` | La puerta de las vecinas abierta con luz cálida; la señorita Spink, seria: "ESTO NO, LINDA" |
+| `cap13_r09` | `lugar_hondo` | La sala de las actrices: la señorita Forcible da su consejo ("MUY HONDO...") y Coraline piensa en el pozo |
+| `cap13_r02` | `tacita_pie` | Más de cerca: una tacita se tambalea en la orilla del mantel y un corazón late fuerte |
+| `cap13_r10` | `mas_te` | "¿MÁS TÉ?" con un pastelito en alto; en el pasto, una fila que avanza de puntitas |
+| `cap13_r11` | `tic_pasto` | Una nube tapa el sol; no se ve nada, pero salen "TIC" del pasto, del lado de la casa |
+| `cap13_r12` | `tacita_arma` | De cerca: Coraline levanta una tacita de plástico como espada, con chispitas de valor |
+| `cap13_r03` | `cordel_tenso` | La mano cuelga sobre el pozo abierto aferrada al cordel; Coraline jala, echada para atrás |
+| `cap13_r13` | `al_borde` | Desde arriba y muy de cerca: el aro de piedras, la oscuridad, la mano allá abajo y los guantes que resbalan |
+| `cap13_r14` | `patada_bota` | Coraline tirada en el pasto con la bota en alto; la mano, la llave y las tacitas caen y se encogen en lo oscuro |
+| `cap13_r04` | `respira_tranquila` | El claro al anochecer; Coraline sentada junto al pozo tapado, respirando tranquila |
+| `cap13_r15` | `tres_piedras` | Dos piedras ya sobre las tablas; Coraline carga la tercera sobre la cabeza |
+| `cap13_r16` | `adios_pozo` | "ADIÓS"; del pozo solo salen tres puntitos de silencio |
+| `cap13_r17` | `estrellas_piedra` | De noche, con estrellas; en grande, la piedra con agujero muestra una estrella brillante y de verdad |
+| `cap13_r05` | `ocho_en_punto` | Coraline de salida con su mochila; el anciano piensa en un reloj a las ocho, la luna y un ratón con banderita |
+| `cap13_r18` | `lo_que_saben` | Muy de cerca: el ratón le susurra al anciano; en su nube, Coraline con una estrella y la puerta con candado y corazón |
+| `cap13_r19` | `escuela_circo` | El patio de la escuela: Coraline cuenta lo del circo a tres compañeras que no le creen; ella sonríe igual |
+
 ## Estructura
 
 ```

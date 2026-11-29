@@ -37,7 +37,7 @@
       "texto": "Coraline tira la llave al bote de basura y cierra la tapa. Un minuto después oye la tapa moverse sola, muy despacio. La mano la sacaría de ahí en un instante.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "plan_picnic",
+      "fondo": "tapa_basura",
       "titulo_escena": "La tapa se mueve",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -62,7 +62,7 @@
       "texto": "Coraline hace un hoyo junto a los rosales y entierra la llave. Esa noche, desde la ventana, ve la tierra moviéndose, como si alguien escarbara con muchos dedos.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "plan_picnic",
+      "fondo": "tierra_mueve",
       "titulo_escena": "La tierra se mueve",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -87,7 +87,7 @@
       "texto": "Vigila hasta que se le cierran los ojos. En la mañana, el hoyo está abierto y la llave cuelga de la perilla de su cuarto, como si alguien la hubiera regresado para burlarse.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "plan_picnic",
+      "fondo": "llave_perilla",
       "titulo_escena": "En la perilla",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -112,7 +112,7 @@
       "texto": "Las vecinas le abren encantadas. Coraline les pide que le guarden algo muy importante. La señorita Spink mira la llave y se pone seria: «Esto no lo podemos guardar nosotras, linda».",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "puerta_vecinas",
+      "fondo": "spink_seria",
       "imagen": "salon.jpg",
       "titulo_escena": "Esto no, linda",
       "pregunta": "¿QUÉ HACES?",
@@ -133,7 +133,7 @@
       "texto": "La señorita Forcible le dice que las cosas malas se van por donde vinieron... o por un lugar muy hondo. Coraline piensa en el pozo.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "puerta_vecinas",
+      "fondo": "lugar_hondo",
       "imagen": "salon.jpg",
       "titulo_escena": "Un lugar muy hondo",
       "pregunta": "¿QUÉ HACES?",
@@ -211,7 +211,7 @@
       "texto": "Lo toca con la punta del pie y casi se le cae una tacita. El corazón le late a mil. Lo acomoda otra vez, con mucho cuidado, y sigue sirviendo té de mentiritas a sus muñecas.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "te_pozo",
+      "fondo": "tacita_pie",
       "titulo_escena": "Una tacita",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -241,7 +241,7 @@
       "texto": "«¿Más té, señorita Muñeca? ¿Un pastelito?», dice Coraline con su voz más alegre, casi gritando. Entre la hierba algo se mueve, muy despacio, como si se acercara de puntitas.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "te_pozo",
+      "fondo": "mas_te",
       "titulo_escena": "¿Más té?",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -272,7 +272,7 @@
       "texto": "Entre la hierba no se ve nada... pero se oye: un tic, tic, tic, como de uñas sobre la tierra. Viene del lado de la casa.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "te_pozo",
+      "fondo": "tic_pasto",
       "titulo_escena": "Tic, tic, tic",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -297,7 +297,7 @@
       "texto": "Coraline aprieta una tacita de plástico. Se siente un poco tonta, pero también un poco más valiente.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "te_pozo",
+      "fondo": "tacita_arma",
       "titulo_escena": "Una tacita de plástico",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -360,7 +360,7 @@
       "texto": "La mano se aferra al cordel con todos sus dedos y casi arrastra a Coraline al pozo. Las uñas rojas se le clavan en la mano. El cordel se le resbala entre los dedos.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "mano_cae",
+      "fondo": "cordel_tenso",
       "titulo_escena": "El cordel",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -385,7 +385,7 @@
       "texto": "Coraline jala, pero la mano es más fuerte de lo que parece. Se resbala en el pasto, hacia el borde. Por un segundo ve la oscuridad del pozo justo debajo de ella.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "mano_cae",
+      "fondo": "al_borde",
       "titulo_escena": "Al borde",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -410,7 +410,7 @@
       "texto": "Le da una patada con la bota. La mano suelta un dedo, luego otro, y cae al pozo con la llave, el cordel y las tacitas. Coraline se queda tirada en el pasto, jadeando.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "mano_cae",
+      "fondo": "patada_bota",
       "titulo_escena": "Una patada",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -463,7 +463,7 @@
       "texto": "No se oye nada más. Las tablas están bien puestas. Coraline se sienta a un lado y, por primera vez en mucho tiempo, respira tranquila. El sol se pone detrás de la casa.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "pozo_tablas",
+      "fondo": "respira_tranquila",
       "titulo_escena": "Por fin tranquila",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -488,7 +488,7 @@
       "texto": "Coraline acarrea tres piedras grandes y las pone sobre las tablas. Le duelen los brazos, pero así está mejor: que nadie caiga, ni que nada salga. Nunca.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "pozo_tablas",
+      "fondo": "tres_piedras",
       "titulo_escena": "Que nada salga",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -513,7 +513,7 @@
       "texto": "«Adiós», le dice Coraline al pozo. No sabe a quién se lo dice: a la mano, a la llave o a la otra madre. El pozo no contesta, y eso está muy bien.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "pozo_tablas",
+      "fondo": "adios_pozo",
       "titulo_escena": "Adiós",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -533,7 +533,7 @@
       "texto": "Salen las primeras estrellas. Coraline saca la piedra con agujero y mira una por el hueco: se ve igual, brillante y de verdad. Sonríe y regresa a cenar.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "pozo_tablas",
+      "fondo": "estrellas_piedra",
       "titulo_escena": "De verdad",
       "opciones": [
         {
@@ -572,7 +572,7 @@
       "texto": "Coraline le dice al anciano que tiene prisa: es su primer día de clases. Él asiente, muy serio, y le dice que los ratones la esperan esta noche, a las ocho en punto.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "invitacion_circo",
+      "fondo": "ocho_en_punto",
       "titulo_escena": "A las ocho en punto",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -597,7 +597,7 @@
       "texto": "El anciano se rasca el bigote. «Los ratones saben muchas cosas», dice. «Dicen que eres muy valiente. Y que ya no hay que preocuparse por la puerta».",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "invitacion_circo",
+      "fondo": "lo_que_saben",
       "titulo_escena": "Lo que saben los ratones",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -622,7 +622,7 @@
       "texto": "En la escuela, Coraline cuenta que esta noche verá un circo de ratones. Nadie le cree, claro. Por primera vez, no le importa.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "invitacion_circo",
+      "fondo": "escuela_circo",
       "titulo_escena": "No le importa",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [

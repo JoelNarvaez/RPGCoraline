@@ -37,7 +37,7 @@
       "texto": "«El tiempo se acabó», dice la otra madre, golpeando el piso con la punta del zapato. «Tienes las almas, muy bien. Ahora dime dónde están tus padres. Una sola oportunidad».",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "salon_reclamo",
+      "fondo": "tiempo_acabado",
       "titulo_escena": "Una sola oportunidad",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -67,7 +67,7 @@
       "texto": "«¿Una pista? Ya te di una y no la quisiste», dice ella. «No hay más regalos». Sus dedos se mueven solos, impacientes, tamborileando sobre la chimenea.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "salon_reclamo",
+      "fondo": "sin_regalos",
       "titulo_escena": "Sin más regalos",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -92,7 +92,7 @@
       "texto": "Sus dedos tamborilean justo junto a la bola de nieve. Coraline aparta la vista rápido, antes de que la otra madre lo note.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "salon_reclamo",
+      "fondo": "junto_bola",
       "titulo_escena": "Junto a la bola de nieve",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -122,7 +122,7 @@
       "texto": "Coraline saca una canica del bolsillo. Los botones de la otra madre se clavan en ella, hambrientos. «Esas son mías», dice muy despacio. Coraline la guarda otra vez.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "salon_reclamo",
+      "fondo": "canica_hambrienta",
       "titulo_escena": "Esas son mías",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -179,7 +179,7 @@
       "texto": "Coraline casi la señala, pero la otra madre se pone delante de la chimenea antes de que pueda moverse. Su sonrisa se tensa. Coraline entiende que eso fue un error.",
       "canonico": false,
       "diseno": "exploracion_derecha",
-      "fondo": "bola_nieve",
+      "fondo": "madre_delante",
       "espejo": true,
       "titulo_escena": "Un error",
       "pregunta": "¿QUÉ HACES?",
@@ -200,7 +200,7 @@
       "texto": "«¿La bola de nieve?», dice la otra madre, y se ríe demasiado fuerte. «Qué tontería». Pero no se quita de enfrente. Coraline necesita que abra la puerta, y que se distraiga.",
       "canonico": false,
       "diseno": "exploracion_derecha",
-      "fondo": "bola_nieve",
+      "fondo": "risa_tonteria",
       "espejo": true,
       "titulo_escena": "Qué tontería",
       "pregunta": "¿QUÉ HACES?",
@@ -221,7 +221,7 @@
       "texto": "«Era broma», dice Coraline. «Están detrás de la puerta, claro». La otra madre la mira un largo rato, sin saber si creerle. Luego sonríe y saca la llave.",
       "canonico": false,
       "diseno": "exploracion_derecha",
-      "fondo": "bola_nieve",
+      "fondo": "mirada_larga",
       "espejo": true,
       "titulo_escena": "Era broma",
       "pregunta": "¿QUÉ HACES?",
@@ -277,7 +277,7 @@
       "texto": "La otra madre la alcanza a tomar del brazo con sus dedos largos. «¿Adónde vas, tesoro?». En ese instante, el gato salta solo, sin que nadie se lo pida.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "puerta_pasillo",
+      "fondo": "tesoro_brazo",
       "titulo_escena": "Tesoro",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -307,7 +307,7 @@
       "texto": "Coraline patea con todas sus fuerzas. La otra madre ni se inmuta, pero el golpe hace que afloje los dedos un instante. Es suficiente: el gato está en el aire.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "puerta_pasillo",
+      "fondo": "patada_instante",
       "titulo_escena": "Un instante",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -338,7 +338,7 @@
       "texto": "«¡Gato!», grita Coraline. El gato no necesita que le digan nada: ya está en el aire, con las uñas por delante, directo a la cara de la otra madre.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "puerta_pasillo",
+      "fondo": "unas_por_delante",
       "titulo_escena": "Uñas por delante",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -435,7 +435,7 @@
       "texto": "El gato no necesita ayuda: pasa como un rayo junto a ella. Detrás, la otra madre grita con una voz que ya no suena dulce. Coraline aprieta la bola de nieve y la llave.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "aranazo_huida",
+      "fondo": "como_rayo",
       "titulo_escena": "Como un rayo",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -460,7 +460,7 @@
       "texto": "La otra madre ya no se parece a su mamá: es altísima, flaca como un insecto, con el pelo moviéndose solo. Sus botones la buscan. Coraline nunca olvidará esa cara.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "aranazo_huida",
+      "fondo": "esa_cara",
       "titulo_escena": "Esa cara",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -490,7 +490,7 @@
       "texto": "«¡Perdiste!», grita Coraline. La otra madre se lanza hacia ella con un chillido.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "aranazo_huida",
+      "fondo": "chillido_perdiste",
       "titulo_escena": "Un chillido",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -574,7 +574,7 @@
       "texto": "Por la rendija, algo pálido intenta colarse: unos dedos largos, con uñas rojas. Las manos de los fantasmas empujan otra vez junto con ella.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "manos_fantasma",
+      "fondo": "rendija_unas",
       "titulo_escena": "Uñas rojas",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -604,7 +604,7 @@
       "texto": "«Gracias», susurra Coraline. Las manos heladas le aprietan los hombros un momento, como un abrazo, y se desvanecen. La puerta está cerrada. Algo, del otro lado, golpea una vez.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "manos_fantasma",
+      "fondo": "abrazo_helado",
       "titulo_escena": "Un abrazo helado",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -629,7 +629,7 @@
       "texto": "Del otro lado se oye un ruido pequeño, de muchos dedos rascando la madera. Luego, nada.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "manos_fantasma",
+      "fondo": "oreja_puerta",
       "titulo_escena": "Muchos dedos",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -654,7 +654,7 @@
       "texto": "Por la piedra, la mano que se cuela no es blanca: es gris y vieja, seca como una hoja. Detrás, en el pasillo, la otra madre ya no tiene cara: solo dos botones.",
       "canonico": false,
       "diseno": "exploracion",
-      "fondo": "manos_fantasma",
+      "fondo": "piedra_rendija",
       "titulo_escena": "Como es de verdad",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
