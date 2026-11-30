@@ -1,17 +1,20 @@
-"""FONDOS DIBUJADOS CON CODIGO.
-
-Un nodo puede usar "fondo": "nombre" en lugar de "imagen". Cada fondo es un
-archivo de esta carpeta con una funcion dibujar(ventana) que llena toda la
-pantalla, y puede tener animacion (lluvia, luces...).
-
-Las herramientas comunes (degradado, luces, orillas oscuras) estan en
-pintura.py.
-
-Para crear uno nuevo: copiar estudio_lluvioso.py, cambiar lo que dibuja y
-agregarlo a FONDOS aqui abajo.
-"""
+"""FONDOS DIBUJADOS CON CODIGO."""
 
 from interfaz.fondos import estudio_lluvioso
+from interfaz.fondos import llegada_casa
+from interfaz.fondos import jardin_cancha
+
+# FINALES
+from interfaz.fondos import fin_canonico
+from interfaz.fondos import fin_bueno
+from interfaz.fondos import fin_familia
+from interfaz.fondos import fin_circo
+from interfaz.fondos import fin_pesadillas
+from interfaz.fondos import fin_fantasmas
+from interfaz.fondos import fin_ojos_de_boton
+from interfaz.fondos import fin_padres_perdidos
+from interfaz.fondos import fin_la_mano
+from interfaz.fondos import fin_niebla
 from interfaz.fondos import salon_puerta
 from interfaz.fondos import salon_ladrillos
 from interfaz.fondos import mama_llave
@@ -410,6 +413,18 @@ from interfaz.fondos import escuela_circo
 from interfaz.fondos import lo_que_saben
 
 FONDOS = {
+    "llegada_casa": llegada_casa,
+    "jardin_cancha": jardin_cancha,
+    "fin_canonico": fin_canonico,
+    "fin_bueno": fin_bueno,
+    "fin_familia": fin_familia,
+    "fin_circo": fin_circo,
+    "fin_pesadillas": fin_pesadillas,
+    "fin_fantasmas": fin_fantasmas,
+    "fin_ojos_de_boton": fin_ojos_de_boton,
+    "fin_padres_perdidos": fin_padres_perdidos,
+    "fin_la_mano": fin_la_mano,
+    "fin_niebla": fin_niebla,
     "estudio_lluvioso": estudio_lluvioso,
     "salon_puerta": salon_puerta,
     "salon_ladrillos": salon_ladrillos,

@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA NINA DE LA COFIA SE RIE BAJITO, COMO UN SUSPIRO.
-
-El hueco de hueco_espejo.py visto de cerca (al doble), con las paredes casi
-borradas. Coraline le dijo a la voz que no tuviera miedo; la nina de la
-cofia flota muy cerca, inclinada hacia ella, y se rie sin maldad. Se usa en
-cap07_r09.
-
-Lo que se mueve: la nina flota; de su boca salen rizos de aire palido (la
-risa, que suena como suspiro) y Coraline se queda con la gotita de nervios.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA NINA DE LA COFIA SE RIE BAJITO, COMO UN SUSPIRO."""
 
 import math
 

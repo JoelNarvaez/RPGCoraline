@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: UN CHOCOLATE CALIENTE DE REGRESO A CASA.
-
-Una cafeteria chiquita del centro, en una tarde lluviosa: ventana grande con
-la lluvia y la calle gris, una mesita redonda con dos tazas de chocolate.
-La mama se rie (todavia de lo que dijo Coraline) y Coraline, por un rato, se
-olvida de la ropa gris: le salen corazoncitos. Se usa en cap03_r10.
-
-Lo que se mueve: la lluvia de la ventana, el vapor de las dos tazas, la risa
-de la mama y los corazoncitos.
-"""
+"""FONDO DIBUJADO CON CODIGO: UN CHOCOLATE CALIENTE DE REGRESO A CASA."""
 
 import math
 

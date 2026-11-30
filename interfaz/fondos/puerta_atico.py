@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA PUERTA CERRADA DEL ATICO.
-
-El descanso de la escalera, arriba de todo, con los colores del atico de
-atico_ratones.py. El anciano ya cerro la puerta y Coraline pega la oreja a
-la madera. Por la rendija de abajo sale luz del foco y una musiquita de
-flautas diminutas. A un lado, la ventanita de la escalera empieza a mojarse.
-Se usa en cap01_r13 y cap01_r14.
-
-Lo que se mueve: las notitas que salen por debajo de la puerta, la luz de la
-rendija que tiembla (algo pasa corriendo del otro lado) y las gotas.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA PUERTA CERRADA DEL ATICO."""
 
 import math
 
@@ -108,9 +98,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_rendija(lienzo: pygame.Surface, tiempo: float) -> None:
 

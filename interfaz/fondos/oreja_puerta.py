@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA OREJA EN LA PUERTA. MUCHOS DEDOS RASCANDO... Y LUEGO NADA.
-
-Acercamiento a la puerta pequena del salon de verdad, de noche
-(manos_fantasma.py). Coraline tiene la oreja pegada a la madera y los ojos
-muy abiertos. Del otro lado se oye un ruido pequeno: rasguitos que
-aparecen y se borran por toda la puerta, muchos dedos rascando, con ondas
-chiquitas. Luego el ruido se apaga, la puerta queda quieta y solo hay
-silencio (tres puntitos). Se usa en cap11_r16.
-
-Lo que se mueve (ciclo de 6 s): los rasguitos y sus ondas, que se van
-apagando, el silencio despues, y Coraline que contiene la respiracion.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA OREJA EN LA PUERTA. MUCHOS DEDOS RASCANDO... Y LUEGO NADA."""
 
 import math
 

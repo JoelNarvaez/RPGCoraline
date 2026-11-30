@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA RATA FAVORITA NUNCA SE DESCUIDA.
-
-El atico de las ratas (ratas_partes.py, sin el hombre de ratas). La rata mas
-grande, con un monito rojo en el cuello (es la favorita de ella), espera junto
-a la puerta con la canica brillando entre las garras, sin quitarle el ojo de
-encima a Coraline. Cuando Coraline se acerca, se escurre por la puerta. Se usa
-en cap10_r17.
-
-Lo que se mueve (ciclo de 6 s): Coraline espera; el ojo rojo de la rata la
-sigue; Coraline da un paso y la rata se escapa por la puerta; las ratas de la
-viga y la neblina.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA RATA FAVORITA NUNCA SE DESCUIDA."""
 
 import math
 

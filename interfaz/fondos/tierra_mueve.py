@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: DESDE LA VENTANA, LA TIERRA SE MUEVE JUNTO A LOS ROSALES.
-
-De noche, vista desde la ventana del cuarto de Coraline: el marco de madera
-y las cortinas ocupan la pantalla y, abajo, el jardin con los rosales a la
-luz de la luna. Donde Coraline enterro la llave, la tierra se mueve sola:
-saltan terroncitos y, cada tanto, se asoman dedos blancos escarbando, como
-si alguien tuviera muchos dedos. En el vidrio se ve el reflejo palido de
-Coraline. Se usa en cap13_r06.
-
-Lo que se mueve: los terroncitos que saltan, los dedos que escarban y se
-esconden, las rosas que se mecen y la luna detras de las nubes.
-"""
+"""FONDO DIBUJADO CON CODIGO: DESDE LA VENTANA, LA TIERRA SE MUEVE JUNTO A LOS ROSALES."""
 
 import math
 

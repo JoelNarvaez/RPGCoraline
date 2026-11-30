@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "ESTA PARECE TIBIA". EL PAPA LEVANTA UNA CANICA A LA LUZ.
-
-El salon de tarde (despertar_sillon.py), un poco mas de cerca. Coraline ya
-se levanto del sillon y les enseno las canicas; el papa levanta una al rayo
-de sol y la mira a contraluz: la canica brilla calida y le salen ondas de
-calor ("parece tibia"). La mama la mira, encantada. Coraline estira la mano
-para quitarsela rapido, con una gotita de nervios. Se usa en cap12_r06.
-
-Lo que se mueve: el brillo calido de la canica, las ondas de calor, la mano
-de Coraline que se estira, la gotita y las motitas del sol.
-"""
+"""FONDO DIBUJADO CON CODIGO: "ESTA PARECE TIBIA". EL PAPA LEVANTA UNA CANICA A LA LUZ."""
 
 import math
 

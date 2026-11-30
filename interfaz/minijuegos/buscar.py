@@ -1,15 +1,5 @@
 """Minijuego de buscar con la piedra: la pantalla está a oscuras y el mouse es la
-piedra con agujero. Solo a través de ella se ve cuál canica brilla.
-
-Datos del JSON:
-  "se_mueve": true si la canica la lleva una rata que corre
-  "senuelos": cuántas canicas falsas hay
-  "tiempo": segundos
-
-Clic en la canica que brilla = éxito. Clic en una falsa = pierdes 3 segundos.
-
-Responsable: Persona B
-"""
+piedra con agujero. Solo a través de ella se ve cuál canica brilla."""
 
 import math
 import random

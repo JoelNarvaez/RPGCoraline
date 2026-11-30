@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "¡ADIOS, CAROLINE!", DICEN A CORO.
-
-La sala de las actrices (sala_ramas.py), sin la mesita. Coraline ya se va
-(mira hacia la salida). Las dos vecinas se despiden a coro y muy contentas:
-"¡ADIOS, CAROLINE!", con las manos moviendose. Coraline resopla con la
-venita de enojo: se llama CORALINE. Se usa en cap01_r26.
-
-Lo que se mueve: las rayitas del saludo de las dos, el resoplido de Coraline
-(nubecita), la venita, el globo y los parpadeos.
-"""
+"""FONDO DIBUJADO CON CODIGO: "¡ADIOS, CAROLINE!", DICEN A CORO."""
 
 import math
 

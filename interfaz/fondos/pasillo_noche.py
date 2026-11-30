@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL PASILLO DE NOCHE Y LA SOMBRA.
-
-Coraline no puede dormir. Se asoma desde la puerta de su cuarto en pijama
-(es la Coraline chica de personajes.py con otros colores: la pijama sale del
-impermeable, el pantalon de las medias y las pantuflas de las botas) y ve una sombra cruzar el pasillo y meterse al salon. En lo oscuro del salon
-parpadean ojitos rojos (el sueno de las criaturas). Se usa en cap01_n06.
-
-Lo que se mueve: la sombra cruza el piso, los ojitos rojos parpadean y las
-nubes tapan la luna de vez en cuando.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL PASILLO DE NOCHE Y LA SOMBRA."""
 
 import math
 
@@ -24,8 +15,7 @@ SALON = pygame.Rect(566, 146, 62, Y_PISO - 146)       # entrada oscura del salon
 VENTANA = pygame.Rect(492, 52, 44, 64)                # ventana alta con la luna
 
 X_CORALINE = 443          # centro de sus pies
-# PIJAMA: EN CADA PARTE DEL CUERPO, QUE LETRA DEL SPRITE SE CAMBIA POR CUAL.
-# LAS LETRAS NUEVAS (MINUSCULAS) SON LOS COLORES DE LA PIJAMA.
+# PIJAMA: QUE LETRA DEL SPRITE SE CAMBIA POR CUAL (LAS MINUSCULAS SON LOS COLORES NUEVOS)
 FILA_CUERPO = 33          # de aqui para abajo ya no es la cabeza
 FILA_PIERNAS = 68
 FILA_PIES = 79
@@ -49,16 +39,13 @@ COLORES_PIJAMA = {
 }
 
 
-
 # OJITOS ROJOS DENTRO DEL SALON: (x, y, desfase del parpadeo)
 OJITOS = [(580, 236, 0.0), (604, 262, 1.3), (590, 296, 2.1), (614, 218, 3.4)]
 
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTE FIJA
-# --------------------------------------------------
 
 def dibujar_pasillo(lienzo: pygame.Surface) -> None:
 
@@ -208,9 +195,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_sombra(lienzo: pygame.Surface, tiempo: float) -> None:
 

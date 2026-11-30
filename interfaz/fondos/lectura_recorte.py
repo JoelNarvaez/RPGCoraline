@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE LES LEE EL RECORTE EN VOZ ALTA.
-
-La sala de las vecinas (sala_actrices.py). Coraline esta en medio del tapete
-con un recorte de periodico en las manos y lee en voz alta. La señorita
-Spink aplaude y la señorita Forcible se seca una lagrimita con su pañuelo;
-de las dos salen corazoncitos. Por un rato, Coraline casi olvida que esta
-sola. Se usa en cap05_r10.
-
-Lo que se mueve: el globo de Coraline con renglones que se van escribiendo,
-los aplausos, la lagrimita y los corazones que suben.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE LES LEE EL RECORTE EN VOZ ALTA."""
 
 import math
 

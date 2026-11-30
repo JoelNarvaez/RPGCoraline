@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "TAMBIEN HAY UNA MANO... PERO NO SABE DE QUIEN".
-
-El atico del anciano (atico_partes.py). El anciano silbo y un raton se le
-trepo al hombro; le acerca el bigote y escucha (ondas chiquitas del raton a
-su oreja). Frunce el ceño. En su nube aparece una mano palida de dedos muy
-largos, con un signo de pregunta: no sabe de quien es. Se usa en cap02_r14.
-
-Lo que se mueve: el raton del hombro que chilla (ondas), los dedos de la mano
-de la nube que se doblan despacio, el foco y los ojos del anciano.
-"""
+"""FONDO DIBUJADO CON CODIGO: "TAMBIEN HAY UNA MANO... PERO NO SABE DE QUIEN"."""
 
 import math
 

@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "TE VAS A QUEDAR, PARA NO PERDERLOS OTRA VEZ".
-
-La cocina del desayuno (cocina_ramas.py). La otra madre le dice a Coraline
-que se va a quedar para no perder otra vez a sus padres. En su globo se ve
-una bola de cristal con dos figuritas adentro (los papas de Coraline,
-atrapados; es la bola que aparece en el cap. 11). Coraline aprieta los puños
-debajo de la mesa: le tiemblan y le sale la venita de enojo. Se usa en
-cap08_r08.
-
-Lo que se mueve: la nieve dentro de la bola, los botones, las rayitas de los
-puños que tiemblan y la venita que late.
-"""
+"""FONDO DIBUJADO CON CODIGO: "TE VAS A QUEDAR, PARA NO PERDERLOS OTRA VEZ"."""
 
 import math
 

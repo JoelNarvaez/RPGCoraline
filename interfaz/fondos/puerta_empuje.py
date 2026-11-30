@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: DEL LADO DE CASA, EMPUJANDO LA PUERTA.
-
-Es el fondo del minijuego cap11_m02. Coraline ya cruzo el pasillo y esta en
-su salon de verdad (el verde azulado de salon_puerta.py, cap. 1), pero la
-puerta pequena todavia no cierra: del otro lado empuja la otra madre. La
-puerta, la mano y la barra las dibuja el minijuego en el centro, asi que aqui
-solo esta el salon de noche, con una luz fria que sale del hueco de la
-puerta y la sombra de Coraline estirada en el piso.
-
-Lo que se mueve: la luz fria que late desde el centro y el polvo que tiembla
-con cada empujon.
-"""
+"""FONDO DIBUJADO CON CODIGO: DEL LADO DE CASA, EMPUJANDO LA PUERTA."""
 
 import math
 

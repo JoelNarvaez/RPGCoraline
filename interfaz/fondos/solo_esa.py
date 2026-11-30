@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "SOLO TENIA ESA". LA SENORITA SPINK SE RIE.
-
-La sala de las actrices con la comoda abierta (piedra_spink.py). Coraline
-pidio otra piedra para su mama. La senorita Spink se rie ("JA JA") y
-enseña el cajon de la comoda: vacio, solo con telaranas (solo tenia esa).
-Coraline guarda la piedra en el bolsillo. Se usa en cap02_r24.
-
-Lo que se mueve: las risas que brincan, una telaranita del cajon que se
-mece, el destello de la piedra de Coraline y los ojos de Spink.
-"""
+"""FONDO DIBUJADO CON CODIGO: "SOLO TENIA ESA". LA SENORITA SPINK SE RIE."""
 
 import math
 

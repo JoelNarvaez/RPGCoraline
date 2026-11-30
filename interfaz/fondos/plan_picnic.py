@@ -1,17 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE ARMA SU PLAN EN LA COCINA.
-
-La cocina de verdad (la de cocina_sola.py, cap. 3), pero ahora de dia y con
-sol: ya no se siente vacia. La mama le da a Coraline un mantel viejo de
-cuadros para el "picnic de sus munecas". Coraline carga una charolita con
-las tacitas de juguete; en la mesa la esperan dos munecas, un carrete de
-cordel y unas tijeras. Sobre su cabeza, una nube de pensamiento muestra el
-plan de verdad: el pozo, el mantel encima y la llave colgando. Se usa en
-cap13_n01 y en su rama cap13_r01.
-
-Lo que se mueve: el mantel que se mece en las manos de la mama, el dibujito
-del plan (la llave se balancea y el mantel parpadea), el polvo en la luz de
-la ventana y el reloj.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE ARMA SU PLAN EN LA COCINA."""
 
 import math
 
@@ -105,9 +92,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_mantel(lienzo: pygame.Surface, tiempo: float) -> None:
 

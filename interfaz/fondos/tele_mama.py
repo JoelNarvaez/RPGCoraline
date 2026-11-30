@@ -1,12 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA MAMA APAGA LA TELE.
-
-La misma sala de sala_tele.py, pero la tele ya esta apagada (solo queda un
-reflejo en la pantalla gris). La mama esta junto a ella con su taza de cafe y
-Coraline la mira desde el otro lado. Se usa en cap01_r09 y cap01_r10.
-
-Lo que se mueve: el vapor del cafe y un puntito de luz que se apaga despacio
-en el centro de la pantalla, como en las teles viejas.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA MAMA APAGA LA TELE."""
 
 import math
 
@@ -65,9 +57,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_vapor(lienzo: pygame.Surface, tiempo: float) -> None:
 

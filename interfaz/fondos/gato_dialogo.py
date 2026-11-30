@@ -1,10 +1,4 @@
-"""ESCENA DE CONVERSACION CON EL GATO.
-
-CORALINE SE ACERCA AL GATO Y AMBOS SE MIRAN.
-SE CONSERVA EL PINK PALACE COMO FONDO,
-PERO LOS PERSONAJES PASAN A PRIMER PLANO.
-
-"""
+"""ESCENA DE CONVERSACION CON EL GATO."""
 
 import pygame
 
@@ -15,8 +9,7 @@ from interfaz.fondos.pintura import ANCHO, ALTO
 from interfaz.fondos.pintura import brillo, mostrar
 
 
-# POSICIONES DE LOS PERSONAJES
-# (x ES EL CENTRO DEL SPRITE Y Y ES DONDE PISAN)
+# POSICIONES DE LOS PERSONAJES (x = CENTRO, y = DONDE PISAN)
 
 X_CORALINE = 420
 Y_CORALINE = 300
@@ -27,9 +20,7 @@ Y_GATO = 278       # ARRIBA DEL MURO
 CAPAS = {}
 
 
-# --------------------------------------------------
 # ILUMINACION DE LA CONVERSACION
-# --------------------------------------------------
 
 def dibujar_iluminacion(lienzo):
 
@@ -66,9 +57,7 @@ def dibujar_iluminacion(lienzo):
     )
 
 
-# --------------------------------------------------
 # ESCENA COMPLETA
-# --------------------------------------------------
 
 def crear_fijo():
 

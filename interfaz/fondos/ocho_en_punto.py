@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "LOS RATONES LA ESPERAN ESTA NOCHE, A LAS OCHO EN PUNTO".
-
-La escalera de afuera de la casa rosa, en la manana (invitacion_circo.py).
-Coraline ya va de salida con su mochila, con prisa: es su primer dia de
-clases (rayitas de prisa a sus pies). El anciano del atico, muy serio,
-levanta un dedo y en su nube aparece un reloj que marca las ocho en punto
-con una luna y un ratoncito con banderita: esta noche. Se usa en cap13_r05.
-
-Lo que se mueve: las manecillas del reloj que llegan a las ocho, el
-ratoncito que agita su banderita, las rayitas de prisa de Coraline y los
-ratones del barandal.
-"""
+"""FONDO DIBUJADO CON CODIGO: "LOS RATONES LA ESPERAN ESTA NOCHE, A LAS OCHO EN PUNTO"."""
 
 import math
 

@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EN EL ESPEJO DEL BANO NO APARECE CORALINE.
-
-El baño oscuro del departamento de los otros padres: azulejos verdosos,
-lavabo con la llave que gotea y un espejo con marco. En el espejo se ve el
-pasillo lila detras de ella (con la puerta del sotano al fondo)... pero
-Coraline no aparece. Ella se aleja de espaldas, sin dejar de mirarlo. Se usa
-en cap09_r09.
-
-Lo que se mueve: la gota de la llave, el foco que falla, y en el espejo una
-sombra que cruza el pasillo cada 7 s.
-"""
+"""FONDO DIBUJADO CON CODIGO: EN EL ESPEJO DEL BANO NO APARECE CORALINE."""
 
 import math
 

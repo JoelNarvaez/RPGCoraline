@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: DIEZ TRAMPAS VOLTEADAS, EN FILA, COMO SOLDADITOS.
-
-El salon de manana (algo_bajo_muebles.py), con el sofa. Las
-diez ratoneras amanecieron boca abajo, en fila perfecta frente al sofa,
-como soldaditos formados; en la primera hasta pusieron el queso como
-banderita. Coraline, en pijama, las mira desde un lado y suspira: eso no se
-atrapa con queso. Se usa en cap12_r16.
-
-Lo que se mueve: las trampas que parece que marchan (suben y bajan una
-detras de otra), la banderita y el suspiro de Coraline.
-"""
+"""FONDO DIBUJADO CON CODIGO: DIEZ TRAMPAS VOLTEADAS, EN FILA, COMO SOLDADITOS."""
 
 import math
 

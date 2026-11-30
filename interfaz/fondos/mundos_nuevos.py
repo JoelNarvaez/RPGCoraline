@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: UN MUNDO NUEVO CADA MANANA... HASTA QUE SE ACUERDA DE LOS BOTONES.
-
-El atico del otro mundo (atico_voz.py). Coraline escucha a la voz: alrededor
-de su cabeza flotan burbujas con mundos hechos para ella (los munditos de
-atico_voz.py), cada vez mas brillantes. Suena bonito... demasiado. De pronto
-las burbujas se revientan y en su nube aparece la cajita negra con los dos
-botones y la aguja: Coraline se acuerda. Se usa en cap10_r01.
-
-Lo que se mueve (ciclo de 9 s): las burbujas que suben y brillan, el
-"reventon" y la nube con la cajita; la neblina y los ojos rojos.
-"""
+"""FONDO DIBUJADO CON CODIGO: UN MUNDO NUEVO CADA MANANA... HASTA QUE SE ACUERDA DE LOS BOTONES."""
 
 import math
 

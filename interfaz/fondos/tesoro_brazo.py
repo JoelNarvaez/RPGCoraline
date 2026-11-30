@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "¿ADONDE VAS, TESORO?". LOS DEDOS LARGOS LA ALCANZAN.
-
-El salon de la otra madre con la puerta abierta al pasillo oscuro
-(puerta_pasillo.py), un poco mas de cerca. Coraline corrio hacia la puerta,
-pero la otra madre estiro el brazo y la tomo de la muneca con sus dedos
-larguisimos: Coraline queda inclinada hacia la puerta, jalada hacia atras.
-En ese instante el gato salta solo de sus brazos, directo a la cara de la
-otra madre, sin que nadie se lo pida. Se usa en cap11_r03.
-
-Lo que se mueve (ciclo de 2.4 s): el gato que brinca en arco, el aire frio
-que sale del pasillo, los botones, el fuego y Coraline que forcejea.
-"""
+"""FONDO DIBUJADO CON CODIGO: "¿ADONDE VAS, TESORO?". LOS DEDOS LARGOS LA ALCANZAN."""
 
 import math
 

@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EN LA MANANA, LA LLAVE CUELGA DE LA PERILLA DE SU CUARTO.
-
-El cuarto de Coraline de manana (valentia_gato.py), con luz clara. Coraline
-se quedo dormida vigilando, sentada en el piso, con la
-cabeza en las rodillas ("z"). Junto a ella, la puerta del cuarto: de la
-perilla cuelga la llave negra con su cordel, meciendose, con unas
-manchitas de tierra, como si alguien la hubiera regresado para burlarse.
-Se usa en cap13_r08.
-
-Lo que se mueve: la llave que se mece en la perilla y destella, las "z" de
-Coraline y las motitas de polvo en la luz de la manana.
-"""
+"""FONDO DIBUJADO CON CODIGO: EN LA MANANA, LA LLAVE CUELGA DE LA PERILLA DE SU CUARTO."""
 
 import math
 

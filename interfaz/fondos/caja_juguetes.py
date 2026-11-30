@@ -1,18 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE VOLTEA LA CAJA DE JUGUETES.
-
-El otro cuarto de otro_cuarto.py (cap03_n05), pero con el baul de juguetes
-volteado de lado y todo regado sobre el tapete: cubos, soldaditos, una
-pelota, un trompo y muchas canicas. Coraline esta junto a la caja con la
-piedra con agujero colgando de su cordon. Una de las canicas guarda un alma,
-pero a simple vista todas se ven iguales. Se usa en la pantalla de antes del
-minijuego cap08_m01.
-
-vista_piedra.py (cap08_n03) usa estos mismos juguetes regados
-(dibujar_juguetes_regados, CANICAS y BRASA).
-
-Lo que se mueve: canicas que siguen saliendo rodando de la caja, la piedra
-que se mece colgada de su cordon, las ratas y el dinosaurio de cuerda.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE VOLTEA LA CAJA DE JUGUETES."""
 
 import math
 
@@ -42,9 +28,7 @@ COLORES_CANICA = [(110, 170, 230), (230, 120, 160), (240, 200, 80), (120, 200, 1
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTE FIJA (TAMBIEN LA USA vista_piedra.py)
-# --------------------------------------------------
 
 def dibujar_canica(lienzo: pygame.Surface, x: int, y: int, color: tuple) -> None:
 
@@ -113,9 +97,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_canicas_rodando(lienzo: pygame.Surface, tiempo: float) -> None:
 

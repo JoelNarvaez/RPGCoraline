@@ -1,13 +1,4 @@
-"""Pantalla de minijuego. Tiene tres fases:
-
-1. "instrucciones": explica el reto. Clic o Espacio para empezar.
-2. "jugando": corre el minijuego del tipo que diga el nodo.
-3. "resultado": muestra si ganó o perdió. Clic o Espacio para seguir.
-
-Al terminar, el motor manda al jugador al destino de "exito" o de "fallo".
-
-Responsable: Persona A
-"""
+"""Pantalla de minijuego. Tiene tres fases:"""
 
 import pygame
 
@@ -16,6 +7,7 @@ from juego import motor
 from interfaz import dibujo
 from interfaz import animaciones
 from interfaz import pantalla_juego
+from interfaz import musica
 from interfaz import piezas
 from interfaz.minijuegos import clic
 from interfaz.minijuegos import arrastrar
@@ -75,7 +67,16 @@ def pidio_continuar(evento: pygame.event.Event) -> bool:
 def terminar(contexto: dict) -> str:
     """Manda al jugador al destino del resultado y regresa la siguiente pantalla."""
     mj: dict = contexto["minijuego"]
-    motor.resolver_minijuego(mj["datos"], contexto["estado"], mj["gano"])
+    if mj["gano"]:
+        pantalla_juego.avisar_efectos(contexto, mj["datos"]["exito"])
+        musica.reaccionar(contexto, mj["datos"]["exito"])
+    else:
+        pantalla_juego.avisar_efectos(contexto, mj["datos"]["fallo"])
+        musica.reaccionar(contexto, mj["datos"]["fallo"])
+        # PERDER SIEMPRE SUENA MAL, AUNQUE EL FALLO NO BAJE NINGUNA ESTADISTICA
+        if musica.tipo_de_decision(mj["datos"]["fallo"]) != "mala":
+            musica.sonar_efecto(contexto, "decision_mala")
+    motor.resolver_minijuego(mj["datos"], contexto["estado"], mj["gano"], contexto["nodos"])
     pantalla_juego.preparar_nodo(contexto)
     nodo: dict = motor.nodo_actual(contexto["estado"], contexto["nodos"])
     if motor.es_final(nodo):

@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: UNA PIEDRITA AL POZO... Y EL RUIDO NUNCA LLEGA.
-
-El prado de atras de la casa (jardin_pozo.py) en una tarde nublada, con el
-pozo viejo abierto. Coraline, inclinada en la orilla, deja caer una piedrita
-y cuenta en voz baja: "1", "2", "3"... los numeros salen y se quedan
-esperando un ruido que no llega. Del pozo sube aire frio (nubecitas palidas)
-y a Coraline se le eriza la piel. Se usa en cap01_r02.
-
-Lo que se mueve (ciclo de 6 s): la piedrita que cae y se pierde en lo negro,
-los numeros que aparecen uno por uno, el aire frio que sube y el pasto alto.
-"""
+"""FONDO DIBUJADO CON CODIGO: UNA PIEDRITA AL POZO... Y EL RUIDO NUNCA LLEGA."""
 
 import math
 

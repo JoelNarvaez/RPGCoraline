@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "VEMOS QUE TU GATO NO ESTA. VEMOS QUE VAS A PERDER".
-
-El atico con el hombre de ratas (ratas_partes.py), entero. Le dice a
-Coraline lo que ven, y en su globo pasan tres dibujos, uno por frase: la
-silueta punteada del gato (no esta), Coraline chiquita sola, y un reloj de
-arena vacio (vas a perder). Coraline traga saliva. Se usa en cap10_r10.
-
-Lo que se mueve (ciclo de 7.5 s): los tres dibujos del globo, el hombre de
-ratas que se remueve al hablar, los ojos rojos y la neblina.
-"""
+"""FONDO DIBUJADO CON CODIGO: "VEMOS QUE TU GATO NO ESTA. VEMOS QUE VAS A PERDER"."""
 
 import pygame
 

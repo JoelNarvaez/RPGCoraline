@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA COBIJA DE CORALINE, DE NOCHE, VISTA DESDE ARRIBA.
-
-Es el fondo del minijuego cap12_m01: la mano trepa por la cobija buscando la
-llave. Es la misma colcha de parches de bolsillos_vacios.py, pero a oscuras y
-azul, con la sombra de la ventana (una cruz) que dibuja la luna encima. La
-mano y a Coraline los dibuja el minijuego; aqui se ve la llave negra en su
-cordel, en medio, brillando, y las arrugas de la cobija que se mueven cuando
-Coraline respira.
-
-Lo que se mueve: la luz de la luna que tiembla (una nube pasa), el destello
-de la llave y la respiracion de la cobija.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA COBIJA DE CORALINE, DE NOCHE, VISTA DESDE ARRIBA."""
 
 import math
 

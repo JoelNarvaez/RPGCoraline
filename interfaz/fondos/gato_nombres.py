@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: AL GATO NO LE GUSTAN LOS NOMBRES.
-
-La misma conversacion de gato_dialogo, pero el gato ya le dio la espalda a
-Coraline: mira hacia el otro lado del muro y hace como que se va. Encima de
-el, una nube con una etiqueta de nombre tachada (los nombres son para la
-gente que no sabe quien es) y una venita de enojo. Se usa en cap04_r02.
-
-Lo que se mueve: el gato se aleja unos pasos por el muro y regresa, la cola
-se le sacude y la venita de enojo late.
-"""
+"""FONDO DIBUJADO CON CODIGO: AL GATO NO LE GUSTAN LOS NOMBRES."""
 
 import math
 

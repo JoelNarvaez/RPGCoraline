@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: UNA GALLETA DURA Y LA ESCALERA DE REGRESO.
-
-El pasillo de abajo (puerta_vecinas.py) de noche, con la puerta verde ya
-cerrada: solo se ve la rayita de luz por debajo y, entre la puerta y el piso,
-las naricitas de los perros celosos. Coraline sube sola la escalera hacia su
-casa vacia, con la galleta dura que le regalaron en la mano. Se usa en
-cap05_r23.
-
-Lo que se mueve: Coraline sube un escalon y otro (en su lugar), las
-naricitas olfatean y la luz de la rendija tiembla.
-"""
+"""FONDO DIBUJADO CON CODIGO: UNA GALLETA DURA Y LA ESCALERA DE REGRESO."""
 
 import math
 

@@ -1,16 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA CASA YA ES UN GARABATO DE CARBONCILLO.
-
-El otro mundo se aplasta cada vez mas: la casa rosa (la de exterior_gato.py,
-cap. 4) ya no parece una foto sino un dibujo a carboncillo sobre papel. Las
-lineas tiemblan y se vuelven a trazar solas (como dibujo animado a mano), el
-pasto y el cielo son rayones, y la puerta tambien es un dibujo. Lo unico con
-color es Coraline, con el gato en brazos y las tres canicas, empujando la
-puerta. Se usa en cap10_n05.
-
-Lo que se mueve: todas las lineas, que "hierven" (se redibujan un poco
-distinto cinco veces por segundo), la puerta dibujada que cede al empujarla,
-manchas de carbon que se corren y el gato.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA CASA YA ES UN GARABATO DE CARBONCILLO."""
 
 import math
 import random
@@ -51,9 +39,7 @@ VENTANAS = [pygame.Rect(350, 198, 30, 40), pygame.Rect(400, 198, 30, 40), pygame
 CAPAS = {}
 
 
-# --------------------------------------------------
 # HERRAMIENTAS DE CARBONCILLO
-# --------------------------------------------------
 
 def trazo(lienzo: pygame.Surface, a: tuple, b: tuple, azar: random.Random, color: tuple, temblor: int) -> None:
 
@@ -83,9 +69,7 @@ def rayado(lienzo: pygame.Surface, rect: pygame.Rect, azar: random.Random, color
         pygame.draw.line(lienzo, color, a, b)
 
 
-# --------------------------------------------------
 # PARTE FIJA: EL PAPEL
-# --------------------------------------------------
 
 def crear_papel() -> pygame.Surface:
 
@@ -112,9 +96,7 @@ def crear_papel() -> pygame.Surface:
     return papel
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE (TODO HIERVE)
-# --------------------------------------------------
 
 def dibujar_dibujo(lienzo: pygame.Surface, cuadro: int) -> None:
 

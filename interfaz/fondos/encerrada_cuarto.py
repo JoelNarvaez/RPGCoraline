@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: BAJO LLAVE EN EL OTRO CUARTO.
-
-El otro cuarto (otro_cuarto.py) de noche, con la luz apagada y la puerta ya
-cerrada. Se acaba de oir la llave: "CLIC". Coraline esta acostada en la otra
-cama (la de cuarto_manana.py), tapada con la cobija hasta la nariz, y piensa
-(una nube con un foquito y signos de pregunta). Se usa en cap05_r21.
-
-Lo que se mueve: el "CLIC" de la cerradura al principio de cada ciclo, el
-foquito de la nube que se prende y se apaga, y la luz del pasillo por debajo
-de la puerta.
-"""
+"""FONDO DIBUJADO CON CODIGO: BAJO LLAVE EN EL OTRO CUARTO."""
 
 import math
 

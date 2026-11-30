@@ -1,13 +1,4 @@
-"""PARTES DE PERSONAJES QUE SE REPITEN EN VARIOS FONDOS.
-
-Coraline (varias versiones), la mama, la senorita Spink, la senorita
-Forcible, los perritos negros y los otros padres con ojos de boton. La cabeza de Coraline va casi de frente. Asi su cara es la misma en
-todas las escenas donde sale grande. Es sencilla a proposito: cara ancha,
-ojos grandes, redondos y separados, cejas un poco levantadas, fleco recto
-casi hasta las cejas, nariz chiquita, sonrisa pequena y pasador de estrella.
-
-Archivo compartido: si se cambia algo aqui, avisar al otro.
-"""
+"""PARTES DE PERSONAJES QUE SE REPITEN EN VARIOS FONDOS."""
 
 import math
 
@@ -37,11 +28,7 @@ ALTO_OJO = 8
 
 def dibujar_cabeza_coraline(lienzo: pygame.Surface, x: int, y: int, expresion: str) -> None:
 
-    """DIBUJA LA CABEZA DE CORALINE. (x, y) ES LA ESQUINA DE ARRIBA A LA IZQUIERDA.
-
-    Ocupa unos 60 x 60 pixeles del lienzo. expresion puede ser "curiosa"
-    (mira a la derecha y sonrie) o "susto" (pupilas chiquitas y boca abierta).
-    """
+    """DIBUJA LA CABEZA DE CORALINE. (x, y) ES LA ESQUINA DE ARRIBA A LA IZQUIERDA."""
 
     # MELENA: CUPULA Y DOS MECHONES A LOS LADOS DE LA CARA
     pygame.draw.ellipse(lienzo, PELO, (x, y, 62, 50))
@@ -125,9 +112,7 @@ def cerrar_ojos_coraline(lienzo: pygame.Surface, x: int, y: int) -> None:
         pygame.draw.arc(lienzo, PESTANAS, (ojo.x, ojo.centery - 3, ojo.width, 6), 3.4, 6.0, 2)
 
 
-# --------------------------------------------------
 # CORALINE DE CUERPO COMPLETO CON IMPERMEABLE (ESTILO CHIBI)
-# --------------------------------------------------
 
 AMARILLO = (225, 174, 28)
 AMARILLO_CLARO = (255, 211, 67)
@@ -142,11 +127,7 @@ BLANCO = (240, 242, 235)
 
 def dibujar_coraline_impermeable(lienzo: pygame.Surface, x: int, y: int, con_cabeza: bool = True) -> None:
 
-    """CORALINE CHIBI CON IMPERMEABLE AMARILLO. (x, y) ES EL CENTRO DE LOS PIES.
-
-    Mide unos 185 pixeles de alto y 76 de ancho en el lienzo. Con
-    con_cabeza = False solo dibuja el cuerpo (para ponerle otra cabeza encima).
-    """
+    """CORALINE CHIBI CON IMPERMEABLE AMARILLO. (x, y) ES EL CENTRO DE LOS PIES."""
 
     # SOMBRA EN EL SUELO
     pygame.draw.ellipse(lienzo, (13, 24, 43), (x - 31, y - 5, 64, 10))
@@ -277,11 +258,7 @@ def dibujar_amuleto(lienzo: pygame.Surface, x: int, y: int) -> None:
     pygame.draw.circle(lienzo, (238, 199, 78), (x + 4, y - 68), 2)
 
 
-# --------------------------------------------------
 # CABEZA DE CORALINE ESTILO RETRATO (PIXELES GRANDES)
-# --------------------------------------------------
-# Se dibuja en una imagen chica de 120 x 92 con las mismas coordenadas del
-# retrato original, y luego se pega encima del cuerpo chibi.
 
 ANCHO_RETRATO = 120
 ALTO_RETRATO = 92
@@ -472,10 +449,7 @@ def cabeza_retrato(parpadea: bool) -> pygame.Surface:
 
 def dibujar_coraline_con_retrato(lienzo: pygame.Surface, x: int, y: int) -> None:
 
-    """CUERPO CHIBI CON IMPERMEABLE Y, ENCIMA, LA CABEZA DEL RETRATO.
-
-    (x, y) ES EL CENTRO DE LOS PIES.
-    """
+    """CUERPO CHIBI CON IMPERMEABLE Y, ENCIMA, LA CABEZA DEL RETRATO."""
 
     dibujar_coraline_impermeable(lienzo, x, y, False)
 
@@ -486,11 +460,7 @@ def dibujar_coraline_con_retrato(lienzo: pygame.Surface, x: int, y: int) -> None
     )
 
 
-# --------------------------------------------------
 # CORALINE DE CUERPO COMPLETO, CON EL MISMO ESTILO QUE LA MAMA
-# --------------------------------------------------
-# Figuras sencillas (elipses, rectangulos y poligonos) con luz y sombra,
-# igual que la mama de mama_llave.py, para que las dos se vean del mismo juego.
 
 IMPERMEABLE = (232, 190, 52)
 IMPERMEABLE_SOMBRA = (186, 140, 30)
@@ -570,12 +540,7 @@ def dibujar_coraline_completa(lienzo: pygame.Surface, x: int, y: int) -> None:
 
 def dibujar_cabeza_nina(lienzo: pygame.Surface, x: int, y: int, expresion: str) -> None:
 
-    """CABEZA DE CORALINE CON EL ESTILO DE LA MAMA.
-
-    (x, y) es el centro de los pies de una Coraline de pie (la cabeza queda
-    unos 126 pixeles arriba). expresion puede ser "curiosa" (sonrie) o "susto"
-    (ojos muy abiertos, cejas levantadas y boca abierta).
-    """
+    """CABEZA DE CORALINE CON EL ESTILO DE LA MAMA."""
 
     # PELO DE ATRAS: CUPULA Y MELENA A LOS LADOS
     pygame.draw.ellipse(lienzo, PELO_NINA, (x - 30, y - 180, 60, 56))
@@ -668,12 +633,7 @@ def mezclar_color(color: tuple, otro: tuple, cuanto: float) -> tuple:
             int(color[2] + (otro[2] - color[2]) * cuanto))
 
 
-# --------------------------------------------------
-# LAS VECINAS ACTRICES Y SUS PERROS
-# --------------------------------------------------
-# Mismo estilo que la mama: figuras con luz y sombra. Las dos estan
-# dibujadas para un piso en y = 300 (sus pies quedan ahi); x es el centro.
-# Las poses cambian solo los brazos y la boca.
+# LAS VECINAS ACTRICES Y SUS PERROS (PIES EN y = 300, x = CENTRO)
 
 SPINK_PIEL = (236, 206, 190)
 SPINK_PIEL_SOMBRA = (204, 170, 160)
@@ -717,11 +677,7 @@ def mano_spink(x: int, pose: str) -> tuple:
 
 def dibujar_spink(lienzo: pygame.Surface, x: int, pose: str) -> None:
 
-    """SENORA BAJITA Y REDONDA CON ABRIGO LILA. LOS OJOS VAN APARTE (PARPADEAN).
-
-    pose: "correas" (mano adelante), "normal" (brazos abajo),
-    "brazos_cruzados" (enojada) o "dar" (brazo estirado a la izquierda).
-    """
+    """SENORA BAJITA Y REDONDA CON ABRIGO LILA. LOS OJOS VAN APARTE (PARPADEAN)."""
 
     sombra = pygame.Surface((70, 8), pygame.SRCALPHA)
     pygame.draw.ellipse(sombra, (0, 0, 0, 90), sombra.get_rect())
@@ -820,11 +776,7 @@ def taza_forcible(x: int) -> tuple:
 
 def dibujar_forcible(lienzo: pygame.Surface, x: int, pose: str, palida: bool) -> None:
 
-    """SENORA ALTA Y ROBUSTA, PELO ROJIZO RIZADO, VESTIDO VERDE, CHAL Y PERLAS.
-
-    pose: "normal" (manos juntas al frente) o "taza" (levanta la taza para leerla).
-    palida: la cara pierde el color (se asusto). Los ojos van aparte.
-    """
+    """SENORA ALTA Y ROBUSTA, PELO ROJIZO RIZADO, VESTIDO VERDE, CHAL Y PERLAS."""
 
     piel = FORCIBLE_PIEL
 
@@ -923,10 +875,7 @@ def dibujar_ojos_forcible(lienzo: pygame.Surface, x: int, tiempo: float, pose: s
 
 def dibujar_perro(lienzo: pygame.Surface, x: int, y_piso: int, tiempo: float, desfase: float) -> tuple:
 
-    """PERRITO NEGRO MIRANDO A LA IZQUIERDA. x ES SU COLA. REGRESA DONDE VA EL COLLAR.
-
-    Da saltitos y mueve la cola; desfase hace que cada perro se mueva a su tiempo.
-    """
+    """PERRITO NEGRO MIRANDO A LA IZQUIERDA. x ES SU COLA. REGRESA DONDE VA EL COLLAR."""
 
     salto = int(abs(math.sin((tiempo + desfase) * 4)) * 3)
     y = y_piso - salto
@@ -960,13 +909,7 @@ def dibujar_perro(lienzo: pygame.Surface, x: int, y_piso: int, tiempo: float, de
     return (x - 26, y - 18)
 
 
-# --------------------------------------------------
 # LA MAMA (SPRITE)
-# --------------------------------------------------
-# Pixel art a partir de la imagen que paso Joel: de perfil mirando a la
-# derecha, melena negra, sueter de cuello de tortuga color crema, pantalon cafe
-# oscuro y zapatos negros. Las manos quedan juntas al frente para cargar algo
-# (camisas, la llave...), que se dibuja aparte con su_objeto. Mide 53 x 153.
 
 MAMA_COLORES = {
     "X": (22, 20, 26),      # pelo negro
@@ -1227,18 +1170,7 @@ def dibujar_camisas(lienzo: pygame.Surface, manos: tuple) -> None:
     pygame.draw.rect(lienzo, (16, 12, 22), (x - 13, y - 11, 26, 17), 1)
 
 
-# --------------------------------------------------
-# LOS OTROS PADRES (CON OJOS DE BOTON)
-# --------------------------------------------------
-# Segun la imagen que paso Joel, de frente. Pies en y = 300 y x = centro.
-# Se pegan con contorno (pegar_con_contorno) para que se vean como sprites.
-# La otra madre: melena negra brillante, cuello grande y picudo, gargantilla
-# roja, vestido cafe oscuro con puntitos naranjas, mangas abombadas, falda
-# amplia, manos juntas al frente y tacones rojos.
-# El otro padre: copete cafe despeinado, lentes negros, bata naranja con
-# solapas, cinturon y punos cafe oscuro, camisa estampada, pantalon oscuro y
-# pantuflas de osito; una mano rascandose la cabeza y la otra en la cintura.
-# Los botones de los ojos se dibujan aparte (dibujar_botones) porque brillan.
+# LOS OTROS PADRES CON OJOS DE BOTON (PIES EN y = 300, x = CENTRO)
 
 OTRA_PIEL = (244, 196, 160)
 OTRA_PIEL_SOMBRA = (214, 158, 126)
@@ -1311,14 +1243,7 @@ def puntitos(lienzo: pygame.Surface, arriba: int, abajo: int, ancho_arriba: int,
 
 def dibujar_otra_madre(lienzo: pygame.Surface, x: int, pose: str) -> None:
 
-    """LA OTRA MADRE DE FRENTE, SEGUN LA IMAGEN DE JOEL. LOS BOTONES VAN APARTE.
-
-    pose: "normal" (manos juntas al frente), "charola" (carga el pollo asado),
-    "despedir" (el brazo que saluda se dibuja aparte con dibujar_brazo_saludo)
-    "brazos_abiertos" (recibe a Coraline con los brazos estirados), "escarabajo"
-    (enojada, con la bolsita de papel y la mano en la boca; el escarabajo va aparte)
-    o "brazos_cruzados" (cap. 9, esperandola en el pasto).
-    """
+    """LA OTRA MADRE DE FRENTE, SEGUN LA IMAGEN DE JOEL. LOS BOTONES VAN APARTE."""
 
     sombra = pygame.Surface((50, 8), pygame.SRCALPHA)
     pygame.draw.ellipse(sombra, (0, 0, 0, 90), sombra.get_rect())
@@ -1399,8 +1324,7 @@ def dibujar_otra_madre(lienzo: pygame.Surface, x: int, pose: str) -> None:
                                  (x + lado * 17, 192 + i * 2 + (lado > 0) * 4))
 
     elif pose == "escarabajo":
-        # CAP. 6: CON LA IZQUIERDA CARGA LA BOLSITA DE PAPEL; LA DERECHA SUBE A LA BOCA
-        # (LA MANO SE DIBUJA AL FINAL, ENCIMA DE LA CARA; EL ESCARABAJO LO PONE LA ESCENA)
+        # CAP. 6: CARGA LA BOLSITA DE PAPEL Y SE TAPA LA BOCA
         pygame.draw.line(lienzo, OTRA_PIEL, (x - 13, 184), (x - 18, 210), 3)
         pygame.draw.polygon(lienzo, (196, 160, 110), [(x - 25, 208), (x - 13, 208), (x - 12, 224), (x - 26, 224)])
         pygame.draw.polygon(lienzo, (160, 126, 84), [(x - 25, 208), (x - 13, 208), (x - 15, 205), (x - 23, 205)])
@@ -1453,8 +1377,7 @@ def dibujar_otra_madre(lienzo: pygame.Surface, x: int, pose: str) -> None:
     lienzo.set_at((x, 156), (150, 30, 40))
     lienzo.set_at((x + 6, 156), (60, 30, 30))                                        # lunar
 
-    # MELENA NEGRA ASIMETRICA: VOLUMEN ATRAS, LADO IZQUIERDO MAS LARGO,
-    # FLECO QUE BAJA DE LA DERECHA Y CRUZA LA FRENTE, CON REFLEJOS ROJIZOS
+    # MELENA NEGRA ASIMETRICA CON REFLEJOS ROJIZOS
     pygame.draw.ellipse(lienzo, OTRA_PELO, (x - 18, 117, 36, 28))
     pygame.draw.polygon(lienzo, OTRA_PELO, [(x - 18, 130), (x - 10, 137), (x - 10, 151), (x - 6, 157), (x - 13, 160), (x - 19, 152)])
     pygame.draw.polygon(lienzo, OTRA_PELO, [(x + 18, 130), (x + 10, 139), (x + 10, 150), (x + 13, 155), (x + 19, 147)])
@@ -1481,12 +1404,7 @@ def mano_escarabajo(x: int) -> tuple:
 
 def dibujar_otro_padre(lienzo: pygame.Surface, x: int, pose: str) -> None:
 
-    """EL OTRO PADRE DE FRENTE, CON SU BATA NARANJA. LOS BOTONES VAN APARTE.
-
-    pose: "normal" (rascandose la cabeza y una mano en la cintura), "despedir"
-    (el brazo de arriba se dibuja aparte, moviendose, con dibujar_brazo_saludo)
-    o "quieto" (cap. 6: los dos brazos colgando y sin sonreir, como apagado).
-    """
+    """EL OTRO PADRE DE FRENTE, CON SU BATA NARANJA. LOS BOTONES VAN APARTE."""
 
     sombra = pygame.Surface((56, 8), pygame.SRCALPHA)
     pygame.draw.ellipse(sombra, (0, 0, 0, 90), sombra.get_rect())
@@ -1690,15 +1608,7 @@ def dibujar_botones(lienzo: pygame.Surface, ojos: list, tiempo: float, chico: bo
             lienzo.set_at((bx + 1, by - 1), (210, 210, 224))
 
 
-# --------------------------------------------------
-# CORALINE CHICA (LA DE TODAS LAS ESCENAS)
-# --------------------------------------------------
-# Pixel art a partir de la imagen que paso Joel: de perfil mirando a la
-# derecha, melena azul con pasador de libelula, pecas, impermeable amarillo
-# con capucha, cordones y botones, playera a rayas, guantes sin dedos azul
-# marino, medias a rayas rosa con azul y botas amarillas. Version simple
-# (Joel la pidio asi): 12 colores, sin pixeles sueltos. Cada letra es un
-# color; "." es transparente. Mide 38 x 92 pixeles del lienzo (sin agrandar).
+# CORALINE CHICA (LA DE TODAS LAS ESCENAS). CADA LETRA ES UN COLOR; "." ES TRANSPARENTE
 
 CORALINE_COLORES = {
     "A": (13, 15, 28),
@@ -1841,9 +1751,7 @@ def dibujar_coraline_chica(lienzo: pygame.Surface, x: int, y_piso: int, mira_der
 
     lienzo.blit(sprite, (x - sprite.get_width() // 2, y_piso - sprite.get_height()))
 
-# --------------------------------------------------
 # EL GATO NEGRO (SPRITE)
-# --------------------------------------------------
 
 GATO_COLORES = {
     "N": (19, 17, 25),        # pelo negro
@@ -2028,10 +1936,7 @@ def ojos_gato_armados(mira_derecha: bool, parpadea: bool, tamano: int) -> pygame
 def dibujar_gato(lienzo: pygame.Surface, x: int, y_piso: int, mira_derecha: bool, tiempo: float,
                  tamano: int = 1) -> None:
 
-    """GATO NEGRO SENTADO CON SU SOMBRA. x ES EL CENTRO DEL SPRITE Y y_piso DONDE APOYA LAS PATAS.
-
-    Parpadea despacio cada 5 segundos. tamano 1 O 2 (AGRANDADO).
-    """
+    """GATO NEGRO SENTADO CON SU SOMBRA. x ES EL CENTRO DEL SPRITE Y y_piso DONDE APOYA LAS PATAS."""
 
     sprite = sprite_gato(mira_derecha, tamano)
     izquierda = x - sprite.get_width() // 2
@@ -2046,9 +1951,7 @@ def dibujar_gato(lienzo: pygame.Surface, x: int, y_piso: int, mira_derecha: bool
     parpadea = (tiempo + 1.3) % 5 < 0.18
     lienzo.blit(ojos_gato_armados(mira_derecha, parpadea, tamano), (izquierda, arriba))
 
-# --------------------------------------------------
 # LAS VECINAS JOVENES (ACROBATAS)
-# --------------------------------------------------
 
 SPINK_JOVEN_COLORES = {
     "P": (239, 192, 164),     # piel
@@ -2297,10 +2200,7 @@ SPRITES_VECINAS = {}
 
 def sprite_vecina(quien: str, tamano: int = 1) -> pygame.Surface:
 
-    """ARMA EL SPRITE CON CONTORNO UNA SOLA VEZ (POR PERSONAJE Y TAMANO) Y LO GUARDA.
-
-    quien puede ser "spink" o "forcible". tamano 1 O 2 (AGRANDADA).
-    """
+    """ARMA EL SPRITE CON CONTORNO UNA SOLA VEZ (POR PERSONAJE Y TAMANO) Y LO GUARDA."""
 
     clave = (quien, tamano)
 
@@ -2347,10 +2247,7 @@ def dibujar_forcible_joven(lienzo: pygame.Surface, x: int, y_piso: int, tamano: 
 
     dibujar_vecina(lienzo, "forcible", x, y_piso, tamano)
 
-# --------------------------------------------------
-# CAPITULOS 10 A 13: RATAS NEGRAS, CORALINE CON EL GATO EN BRAZOS,
-# CORALINE CON LOS OJOS CERRADOS Y LA MANO DE LA OTRA MADRE
-# --------------------------------------------------
+# CAPITULOS 10 A 13: RATAS, CORALINE CON EL GATO, CON LOS OJOS CERRADOS Y LA MANO
 
 RATA_NEGRA = (22, 18, 26)
 RATA_NEGRA_LUZ = (58, 50, 66)
@@ -2369,10 +2266,7 @@ SPRITES_EXTRA = {}
 def dibujar_rata_negra(lienzo: pygame.Surface, x: int, y_piso: int, mira_derecha: bool, tiempo: float,
                        tamano: int = 1) -> None:
 
-    """RATA NEGRA DEL OTRO MUNDO, DE PERFIL, CON UN OJO ROJO. (x, y_piso) ES DONDE PISA.
-
-    Las patitas y la cola se mueven con el tiempo, como si corriera. tamano 1 O 2.
-    """
+    """RATA NEGRA DEL OTRO MUNDO, DE PERFIL, CON UN OJO ROJO. (x, y_piso) ES DONDE PISA."""
 
     paso = int(math.sin(tiempo * 18 + x) * 1.5)
     capa = pygame.Surface((34, 14), pygame.SRCALPHA)
@@ -2435,11 +2329,7 @@ def sprite_coraline_ojos_cerrados(mira_derecha: bool) -> pygame.Surface:
 
 def dibujar_gato_en_brazos(lienzo: pygame.Surface, x: int, y_piso: int, mira_derecha: bool, tiempo: float) -> None:
 
-    """EL GATO NEGRO CARGADO CONTRA EL PECHO DE CORALINE. SE DIBUJA ENCIMA DE ELLA.
-
-    (x, y_piso) son los mismos que se usaron para dibujar a Coraline chica.
-    El gato mueve la cola y parpadea.
-    """
+    """EL GATO NEGRO CARGADO CONTRA EL PECHO DE CORALINE. SE DIBUJA ENCIMA DE ELLA."""
 
     d = 1 if mira_derecha else -1
     capa = pygame.Surface((60, 50), pygame.SRCALPHA)
@@ -2481,10 +2371,7 @@ def dibujar_gato_en_brazos(lienzo: pygame.Surface, x: int, y_piso: int, mira_der
 
 def sprite_mano_otra_madre(paso: int, mira_derecha: bool) -> pygame.Surface:
 
-    """LA MANO DERECHA DE LA OTRA MADRE QUE CAMINA SOLA COMO ARANA, CON UNAS ROJAS.
-
-    paso: 0, 1 O 2 (cual par de dedos va levantado). Se guarda armada.
-    """
+    """LA MANO DERECHA DE LA OTRA MADRE QUE CAMINA SOLA COMO ARANA, CON UNAS ROJAS."""
 
     clave = ("mano", paso, mira_derecha)
 

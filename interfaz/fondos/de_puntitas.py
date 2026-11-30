@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: DE PUNTITAS SOBRE UNA SILLA, A CENTIMETROS DE LA LLAVE.
-
-La cocina en silencio (cocina_sola.py, sin la silla del piso). Coraline
-arrastro la silla hasta la puerta, le puso encima dos libros y se para de
-puntitas: la llave negra esta alla arriba, entre el
-polvo, a unos centimetros de sus dedos. Desde el estudio, a la izquierda, se
-oye a la mama hablando por telefono (un globo con un telefono). Se usa en
-cap01_r05.
-
-Lo que se mueve: el temblor de las piernas, el destello de la llave, el reloj, el polvo y el
-globo del telefono.
-"""
+"""FONDO DIBUJADO CON CODIGO: DE PUNTITAS SOBRE UNA SILLA, A CENTIMETROS DE LA LLAVE."""
 
 import pygame
 

@@ -1,9 +1,4 @@
-"""PARTES DEL ATICO DEL ANCIANO PARA LAS RAMAS DE LOS CAPITULOS 1 Y 2.
-
-Las ramas del anciano de los ratones (cap01_r03 y cap02_r02, r12 a r15)
-pasan en el atico de atico_ratones.py. dibujar_base() pega el cuarto fijo
-con el foco y los ojos del anciano; cada rama le pone encima lo suyo.
-"""
+"""PARTES DEL ATICO DEL ANCIANO PARA LAS RAMAS DE LOS CAPITULOS 1 Y 2."""
 
 import pygame
 

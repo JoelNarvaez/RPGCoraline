@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "TENGO AMIGOS". EL HOMBRE DE RATAS SE DESARMA DE RISA.
-
-El atico con el hombre de ratas (ratas_partes.py). Coraline aprieta las dos
-canicas en el bolsillo (brillan tibias a traves del impermeable) y dice
-"TENGO AMIGOS". El hombre de ratas se desarma en una carcajada y, mientras
-todas sus ratas caen al piso, la rata de la canica aprovecha y se escapa por
-la puerta. Se usa en cap10_r11.
-
-Lo que se mueve: el brillo de las canicas en el bolsillo, el globo, el
-hombre que se desarma y se arma (ciclo de 9 s de hombre_ratas.py) y, cuando
-se cae, la rata de la canica corriendo a la puerta.
-"""
+"""FONDO DIBUJADO CON CODIGO: "TENGO AMIGOS". EL HOMBRE DE RATAS SE DESARMA DE RISA."""
 
 import math
 

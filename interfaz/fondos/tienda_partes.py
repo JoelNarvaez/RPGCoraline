@@ -1,9 +1,4 @@
-"""PARTES DE LA TIENDA DE ROPA PARA LAS RAMAS DEL CAPITULO 3.
-
-Las ramas de los guantes (cap03_r01, r08 y r09) pasan en la tienda de
-tienda_ropa.py. crear_tienda() arma la tienda con la mama en el lugar que se
-pida (cargando las camisas grises), el exhibidor de los guantes y Coraline.
-"""
+"""PARTES DE LA TIENDA DE ROPA PARA LAS RAMAS DEL CAPITULO 3."""
 
 import pygame
 

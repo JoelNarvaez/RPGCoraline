@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: POR DEBAJO DE LA PUERTA SALE OLOR A POLLO ASADO.
-
-El salon de la puerta pequena (salon_partes.py), ya casi de noche. Pasa media
-hora y nadie llega. Por la rendija de abajo de la puerta salen rizos calidos
-de olor a pollo asado y pan recien horneado (los de olor_dulce.py), que van
-directo a la nariz de Coraline. A Coraline le gruñe el estomago ("GRR") y en
-la pared el reloj sigue corriendo. Se usa en cap03_r17.
-
-Lo que se mueve: los rizos de olor con el pollito y el pan, el "GRR" que
-tiembla, y el reloj de la pared.
-"""
+"""FONDO DIBUJADO CON CODIGO: POR DEBAJO DE LA PUERTA SALE OLOR A POLLO ASADO."""
 
 import math
 

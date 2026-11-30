@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL GATO ESQUIVA A CORALINE Y SE SUBE A LO ALTO DEL MURO.
-
-Coraline quiso atrapar al gato. El gato se subio al pilar mas alto del muro
-de piedra (el de exterior_gato) y desde ahi la mira con desprecio: "Que
-modales". Coraline se queda abajo con la boca abierta, porque aqui el gato
-habla. Se usa en cap04_r08.
-
-Lo que se mueve: el globo del gato aparece y desaparece, la cola del gato se
-mueve molesta y a Coraline le salen rayitas de sorpresa.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL GATO ESQUIVA A CORALINE Y SE SUBE A LO ALTO DEL MURO."""
 
 import math
 

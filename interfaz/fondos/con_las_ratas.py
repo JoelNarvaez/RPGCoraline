@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "UNA ESTA ARRIBA, CON LAS RATAS".
-
-El sotano con lo que queda del otro padre (padre_derretido.py). Se le escapa
-la pista: en su nube se ve una rata negra con una canica que brilla como
-estrella. Enseguida se asusta y sus brazos blandos empiezan
-a moverse solos, buscando a Coraline. Se usa en cap09_r12.
-
-Lo que se mueve (ciclo de 7 s): primero la nube con la rata y la canica que
-destella; luego el susto y los brazos que
-tantean el aire.
-"""
+"""FONDO DIBUJADO CON CODIGO: "UNA ESTA ARRIBA, CON LAS RATAS"."""
 
 import math
 

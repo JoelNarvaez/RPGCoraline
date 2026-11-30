@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA SEÑORITA FORCIBLE VOLTEA LA TAZA BOCA ABAJO.
-
-La sala de las vecinas (sala_actrices.py) con la luz baja. La señorita
-Forcible, palida, ya volteo la taza boca abajo sobre su platito y le da
-palmaditas en la mano a Coraline sin decir nada. En un circulo de
-acercamiento se ve la taza volteada, con las hojas de te regadas. Coraline
-tiene el estomago revuelto (una espiral en la panza). Se usa en cap05_r13.
-
-Lo que se mueve: las palmaditas, la espiral del estomago y un brillo oscuro
-que late alrededor de la taza.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA SEÑORITA FORCIBLE VOLTEA LA TAZA BOCA ABAJO."""
 
 import math
 

@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: DOS PASOS SIN EL GATO... Y SE ARREPIENTE.
-
-El descanso de la escalera con la puerta del departamento (invitacion_gato.py).
-Coraline da dos pasos hacia la puerta sin el gato, se detiene (sin el no
-tiene plan: le sale una nube con un mapa en blanco) y regresa a mirarlo. El
-gato la espera sentado junto a la puerta, parpadeando. Se usa en cap10_r15.
-
-Lo que se mueve (ciclo de 6 s): Coraline camina dos pasos, se para, aparece
-la nube con el papel en blanco y el signo "!", y regresa caminando; el gato
-parpadea y la luz de la puerta late.
-"""
+"""FONDO DIBUJADO CON CODIGO: DOS PASOS SIN EL GATO... Y SE ARREPIENTE."""
 
 import math
 

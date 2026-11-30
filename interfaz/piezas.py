@@ -1,14 +1,4 @@
-"""PIEZAS COMPARTIDAS PARA ARMAR LOS DISENOS DE ESCENA.
-
-Cada diseno de interfaz/disenos/ se arma con estas funciones. Los paneles se
-ajustan solos al texto y a las opciones, asi que nada se sale de la pantalla.
-
-Archivo compartido: si se cambia algo aqui, avisar al otro.
-
-Un "estilo" es un diccionario con los colores de un diseno:
-    panel, borde, texto, texto_secundario, acento, boton, boton_encima
-Los colores pueden llevar transparencia (R, G, B, A).
-"""
+"""PIEZAS COMPARTIDAS PARA ARMAR LOS DISENOS DE ESCENA."""
 
 import os
 import pygame
@@ -31,9 +21,7 @@ FONDOS_CARGADOS = {}
 PERSONAJE_CARGADO = {}
 
 
-# --------------------------------------------------
 # MEDIDAS
-# --------------------------------------------------
 
 def alto_renglon(fuentes: dict) -> int:
 
@@ -91,10 +79,7 @@ def maximo_lineas(
     fuentes: dict
 ) -> int:
 
-    """CUANTOS RENGLONES CABEN SI LA ESCENA TIENE EL MAXIMO DE OPCIONES.
-
-    Lo usa el verificador para avisar si un texto no cabe en su diseno.
-    """
+    """CUANTOS RENGLONES CABEN SI LA ESCENA TIENE EL MAXIMO DE OPCIONES."""
 
     espacio = (
         Y_CONTROLES - 10
@@ -107,9 +92,7 @@ def maximo_lineas(
     return espacio // alto_renglon(fuentes)
 
 
-# --------------------------------------------------
 # FONDO
-# --------------------------------------------------
 
 def crear_fondo(nombre_imagen: str) -> pygame.Surface:
 
@@ -150,12 +133,7 @@ def fondo(
     nodo: dict
 ) -> None:
 
-    """MOSTRAMOS LA IMAGEN DE LA ESCENA, O SU FONDO DIBUJADO CON CODIGO.
-
-    Si el nodo tiene "espejo": true, el fondo dibujado se voltea de izquierda a
-    derecha (para que la accion quede a la izquierda y el texto a la derecha,
-    con el diseno exploracion_derecha).
-    """
+    """MOSTRAMOS LA IMAGEN DE LA ESCENA, O SU FONDO DIBUJADO CON CODIGO."""
 
     if "fondo" in nodo:
         fondos.FONDOS[nodo["fondo"]].dibujar(ventana)
@@ -177,9 +155,7 @@ def fondo(
     )
 
 
-# --------------------------------------------------
 # PANELES
-# --------------------------------------------------
 
 def rectangulo_con_transparencia(
     ventana: pygame.Surface,
@@ -237,10 +213,7 @@ def titulo_de_escena(
     nodo: dict
 ) -> list:
 
-    """REGRESA [TITULO, SUBTITULO] DE LA ESCENA.
-
-    El titulo es "titulo_escena" del nodo o, si no tiene, el del capitulo.
-    """
+    """REGRESA [TITULO, SUBTITULO] DE LA ESCENA."""
 
     clave_capitulo = contexto["estado"]["nodo_actual"][:5]
 
@@ -272,11 +245,7 @@ def panel_historia(
     estilo: dict
 ) -> int:
 
-    """PANEL CON EL TITULO DE LA ESCENA Y LA NARRACION.
-
-    Su alto depende de cuantos renglones tenga el texto completo, asi el
-    panel no cambia de tamano mientras se escribe. Regresa la y donde termina.
-    """
+    """PANEL CON EL TITULO DE LA ESCENA Y LA NARRACION."""
 
     fuentes = contexto["fuentes"]
 
@@ -427,11 +396,7 @@ def panel_opciones(
     estilo: dict
 ) -> list:
 
-    """PANEL CON LAS DECISIONES. SOLO APARECE CUANDO TERMINA EL TEXTO.
-
-    Regresa los rectangulos de los botones, en orden, para saber donde dio
-    clic el jugador. Si todavia no aparecen, regresa una lista vacia.
-    """
+    """PANEL CON LAS DECISIONES. SOLO APARECE CUANDO TERMINA EL TEXTO."""
 
     if not animaciones.texto_terminado(contexto, contexto["total_letras"]):
         return []
@@ -490,9 +455,7 @@ def panel_opciones(
     return rectangulos
 
 
-# --------------------------------------------------
 # PERSONAJE
-# --------------------------------------------------
 
 def personaje(
     ventana: pygame.Surface,
@@ -556,9 +519,7 @@ def personaje(
     )
 
 
-# --------------------------------------------------
 # CONTROLES
-# --------------------------------------------------
 
 def controles(
     ventana: pygame.Surface,

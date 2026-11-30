@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: NADIE CONTESTA EN LA CASA.
-
-La cocina de verdad (cocina_sola.py) al anochecer, con la luz apagada. Sobre
-la barra quedo la taza de cafe de la mamá, a la mitad y fria (ya no echa
-vapor). Coraline llama a sus papás y nadie contesta: su globo dice ¿MAMÁ? y
-luego ¿PAPÁ?, y el eco se pierde. Se usa en cap04_r21.
-
-Lo que se mueve: el globo cambia de MAMÁ a PAPÁ, unas rayitas azules de frio
-salen de la taza y el reloj de la pared sigue andando.
-"""
+"""FONDO DIBUJADO CON CODIGO: NADIE CONTESTA EN LA CASA."""
 
 import math
 

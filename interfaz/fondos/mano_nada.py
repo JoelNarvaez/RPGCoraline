@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE METE LA MANO EN LO BORROSO.
-
-Acercamiento a la orilla del jardin (la escena de orilla_jardin.py, con
-Coraline ya pegada a la niebla). Su brazo entra en lo borroso y la mano se
-deshace en la niebla: no siente nada. El gato, sentado ya dentro de lo
-borroso, la mira con algo parecido a la lastima. Se usa en cap04_r09.
-
-Lo que se mueve: la mano entra y sale de la niebla, unas motitas se despegan
-de los dedos y el gato suspira con un globito.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE METE LA MANO EN LO BORROSO."""
 
 import math
 

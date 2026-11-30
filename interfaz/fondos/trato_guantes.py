@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: UN TRATO POR LOS GUANTES... "SON PARA PAYASOS".
-
-La tienda de ropa (tienda_partes.py). Coraline propone un trato: en su globo,
-dos manos que se dan un apreton junto a una escuela sin quejas. La mama
-sonrie por primera vez en el dia (corazoncito), pero niega con la cabeza: en
-su globo, una nariz roja de payaso. Se usa en cap03_r08.
-
-Lo que se mueve (ciclo de 7 s): el globo de Coraline, la sonrisa de la mama,
-el globo del payaso con rayitas de "no"; brillo de los guantes y lampara.
-"""
+"""FONDO DIBUJADO CON CODIGO: UN TRATO POR LOS GUANTES... "SON PARA PAYASOS"."""
 
 import math
 

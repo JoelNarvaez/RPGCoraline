@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: PRENDEN LA LUZ Y NO HAY NADA. TIENE QUE ENFRENTARLO SOLA.
-
-La recamara de los papas (recamara_papas.py), ahora con la lampara del buro
-prendida: todo se ve calido y amarillo. Los papas se sentaron en la cama,
-despeinados y con signos de pregunta; revisan la cabecera y no hay nada.
-Coraline, ya de pie junto a la cama, aprieta los punos: tiene que
-enfrentarlo sola (una chispa de decision). Se usa en cap12_r18.
-
-Lo que se mueve: los signos de pregunta de los papas, la chispa de
-Coraline y el foco de la lampara que zumba un poquito.
-"""
+"""FONDO DIBUJADO CON CODIGO: PRENDEN LA LUZ Y NO HAY NADA. TIENE QUE ENFRENTARLO SOLA."""
 
 import math
 

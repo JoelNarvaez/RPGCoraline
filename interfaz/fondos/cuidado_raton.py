@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL RATON CHILLA "¡CUIDADO!" Y SE ESCONDE.
-
-El atico del anciano (atico_partes.py) de cerca, al doble: el hombro del
-anciano con el raton encima y la cabeza de Coraline que se acerca a
-escuchar. El raton chilla muy rapido (rayitas) y, por un instante, se
-entiende una sola palabra: "¡CUIDADO!". Luego se mete en el bolsillo del
-anciano y no vuelve a salir; a Coraline se le acelera el corazon. Se usa en
-cap02_r15.
-
-Lo que se mueve (ciclo de 6 s): el chillido, el globo, el raton que baja al
-bolsillo y desaparece, y el latido (corazoncito) de Coraline.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL RATON CHILLA "¡CUIDADO!" Y SE ESCONDE."""
 
 import math
 

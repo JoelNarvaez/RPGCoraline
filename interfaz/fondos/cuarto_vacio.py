@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL OTRO CUARTO, VACIO Y SIN ESTRELLITAS.
-
-El cuarto de otro_cuarto.py, pero ya no queda nada: las repisas vacias con
-la marca del polvo donde estaban los juguetes, el papel tapiz sin estrellas
-(solo manchitas claras donde estuvieron), la marca redonda del tapete en el
-piso y la puerta abierta a un pasillo oscuro. Coraline mira alrededor. Se usa
-en cap09_r02.
-
-Lo que se mueve: de vez en cuando una estrellita aparece un momento en una
-de las manchas y se apaga (un recuerdo), el polvo flota y Coraline tiene la
-gotita de nervios.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL OTRO CUARTO, VACIO Y SIN ESTRELLITAS."""
 
 import math
 

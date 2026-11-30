@@ -1,21 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL ATICO DEL ANCIANO DE LOS RATONES.
-
-Coraline sube al atico y el anciano del bigote le da el mensaje de los
-ratones: que no cruce la puerta. El anciano es altisimo y flaco, de piel
-verde azulada, con contorno oscuro como el sprite de Coraline: panza redonda
-con camiseta sin mangas manchada y una medalla, shorts azul marino con raya
-naranja, munequeras, una curita en la rodilla y botas negras con agujetas.
-Cara larga con nariz caida, ojos con el parpado a la mitad y bigote de pelos
-largos y delgados. Levanta un papel con un sello (el mensaje) y tiene la otra
-mano en la cintura. A un lado, sobre una caja,
-esta el circo de ratones que esta entrenando. Se usa en cap02_n02.
-
-Coraline es la Coraline chica de personajes.py. El anciano se dibuja con el mismo
-estilo que la mama (figuras con luz y sombra).
-
-Lo que se mueve: el foco se apaga y prende un poquito, los ratones corren
-sobre la caja y uno se asoma en el hombro del anciano, y el anciano parpadea.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL ATICO DEL ANCIANO DE LOS RATONES."""
 
 import math
 
@@ -60,9 +43,7 @@ COLOR_LUZ_FOCO = (255, 206, 130)
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTE FIJA: EL ATICO
-# --------------------------------------------------
 
 def dibujar_cuarto(lienzo: pygame.Surface) -> None:
 
@@ -126,9 +107,7 @@ def dibujar_caja_circo(lienzo: pygame.Surface) -> None:
     pygame.draw.line(lienzo, (170, 130, 80), (CAJA.x + 14, CAJA.y), (CAJA.x + 14, CAJA.y - 24))
 
 
-# --------------------------------------------------
 # PARTE FIJA: CORALINE Y EL ANCIANO
-# --------------------------------------------------
 
 def dibujar_sombra_piso(lienzo: pygame.Surface, x: int, ancho: int) -> None:
 
@@ -365,9 +344,7 @@ def crear_luz_foco() -> pygame.Surface:
     return capa
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_raton(lienzo: pygame.Surface, x: int, y: int, mira_derecha: bool) -> None:
 

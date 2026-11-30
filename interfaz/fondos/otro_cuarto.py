@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL OTRO CUARTO DE CORALINE.
-
-Un cuarto mucho mas divertido que el suyo: papel tapiz con estrellas, repisas
-con juguetes y un baul. Un dinosaurio de cuerda vuela por el cuarto y un
-robotito camina solo. El otro padre sonrie desde la puerta y, en los
-rincones, unas ratas negras de ojos rojos la vigilan. Se usa en cap03_n05.
-
-Lo que se mueve: el dinosaurio volando, el robot caminando, las ratas que se
-asoman y el brillo de los botones del otro padre.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL OTRO CUARTO DE CORALINE."""
 
 import math
 
@@ -36,10 +27,7 @@ CAPAS = {}
 
 def dibujar_cuarto(lienzo: pygame.Surface, con_baul: bool = True) -> None:
 
-    """PARED AZUL CON ESTRELLAS, REPISAS CON JUGUETES, BAUL, PUERTA Y TAPETE.
-
-    con_baul en False deja el cuarto sin el baul parado (en el cap. 8 esta volteado).
-    """
+    """PARED AZUL CON ESTRELLAS, REPISAS CON JUGUETES, BAUL, PUERTA Y TAPETE."""
 
     degradado(lienzo, pygame.Rect(0, 0, ANCHO, Y_PISO), (40, 52, 110), COLOR_PARED, 14)
 
@@ -110,9 +98,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_dinosaurio(lienzo: pygame.Surface, tiempo: float) -> None:
 

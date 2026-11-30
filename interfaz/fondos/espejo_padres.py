@@ -1,16 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LOS PAPAS DE CORALINE ATRAPADOS EN EL ESPEJO.
-
-En el espejo del pasillo aparecen su mama y su papa, palidos, como atrapados
-del otro lado. Su papa escribe con el dedo en el vidrio empanado una sola
-palabra: AYUDANOS. El pasillo, el marco y el vidrio son los de
-espejo_pasillo.py; la mama es la de personajes.py (la misma de cap01 y
-cap03) y el papa de frente se dibuja aqui (en estudio_lluvioso.py solo se le
-ve de espaldas: sueter verde y pelo cafe). Se usa en cap05_n04.
-
-Lo que se mueve: los papas se desvanecen y vuelven a aparecer, el dedo del
-papa escribe la palabra letra por letra, le escurren gotitas y luego se
-borra para volver a empezar.
-"""
+"""FONDO DIBUJADO CON CODIGO: LOS PAPAS DE CORALINE ATRAPADOS EN EL ESPEJO."""
 
 import math
 
@@ -66,9 +54,7 @@ CICLO = ESCRIBIR + QUEDARSE + BORRARSE
 CAPAS = {}
 
 
-# --------------------------------------------------
 # LOS PAPAS DENTRO DEL ESPEJO
-# --------------------------------------------------
 
 def dibujar_papa_frente(lienzo: pygame.Surface, x: int) -> None:
 
@@ -136,9 +122,7 @@ def crear_fantasmas() -> pygame.Surface:
     return fantasmas
 
 
-# --------------------------------------------------
 # PARTE FIJA
-# --------------------------------------------------
 
 def crear_fijo() -> pygame.Surface:
 
@@ -166,9 +150,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def letras_escritas(tiempo: float) -> float:
 

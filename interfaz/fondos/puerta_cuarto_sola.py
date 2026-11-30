@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "VE A DORMIR. MAÑANA ESTARAS DE MEJOR HUMOR".
-
-El pasillo lila de la otra casa (la pared de despedida_otros.py). La otra
-madre tiene una sonrisa enorme, todavia mas grande que antes, y apunta hacia
-la puerta del otro cuarto, que se esta abriendo sola: sale luz tibia y unas
-estrellitas del papel tapiz. Coraline voltea hacia la puerta. Se usa en
-cap05_r19.
-
-Lo que se mueve: la puerta se abre despacio y se vuelve a entornar (ciclo de
-6 s), la luz que sale de ella, las chispitas y los botones de la otra madre.
-"""
+"""FONDO DIBUJADO CON CODIGO: "VE A DORMIR. MAÑANA ESTARAS DE MEJOR HUMOR"."""
 
 import math
 

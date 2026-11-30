@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA OTRA MADRE ADIVINA TODO ANTES DE TIEMPO.
-
-El pasillo lila del espejo (espejo_otra_madre.py). Coraline empieza una
-adivinanza (su globo tiene un "?" y un renglon a medio escribir), pero la
-otra madre ya contesto: su globo tiene un foquito prendido y una palomita
-verde, y se rie ("JA JA"). Coraline pierde la paciencia: le sale una venita
-de enojo. Se usa en cap06_r16.
-
-Lo que se mueve: el renglon de Coraline se escribe y se corta, la palomita
-aparece antes de tiempo, la risa sube y la venita late.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA OTRA MADRE ADIVINA TODO ANTES DE TIEMPO."""
 
 import math
 

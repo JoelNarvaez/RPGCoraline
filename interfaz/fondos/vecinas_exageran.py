@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "LAS VECINAS EXAGERAN TODO PORQUE FUERON ACTRICES".
-
-La sala de la tele con la mama y su cafe (tele_ramas.py). La mama escucha a
-medias y explica que las vecinas hacen drama de todo: en su globo aparecen
-las dos mascaras del teatro (la que rie y la que llora) y despues un
-estornudo dramatico (para ellas hasta un resfriado es una tragedia).
-Coraline no queda convencida ("..."). Se usa en cap02_r06.
-
-Lo que se mueve: el globo que cambia de las mascaras al estornudo (ciclo de
-6 s), el vapor del cafe y los puntitos de Coraline.
-"""
+"""FONDO DIBUJADO CON CODIGO: "LAS VECINAS EXAGERAN TODO PORQUE FUERON ACTRICES"."""
 
 import pygame
 

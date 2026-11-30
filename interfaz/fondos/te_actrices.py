@@ -1,12 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL TE CON LAS SENORITAS SPINK Y FORCIBLE.
-
-Coraline toma el te en la sala de las actrices: la senorita Forcible detras
-de la mesita, la senorita Spink a un lado y un perrito al frente. Se usa en
-cap02_n03. La sala, la mesa y Coraline estan en sala_actrices.py; las
-vecinas y el perro en personajes.py.
-
-Lo que se mueve: el vapor de la tetera, la cola del perro y los parpadeos.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL TE CON LAS SENORITAS SPINK Y FORCIBLE."""
 
 import pygame
 

@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE APLAUDE SIN PODER PARAR.
-
-Acercamiento a la fila de adelante del teatro durante la funcion rara (el
-escenario de teatro_funcion.py queda al fondo). Coraline esta sentada en una
-butaca de la orilla, junto a los perros, aplaudiendo con las palmas rojas. El perro de junto
-la mira sonriendo y le ofrece otra bolsita de chocolates. Se usa en cap04_r04.
-
-chocolate_nada.py (cap04_r14) usa crear_escena() con otro acercamiento.
-
-Lo que se mueve: los aplausos de Coraline (muy rapidos), el resplandor del
-truco en el escenario y la cola del perro.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE APLAUDE SIN PODER PARAR."""
 
 import math
 

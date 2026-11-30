@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL POZO VISTO DESDE ARRIBA, EN EL PASTO.
-
-Es el fondo del minijuego cap13_m01: Coraline llega al pozo con el mantel
-bajo el brazo y tiene que taparle la boca sin que se note el agujero. Se ve
-desde arriba, como si ella estuviera parada a la orilla: el pasto del claro,
-matas altas, florecitas y, en medio a la derecha, el aro de piedras con musgo
-y la boca negra del pozo (justo donde el minijuego espera el mantel). Abajo
-a la izquierda se ve la sombra de Coraline. El mantel lo dibuja el minijuego.
-
-Lo que se mueve: las matas de pasto que se mecen, una mariposa y el aire
-frio que sale del pozo.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL POZO VISTO DESDE ARRIBA, EN EL PASTO."""
 
 import math
 import random
@@ -22,7 +11,7 @@ from interfaz.fondos.pintura import COLOR_CONTORNO
 from interfaz.fondos.pintura import mezclar, orillas_oscuras, mostrar
 from interfaz.fondos import jardin_pozo
 
-# EL MINIJUEGO PONE LA ZONA DEL POZO EN (ANCHO - 300, ALTO / 2) DE LA VENTANA (EL LIENZO ES LA MITAD)
+# DONDE EL MINIJUEGO PONE LA ZONA DEL POZO
 POZO = ((config.ANCHO - 300) // 2, config.ALTO // 4)
 RADIO = 36
 

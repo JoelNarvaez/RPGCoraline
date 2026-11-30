@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LOS FANTASMAS SE VAN BORRANDO.
-
-El hueco de hueco_espejo.py visto de cerca (al doble). La nina de la cofia
-explica que, si nadie encuentra sus almas, se van borrando: "PRIMERO EL
-NOMBRE...". El mas pequeno ya casi no se ve: se le desprenden pedacitos de
-luz que suben y se apagan. Coraline lo mira con tristeza. Se usa en
-cap07_r13.
-
-Lo que se mueve: el pequeno se apaga y se vuelve a prender, cada vez menos;
-sus pedacitos suben; los otros dos tambien sueltan algunos, mas despacio.
-"""
+"""FONDO DIBUJADO CON CODIGO: LOS FANTASMAS SE VAN BORRANDO."""
 
 import math
 

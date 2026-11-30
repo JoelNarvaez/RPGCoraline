@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LAS VECINAS DE ABAJO Y UN CARAMELO QUE SABE A POLVO.
-
-La sala de las actrices (sala_ramas.py), sin la mesita: la senorita Spink,
-rodeada de sus perros escoceses viejos, le ofrece a Coraline un caramelo duro
-envuelto en celofan; del caramelo sale una nubecita de polvo. Detras, la
-senorita Forcible la saluda: "¡HOLA, CAROLINE!". Se usa en cap01_r08.
-
-Lo que se mueve: el polvo que sale del caramelo, el brillo del celofan, el
-saludo que aparece, los perros y los parpadeos.
-"""
+"""FONDO DIBUJADO CON CODIGO: LAS VECINAS DE ABAJO Y UN CARAMELO QUE SABE A POLVO."""
 
 import math
 

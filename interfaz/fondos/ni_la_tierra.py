@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: AQUI NI LA TIERRA LE HACE CASO.
-
-La escalera del otro mundo (escalera_otra.py). Coraline desea con todas sus
-fuerzas que se la trague la tierra: en su nube se ve ella cayendo por un
-agujero... pero el piso del descanso no se abre (un hoyito dibujado a lapiz
-que se borra). La tos se oye de nuevo, mas cerca: un "COF" grande junto a
-ella. Se usa en cap10_r18.
-
-Lo que se mueve (ciclo de 6 s): la nube con Coraline que cae, el hoyito que
-se dibuja y se borra en el piso, el "COF" cercano y el polvo.
-"""
+"""FONDO DIBUJADO CON CODIGO: AQUI NI LA TIERRA LE HACE CASO."""
 
 import math
 

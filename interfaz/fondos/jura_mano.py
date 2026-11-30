@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "LO JURO POR MI MANO DERECHA".
-
-La cocina del desayuno (cocina_ramas.py) con la otra madre jurando con la
-mano en alto (como en trato_juego.py). Primero jura por la tumba de su
-madre: en su globo sale una lapida, y Coraline niega con la cabeza. Luego
-jura por su mano derecha: el globo cambia a una mano de dedos larguisimos, y
-Coraline, sin saber por que, le cree. Se usa en cap08_r09.
-
-Lo que se mueve (ciclo de 7 s): los dos globos, las rayitas de "no" sobre
-Coraline, el destello en la mano levantada y los botones.
-"""
+"""FONDO DIBUJADO CON CODIGO: "LO JURO POR MI MANO DERECHA"."""
 
 import math
 

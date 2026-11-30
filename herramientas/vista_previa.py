@@ -1,15 +1,4 @@
-"""Abre el juego directo en una escena, para probar diseños sin jugar desde el inicio.
-
-Ejecutar con:
-    python -m herramientas.vista_previa cap08_n03             (abre la ventana ahí)
-    python -m herramientas.vista_previa cap08_n03 --captura   (guarda capturas/cap08_n03.png)
-
-Con --captura no abre ventana: dibuja la escena con el texto completo y las
-opciones visibles, y guarda la imagen en la carpeta capturas/.
-
-La partida empieza nueva (inventario vacío, estadísticas iniciales), así que
-las opciones con "requiere" pueden no aparecer.
-"""
+"""Abre el juego directo en una escena, para probar diseños sin jugar desde el inicio."""
 
 import os
 import sys

@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "ALLA, DEL OTRO LADO. AQUI ESTOY YO. YO SOY LA OTRA".
-
-La cocina del otro mundo (otra_cocina.py). Coraline pregunto por su mama de
-verdad. La otra madre contesta sin dejar de sonreir: en su globo, una puerta
-pequena con, del otro lado y muy lejos, la casa de Coraline con dos
-figuritas chiquitas (sus papas). Luego el globo cambia: un dedo que se
-señala a si misma, con dos botones (yo soy la otra). Se usa en cap03_r23.
-
-Lo que se mueve (ciclo de 7 s): los dos globos, el vapor del pollo, la vela
-y los botones.
-"""
+"""FONDO DIBUJADO CON CODIGO: "ALLA, DEL OTRO LADO. AQUI ESTOY YO. YO SOY LA OTRA"."""
 
 import pygame
 

@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "SI ELLA TE DEJA. Y NO TE VA A DEJAR".
-
-En la orilla del fin del mundo (como fin_del_mundo.py), el gato sentado en
-el pasto, grande y en primer plano, se lame una pata como si no hubiera
-dicho nada importante. En su nube: la puerta pequeña por la que entro
-Coraline, cerrada con un boton negro como candado. Coraline lo escucha, mas
-atras. Se usa en cap06_r11 ("espejo": true, como cap06_n02).
-
-Lo que se mueve: la pata sube a la boca y baja, la lengüita, la cola y el
-boton de la nube que brilla.
-"""
+"""FONDO DIBUJADO CON CODIGO: "SI ELLA TE DEJA. Y NO TE VA A DEJAR"."""
 
 import math
 

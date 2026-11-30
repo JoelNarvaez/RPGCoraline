@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "SI NO QUIERES VERLO, ME LO COMO".
-
-La escalera del otro mundo (escalera_otra.py). Coraline, con los ojos
-cerrados, pregunta quien es. Desde lo oscuro, una voz que conoce bien
-contesta un poco ofendida: "ME LO COMO". Algo pequeño cae rebotando por los
-escalones hasta quedar junto a ella: una canica que brilla. Se usa en
-cap10_r12.
-
-Lo que se mueve (ciclo de 6 s): el globo de la voz, la canica que rebota de
-escalon en escalon con un "tic" en cada golpe, los ojos del gato y el polvo.
-"""
+"""FONDO DIBUJADO CON CODIGO: "SI NO QUIERES VERLO, ME LO COMO"."""
 
 import math
 

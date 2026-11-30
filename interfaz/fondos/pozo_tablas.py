@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL POZO TAPADO CON TABLAS, AL ATARDECER.
-
-Ya se oyo el golpe lejano en el fondo del pozo. Coraline lo tapo con unas
-tablas viejas, para que nadie caiga ahi ni nada pueda salir, y regresa a casa
-justo a tiempo para la cena. El cielo esta naranja y morado, en la casa rosa
-de verdad (la de regreso_niebla.py) ya hay luces prendidas y salen
-luciernagas del pasto. Del pozo sale, de vez en cuando, un ecito: "pum".
-Se usa en cap13_n04 y en su rama cap13_r04.
-
-Lo que se mueve: Coraline caminando hacia la casa, las luciernagas, el pasto,
-las ventanas tibias y el eco del pozo.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL POZO TAPADO CON TABLAS, AL ATARDECER."""
 
 import math
 

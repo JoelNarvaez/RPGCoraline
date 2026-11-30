@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: VOCES DETRAS DE LA PUERTA... Y UN LADRIDO EN LA NARIZ.
-
-El pasillo con la puerta de las vecinas (puerta_vecinas.py). Del otro lado
-discuten: un globo verde (la senorita Forcible: "DEBERIA SABERLO") y uno
-lila (la senorita Spink: "LA VAN A ASUSTAR"). Los perros olfatean por debajo
-de la puerta y, de pronto, uno ladra justo frente a la nariz de Coraline:
-"¡GUAU!" enorme y Coraline brinca para atras. Se usa en cap02_r16.
-
-Lo que se mueve (ciclo de 7 s): los dos globos por turnos, la nariz del perro
-en la rendija, y luego el ladrido con el susto.
-"""
+"""FONDO DIBUJADO CON CODIGO: VOCES DETRAS DE LA PUERTA... Y UN LADRIDO EN LA NARIZ."""
 
 import math
 

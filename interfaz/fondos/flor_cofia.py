@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "TU TAMPOCO TIENES QUE JUGAR LIMPIO". UNA FLOR EN EL PELO.
-
-El prado del sueno (picnic_prado.py), mas de cerca. La nina de la cofia
-flota junto a Coraline y le pone una florecita en el pelo; los otros dos
-ninos miran desde el mantel. La otra madre nunca jugo limpio: en la nube
-de la nina, una balanza chueca. Se usa en cap12_r03.
-
-Lo que se mueve: la flor que brilla, las chispitas, los ninos que flotan,
-la balanza que se ladea y los petalos del aire.
-"""
+"""FONDO DIBUJADO CON CODIGO: "TU TAMPOCO TIENES QUE JUGAR LIMPIO". UNA FLOR EN EL PELO."""
 
 import math
 

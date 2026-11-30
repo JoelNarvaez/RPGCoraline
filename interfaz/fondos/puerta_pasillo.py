@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA OTRA MADRE ABRE LA PUERTA... Y SOLO HAY PASILLO.
-
-El salon de la otra madre (salon_otro.py). Sonriendo, la otra madre saco la
-llave negra (le cuelga de las manos) y abrio la puerta pequena para
-demostrarle a Coraline que se equivoca: detras solo esta el pasillo oscuro,
-del que sale aire frio. Coraline, con el gato en brazos, sabe que tiene una
-sola oportunidad: el gato tiene las orejas atentas y la cola inquieta. Se
-usa en cap11_n03 y en su rama cap11_r03.
-
-Lo que se mueve: el aire frio que sale del pasillo, la llave que se mece y
-brilla, la sonrisa de la otra madre, el gato y la chispa de "ahora o nunca".
-"""
+"""FONDO DIBUJADO CON CODIGO: LA OTRA MADRE ABRE LA PUERTA... Y SOLO HAY PASILLO."""
 
 import math
 

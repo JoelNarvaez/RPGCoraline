@@ -1,20 +1,4 @@
-"""PARTES COMPARTIDAS: LAS RAMAS DEL TEATRO DE LAS VECINAS (CAPITULO 4).
-
-Todas usan el teatro de teatro_vecinas.py (pared, arco, cortinas, tarima y
-butacas) y a los personajes de personajes.py. Aqui solo esta lo que se
-repite entre ellas:
-
-- PERROS_ATRAS / PERROS_DELANTE: donde se sientan los perros (los mismos
-  lugares que en teatro_vecinas).
-- dibujar_perros(): los perros, cada uno a su tiempo o todos a la vez (como
-  un solo perro), con ojos rojos o amarillos si hace falta.
-- dibujar_ojos_perros(): solo los ojos, para cuando la sala esta a oscuras.
-- coraline_en_butaca(): Coraline sentada en una butaca de la fila de
-  adelante (se ve de la cintura para arriba, detras del respaldo).
-- dibujar_bolsita(): la bolsita de chocolates, en cualquier lugar.
-
-Lo de teatro_vecinas.py y teatro_funcion.py no cambio.
-"""
+"""PARTES COMPARTIDAS: LAS RAMAS DEL TEATRO DE LAS VECINAS (CAPITULO 4)."""
 
 import math
 

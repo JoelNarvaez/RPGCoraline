@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "ADIOS". EL POZO NO CONTESTA, Y ESO ESTA MUY BIEN.
-
-El claro con el pozo tapado de tablas (pozo_tablas.py), ya anocheciendo.
-Coraline, parada junto al pozo, se inclina un poquito y le dice "ADIOS".
-No sabe a quien: a la mano, a la llave o a la otra madre. Del pozo no sale
-nada: solo tres puntitos de silencio que aparecen y se borran. Se usa en
-cap13_r16.
-
-Lo que se mueve: el globo del adios que se desvanece, los puntitos del
-silencio, las luciernagas y el viento en el pasto.
-"""
+"""FONDO DIBUJADO CON CODIGO: "ADIOS". EL POZO NO CONTESTA, Y ESO ESTA MUY BIEN."""
 
 import math
 

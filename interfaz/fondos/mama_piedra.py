@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA MAMA MIRA LA PIEDRA A CONTRALUZ.
-
-La sala de la tele (tele_ramas.py). La mama, ahora mirando hacia la ventana,
-sostiene la piedra con agujero frente a la luz: por el agujero pasa un rayito
-de luz que cae en el piso, junto a Coraline. "Que bonita". Coraline la mira; la mama se la va a
-devolver y le pide que la cuide. Se usa en cap02_r26.
-
-Lo que se mueve: el rayo de luz que pasa por el agujero (late), motitas de
-polvo dentro del rayo, el destello verde de la piedra.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA MAMA MIRA LA PIEDRA A CONTRALUZ."""
 
 import math
 

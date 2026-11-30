@@ -1,15 +1,4 @@
-"""Animaciones del juego.
-
-- Máquina de escribir: el texto del nodo aparece letra por letra.
-- Desvanecer: al llegar a un nodo nuevo, la pantalla aparece desde negro.
-- Mensaje: un aviso corto abajo de la pantalla ("Partida guardada").
-
-Los valores de cada animación se guardan en el contexto y avanzan con `dt`,
-los segundos que pasaron desde la vuelta anterior. Así la animación va
-igual de rápido en cualquier computadora.
-
-Responsable: Persona A
-"""
+"""Animaciones del juego."""
 
 import pygame
 
@@ -23,7 +12,7 @@ def reiniciar(contexto: dict) -> None:
     contexto["transparencia"] = 255.0
 
 
-# ------------------------------------------------------------ Máquina de escribir
+# MÁQUINA DE ESCRIBIR
 
 def avanzar_maquina_escribir(contexto: dict, dt: float, total_letras: int) -> None:
     """Suma letras según LETRAS_POR_SEGUNDO, sin pasarse de `total_letras`."""
@@ -43,7 +32,7 @@ def texto_terminado(contexto: dict, total_letras: int) -> bool:
     return contexto["letras_visibles"] >= total_letras
 
 
-# ------------------------------------------------------------ Desvanecer
+# DESVANECER
 
 def avanzar_desvanecer(contexto: dict, dt: float) -> None:
     """Baja "transparencia" de 255 a 0 en DURACION_DESVANECER segundos."""
@@ -60,7 +49,7 @@ def dibujar_desvanecer(ventana: pygame.Surface, transparencia: float) -> None:
         dibujo.dibujar_capa(ventana, (0, 0, 0), int(transparencia))
 
 
-# ------------------------------------------------------------ Mensajes
+# MENSAJES
 
 def mostrar_mensaje(contexto: dict, texto: str) -> None:
     """Muestra un aviso por DURACION_MENSAJE segundos."""

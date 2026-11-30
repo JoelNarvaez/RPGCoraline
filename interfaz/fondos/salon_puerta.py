@@ -1,12 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL SALON Y LA PUERTA CERRADA.
-
-Coraline, con su libreta, mira la puerta pequena que acaba de encontrar. A la
-derecha se asoma la entrada de la cocina con luz calida, y en lo alto del
-marco cuelga la llave negra con un brillo. Se usa en cap01_n04.
-
-Los colores siguen la ultima escena del recorrido de puertas (verde azulado
-y penumbra) para que se sienta el mismo lugar.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL SALON Y LA PUERTA CERRADA."""
 
 import math
 
@@ -28,9 +20,7 @@ COLOR_LUZ_CALIDA = (255, 196, 120)
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTE FIJA
-# --------------------------------------------------
 
 def dibujar_pared(lienzo: pygame.Surface) -> None:
 
@@ -115,10 +105,7 @@ def dibujar_puerta(lienzo: pygame.Surface) -> None:
 
 def dibujar_cocina(lienzo: pygame.Surface, con_llave: bool) -> None:
 
-    """ENTRADA DE LA COCINA CON LUZ CALIDA Y EL CLAVO DE LA LLAVE.
-
-    Con con_llave = False solo se dibuja el clavo (la llave la tiene la mama).
-    """
+    """ENTRADA DE LA COCINA CON LUZ CALIDA Y EL CLAVO DE LA LLAVE."""
 
     # MARCO
     pygame.draw.rect(lienzo, (176, 168, 150), (COCINA.x - 10, COCINA.y - 12, COCINA.width + 20, COCINA.height + 12))
@@ -205,9 +192,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_polvo(lienzo: pygame.Surface, tiempo: float) -> None:
 
@@ -240,9 +225,7 @@ def dibujar_destello_llave(lienzo: pygame.Surface, tiempo: float) -> None:
         pygame.draw.line(lienzo, (255, 250, 220), (x, y - tamano), (x, y + tamano))
 
 
-# --------------------------------------------------
 # DIBUJAR
-# --------------------------------------------------
 
 def dibujar(ventana: pygame.Surface) -> None:
 

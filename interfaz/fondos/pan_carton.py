@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL PAN DE SU COCINA SABE A CARTON.
-
-El salon de la puerta pequena (salon_partes.py) de noche. Coraline se come
-un pan duro de su cocina (sabe a carton comparado con ese olor): mordidas
-que caen como migajas. La puerta pequena ya esta entreabierta otra vez y
-por la rendija sale una luz calida que la llama. Se usa en cap03_r18.
-
-Lo que se mueve: el pan que sube a la boca y le quedan mordidas, las migajas
-que caen, la luz de la rendija que late y el polvo dentro de la luz.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL PAN DE SU COCINA SABE A CARTON."""
 
 import math
 

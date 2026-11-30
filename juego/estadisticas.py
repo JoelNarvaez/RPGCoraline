@@ -1,12 +1,6 @@
-"""Estadísticas de Coraline. Abren o bloquean opciones según su valor.
-
-No usa pygame: las barras que se ven en pantalla están en interfaz/pantalla_inventario.py
-
-Responsable: Persona B
-"""
+"""Estadísticas de Coraline. Abren o bloquean opciones según su valor."""
 
 # Valores con los que empieza una partida nueva.
-# PENDIENTE: confirmar entre los dos qué estadísticas se usan.
 ESTADISTICAS_INICIALES: dict = {
     "valentia": 0,
     "cordura": 10,
@@ -16,6 +10,12 @@ ESTADISTICAS_INICIALES: dict = {
 # Rango de cada estadística (propuesta: confirmar entre los dos).
 VALOR_MINIMO: int = 0
 VALOR_MAXIMO: int = 10
+
+# Limites para elegir el final (ver motor.elegir_final).
+CORDURA_FINAL_PESADILLAS: int = 2   # cordura igual o menor: final agridulce
+CORDURA_FINAL_BUENO: int = 8        # cordura igual o mayor...
+GATO_FINAL_BUENO: int = 9           # ...y confianza del gato igual o mayor: final bueno
+CORDURA_FINAL_FAMILIA: int = 6      # con el recuerdo mama_le_creyo: final de la familia
 
 
 def cumple_requisito(estado: dict, nombre: str, minimo: int) -> bool:

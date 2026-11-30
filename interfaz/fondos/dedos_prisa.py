@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LOS DEDOS LARGOS SE MUEVEN SOLOS, COMO CON PRISA.
-
-La cocina del desayuno (cocina_ramas.py) vista de cerca (al doble): la otra
-madre repite el juramento con la mano derecha en alto, despacio y sin dejar
-de sonreir. Sobre su mano se dibujan sus dedos largos y palidos, que se
-mueven solos, cada uno a su ritmo, como si tuvieran prisa por algo. Se usa
-en cap08_r11.
-
-Lo que se mueve: los cinco dedos (cada uno se dobla y se estira por su
-cuenta), rayitas de movimiento cuando se agitan, los botones y el vapor.
-"""
+"""FONDO DIBUJADO CON CODIGO: LOS DEDOS LARGOS SE MUEVEN SOLOS, COMO CON PRISA."""
 
 import math
 

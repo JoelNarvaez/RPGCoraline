@@ -1,18 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA ROPA MARAVILLOSA, VISTA POR LA PIEDRA.
-
-Desde los ojos de Coraline, el armario del otro cuarto (cuarto_manana.py) de
-cerca. Afuera de la piedra, la ropa nueva brilla con sus colores bonitos y
-falsos. Por el agujero de la piedra se ve como es de verdad: gris y vieja,
-como trapos que alguien uso hace mucho tiempo, con agujeros y remiendos.
-La mano de Coraline (con la manga de su bata verde) sostiene la piedra.
-Se usa en cap06_r06.
-
-Aqui tambien esta componer_vista(), que usa cajita_baul.py (cap06_r08) para
-ver el baul de juguetes por la piedra.
-
-Lo que se mueve: la piedra tiembla un poquito en la mano y las estrellitas
-falsas del sueter brillan afuera del agujero.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA ROPA MARAVILLOSA, VISTA POR LA PIEDRA."""
 
 import math
 
@@ -33,9 +19,7 @@ COLOR_VERDAD = (150, 150, 172)
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTES COMPARTIDAS CON cajita_baul.py
-# --------------------------------------------------
 
 def preparar_capas(cerca: pygame.Surface, clave: str) -> None:
 
@@ -90,9 +74,7 @@ def dibujar_mano_bata(lienzo: pygame.Surface, centro: tuple, radio: int) -> None
     pegar_con_contorno(lienzo, capa)
 
 
-# --------------------------------------------------
 # ESTA ESCENA
-# --------------------------------------------------
 
 def dibujar_trapos(verdad: pygame.Surface) -> None:
 

@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL PASILLO ES MAS LARGO DE REGRESO.
-
-El salon con la puerta abierta al pasillo de piedra (pasillo_oscuro.py),
-volteado como en las otras ramas del regreso. Coraline sale corriendo del
-pasillo, pero el pasillo se estira detras de ella (sus marcos se separan,
-como si se alargara). El olor de la comida la persigue en rizos calidos, y
-desde el fondo la otra madre la llama: "¡SE TE ENFRIA!". Se usa en
-cap03_r05.
-
-Lo que se mueve: Coraline corriendo con saltitos y rayas, los marcos del
-pasillo que se estiran, los rizos de olor que la siguen y el globo.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL PASILLO ES MAS LARGO DE REGRESO."""
 
 import math
 

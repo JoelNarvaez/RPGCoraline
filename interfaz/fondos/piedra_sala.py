@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA SALA DE LAS ACTRICES VISTA POR LA PIEDRA.
-
-Se ve desde los ojos de Coraline, como en vista_piedra.py: la sala de
-sala_actrices.py de cerca (agrandada x2), con las dos vecinas viejitas.
-Coraline acaba de recibir la piedra y se la lleva al ojo. Por el agujero la
-sala se ve gris, como una foto vieja, y en lugar de las senoritas Spink y
-Forcible se ven las muchachas que fueron, como en sus carteles (las vecinas
-jovenes de personajes.py). Se usa en cap02_r05.
-
-Lo que se mueve: la piedra pasa despacio de una vecina a la otra, con un
-temblorcito de la mano.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA SALA DE LAS ACTRICES VISTA POR LA PIEDRA."""
 
 import math
 

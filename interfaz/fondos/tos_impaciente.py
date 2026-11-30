@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: UNA TOS IMPACIENTE Y ORGULLOSA.
-
-La escalera del otro mundo (escalera_otra.py). Coraline sigue sentada con
-los ojos apretados (rayitas de esfuerzo junto a los ojos): no quiere ver otra
-rata ni otra trampa. Desde lo oscuro, abajo, alguien muy orgulloso tose para
-que lo miren: "COF" cada vez mas grande y mas seguido, y dos ojos azules que
-se entrecierran de impaciencia. Se usa en cap10_r03.
-
-Lo que se mueve: los "COF" que salen cada vez mas grandes (ciclo de 6 s), los
-ojos del gato que se entrecierran, las rayitas de Coraline y el polvo.
-"""
+"""FONDO DIBUJADO CON CODIGO: UNA TOS IMPACIENTE Y ORGULLOSA."""
 
 import math
 

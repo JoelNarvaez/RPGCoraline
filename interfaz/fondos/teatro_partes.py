@@ -1,12 +1,4 @@
-"""PARTES DEL TEATRO ABANDONADO PARA LAS RAMAS DEL CAPITULO 8.
-
-Las ramas del teatro (cap08_r14 a r18) pasan en el teatro de
-teatro_abandonado.py. Aqui esta lo que se repite:
-
-- crear_base(): el teatro frio con telaranas, los perros quietos y la luz
-  palida del escenario (sin Coraline ni criatura).
-- dibujar_linterna() y cono_de_luz(): la linterna de Coraline y su haz.
-"""
+"""PARTES DEL TEATRO ABANDONADO PARA LAS RAMAS DEL CAPITULO 8."""
 
 import math
 

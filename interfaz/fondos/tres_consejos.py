@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LOS TRES CONSEJOS DE LOS FANTASMAS.
-
-El hueco de hueco_espejo.py visto de cerca (al doble). Los tres hablan a la
-vez y cada uno deja su consejo en un globo con dibujo: un plato de comida
-tachado (no comas nada que ella te de), una sonrisa roja tachada (no le
-creas cuando sonrie) y un trofeo con una mano de dedos largos encima (ella
-siempre juega para ganar). Coraline se lo graba con cara seria. Se usa en
-cap07_r16.
-
-Lo que se mueve: los globos salen uno por uno y luego los tres juntos
-(ciclo de 7 s); el trofeo brilla y los fantasmas flotan.
-"""
+"""FONDO DIBUJADO CON CODIGO: LOS TRES CONSEJOS DE LOS FANTASMAS."""
 
 import math
 

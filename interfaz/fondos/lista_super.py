@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA LISTA DEL SUPER CON LA LETRA DE LA MAMA.
-
-Muy de cerca, sobre la silla del pasillo: la bolsa roja de la mama abierta
-(la de abrigo_bolsa.py), con las llaves y la cartera adentro. Las manos de
-Coraline sostienen la lista del super, escrita con la letra de su mama:
-LECHE, PAN, GUANTES VERDES. Coraline se queda mirando la ultima linea mucho
-rato. Se usa en cap05_r18.
-
-Lo que se mueve: la hoja tiembla un poquito en las manos, la ultima linea
-brilla suave y las llaves reflejan la luz.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA LISTA DEL SUPER CON LA LETRA DE LA MAMA."""
 
 import math
 

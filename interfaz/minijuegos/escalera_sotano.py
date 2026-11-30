@@ -1,25 +1,4 @@
-"""Minijuego "escalera_sotano": subir la escalera del sótano sin que te oiga el otro padre.
-
-Pixel art dibujado con código, con la misma técnica que los fondos de las
-escenas (lienzo de 640x360 escalado x2, capa fija + lo que se mueve).
-Es el sótano de sotano.py. Lo que queda del otro padre anda a ciegas por el
-piso: no ve, pero oye. Como en el libro, Coraline tiene que quedarse muy
-quieta cuando la busca y subir cuando no la escucha.
-
-- Mantener presionado Espacio (o el clic) = Coraline sube la escalera.
-- La criatura camina tanteando, de pronto se detiene (aviso) y se pone a
-  escuchar (salen ondas de su cabeza). Si Coraline se mueve mientras
-  escucha, la oye: se lanza contra la escalera, Coraline resbala unos
-  escalones y pierde una vida.
-- Gana al llegar a la puerta de arriba. Pierde sin vidas o sin tiempo.
-
-En el nodo:
-  "tipo": "escalera_sotano"
-  "instruccion": texto que se muestra antes de empezar
-  "tiempo": segundos
-
-Responsable: Persona A
-"""
+"""Minijuego "escalera_sotano": subir la escalera del sótano sin que te oiga el otro padre."""
 
 import math
 import random
@@ -49,7 +28,7 @@ ALTOS: dict = {"busca": 80, "aviso": 86, "escucha": 94, "lanza": 98}
 CAPAS: dict = {}
 
 
-# ------------------------------------------------------------ parte fija
+# PARTE FIJA
 
 def crear_fijo() -> pygame.Surface:
     lienzo: pygame.Surface = pygame.Surface((ANCHO, ALTO))
@@ -58,7 +37,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# ------------------------------------------------------------ el juego
+# EL JUEGO
 
 def cambiar_estado(juego: dict, estado: str) -> None:
     """La criatura pasa a otro estado y se sortea cuánto va a durar."""
@@ -155,7 +134,7 @@ def actualizar(juego: dict, dt: float) -> None:
             juego["resultado"] = "fallo"
 
 
-# ------------------------------------------------------------ lo que se mueve
+# LO QUE SE MUEVE
 
 def dibujar_ondas(lienzo: pygame.Surface, juego: dict) -> None:
     """Cuando escucha, salen ondas de su cabeza (como si oyera todo el sótano)."""

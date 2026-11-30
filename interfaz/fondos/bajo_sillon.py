@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: DOS PUNTITOS ROJOS DEBAJO DEL SILLON.
-
-La sala de sala_tele.py a medianoche: todo apagado, solo entra la luz de la
-luna por la ventana. Coraline, en pijama (la de pasillo_noche.py), mira el
-hueco oscuro debajo del sillon, donde se metio algo pequeno. Ahi brillan dos
-puntitos rojos que se apagan, y sale una cancioncita que no se entiende. Se
-usa en cap01_r24.
-
-Lo que se mueve: los ojitos rojos (se prenden, parpadean y se apagan) y las
-notitas oscuras que salen de debajo del sillon.
-"""
+"""FONDO DIBUJADO CON CODIGO: DOS PUNTITOS ROJOS DEBAJO DEL SILLON."""
 
 import math
 
@@ -67,9 +57,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_ojitos(lienzo: pygame.Surface, tiempo: float) -> None:
 

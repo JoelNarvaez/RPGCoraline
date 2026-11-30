@@ -1,16 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: ALGO SE ARRASTRA DEBAJO DE LOS MUEBLES.
-
-Otra vez el salon de verdad (salon_puerta.py), unos dias despues, ya de
-noche y con la lampara prendida. Todo parece normal, pero no lo es: debajo
-del sofa se asoman y se esconden unas puntitas blancas de unas rojas, se oyen
-golpecitos en el piso ("tic, tic") y algo hace un bulto que avanza por debajo
-del tapete. Coraline lo mira desde la orilla, con un signo de pregunta: sabe
-que algo cruzo la puerta antes de que se cerrara. Se usa en cap12_n04 y en su
-rama cap12_r04.
-
-Lo que se mueve: las puntitas de los dedos, los "tic" del piso, el bulto
-debajo del tapete, la luz de la lampara y el signo de pregunta.
-"""
+"""FONDO DIBUJADO CON CODIGO: ALGO SE ARRASTRA DEBAJO DE LOS MUEBLES."""
 
 import math
 
@@ -86,9 +74,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_dedos(lienzo: pygame.Surface, tiempo: float) -> None:
 

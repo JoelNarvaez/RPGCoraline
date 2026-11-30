@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE DESPIERTA EN EL OTRO CUARTO.
-
-Es el mismo cuarto azul con estrellas de otro_cuarto.py (cap03_n05), pero de
-manana: el sol entra por la ventana y cae sobre la cama deshecha. El armario
-esta abierto y tiene la ropa maravillosa: pantalones de terciopelo negro, un
-sueter gris con estrellitas y unas botas naranjas brillantes. Coraline, en
-pijama (la de pasillo_noche.py), se queda mirandolas. Se usa en cap06_n01 y
-en su rama cap06_r01.
-
-Lo que se mueve: polvo en los rayos de sol, las estrellitas del sueter que
-brillan, el destello de las botas y el dinosaurio de cuerda de otro_cuarto.py.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE DESPIERTA EN EL OTRO CUARTO."""
 
 import math
 
@@ -40,9 +29,7 @@ BOTAS = [(574, 284), (594, 284)]
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTE FIJA
-# --------------------------------------------------
 
 def dibujar_pared(lienzo: pygame.Surface) -> None:
 
@@ -186,9 +173,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_polvo(lienzo: pygame.Surface, tiempo: float) -> None:
 

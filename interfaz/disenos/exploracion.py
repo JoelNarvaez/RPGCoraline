@@ -1,8 +1,4 @@
-"""DISENO EXPLORACION: PANELES OSCUROS A LA IZQUIERDA Y EL ESCENARIO LIBRE.
-
-Pensado para fondos donde la imagen ya muestra a Coraline o el lugar
-importa, por eso no dibuja al personaje.
-"""
+"""DISENO EXPLORACION: PANELES OSCUROS A LA IZQUIERDA Y EL ESCENARIO LIBRE."""
 
 import pygame
 

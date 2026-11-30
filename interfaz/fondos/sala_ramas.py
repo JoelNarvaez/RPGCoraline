@@ -1,15 +1,4 @@
-"""PARTES DE LA SALA DE LAS ACTRICES PARA LAS RAMAS DE LOS CAPITULOS 1 Y 2.
-
-Las ramas del te con las vecinas (cap01_r08, r26 y cap02_r04, r19 a r24)
-pasan en la sala de sala_actrices.py. Aqui esta lo que se repite:
-
-- crear_sala(): la sala con la senorita Spink y la senorita Forcible en la
-  pose que se pida, la mesita del te (si se quiere) y Coraline.
-- ojos(): los ojos de las dos vecinas, que parpadean.
-- boca_spink(), boca_forcible(): de donde salen sus globos.
-
-Las posiciones son las de te_actrices.py.
-"""
+"""PARTES DE LA SALA DE LAS ACTRICES PARA LAS RAMAS DE LOS CAPITULOS 1 Y 2."""
 
 import pygame
 

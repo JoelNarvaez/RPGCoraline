@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CUATRO RAYITAS EN UN LADRILLO.
-
-Acercamiento a los ladrillos detras de la puerta del salon (la escena de
-ladrillos_palido.py). Estan frios y secos, como siempre, pero en uno hay una
-marca nueva: cuatro rayitas, como de unas uñas largas. Por la orilla derecha
-entra la mano de Coraline con la llave negra, para cerrar con llave.
-Se usa en cap04_r20.
-
-Lo que se mueve: un reflejo frio pasa por las rayitas y la llave gira un
-poco en la cerradura, como si la fuera a cerrar.
-"""
+"""FONDO DIBUJADO CON CODIGO: CUATRO RAYITAS EN UN LADRILLO."""
 
 import math
 

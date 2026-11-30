@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "SOMOS LO QUE ELLA DEJO", CON DOS VOCES A LA VEZ.
-
-El teatro abandonado (teatro_partes.py). Coraline alumbra el escenario con la
-linterna bajita, para no molestarla, y le pregunta quien es. Las dos cabezas
-de la criatura contestan al mismo tiempo: la del chongo dice "SOMOS LO QUE"
-y la de los rizos "ELLA DEJO". Coraline siente mas lastima que miedo: le sale
-una lagrima. Se usa en cap08_r15.
-
-Lo que se mueve: las bocas de las dos cabezas se abren por turnos, los globos
-salen juntos y tiemblan un poco (dos voces encimadas), la luz de la linterna
-y los ojos de los perros.
-"""
+"""FONDO DIBUJADO CON CODIGO: "SOMOS LO QUE ELLA DEJO", CON DOS VOCES A LA VEZ."""
 
 import math
 

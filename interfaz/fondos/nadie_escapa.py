@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: NADIE HA ESCAPADO NUNCA.
-
-El hueco de hueco_espejo.py visto de cerca (al doble). Coraline pregunto
-como escapar ella sola. En su nube de pensamiento aparece una puerta... que
-se tacha con una X. La nina de la cofia le dice, sin enojo, "TODOS
-PREGUNTAMOS LO MISMO", y a Coraline se le suben los colores de verguenza.
-Se usa en cap07_r03.
-
-Lo que se mueve: la nube con la puerta (la X se dibuja de golpe), luego el
-globo de la nina (ciclo de 7 s); los cachetes rojos de Coraline laten.
-"""
+"""FONDO DIBUJADO CON CODIGO: NADIE HA ESCAPADO NUNCA."""
 
 import pygame
 

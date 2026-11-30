@@ -1,16 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: ESA CARA. LA OTRA MADRE COMO ES DE VERDAD.
-
-El pasillo frio (aranazo_huida.py) visto desde donde esta Coraline, que se
-volteo a mirar: la puerta al salon de la otra madre queda grande, a la
-derecha, y adentro ya no esta la mama de mentira sino algo altisimo y flaco
-como insecto, encorvado para caber en la puerta, con brazos y piernas como
-patas y el pelo negro moviendose solo. Sus botones la buscan, de un lado a
-otro. En primer plano, de espaldas y de lado, Coraline la mira con la boca
-abierta (rayitas de susto). Se usa en cap11_r13.
-
-Lo que se mueve: el pelo que ondea solo, los botones que buscan, la luz de
-la puerta que parpadea, la escarcha y el susto de Coraline.
-"""
+"""FONDO DIBUJADO CON CODIGO: ESA CARA. LA OTRA MADRE COMO ES DE VERDAD."""
 
 import math
 

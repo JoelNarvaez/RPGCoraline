@@ -1,14 +1,5 @@
 """Minijuego de esquivar: Coraline sigue al mouse y tiene que aguantar sin que la
-toquen hasta que se acabe el tiempo. Tiene 3 vidas.
-
-Datos del JSON:
-  "enemigo": "sombra", "mano" o "otro_padre"
-  "cantidad": cuántos enemigos
-  "persiguen": true si los enemigos van hacia Coraline
-  "tiempo": segundos que hay que aguantar
-
-Responsable: Persona B
-"""
+toquen hasta que se acabe el tiempo. Tiene 3 vidas."""
 
 import math
 import random
@@ -23,6 +14,7 @@ VIDAS: int = 3
 SEGUNDOS_INVENCIBLE: float = 1.0
 RADIOS: dict = {"sombra": 26, "mano": 18, "otro_padre": 48}
 VELOCIDADES: dict = {"sombra": 170.0, "mano": 260.0, "otro_padre": 110.0}
+GIRO: float = 2.0   # que tan rapido voltean hacia Coraline los que persiguen (mas alto = mas dificil)
 
 
 def iniciar(datos: dict) -> dict:
@@ -36,6 +28,8 @@ def iniciar(datos: dict) -> dict:
             "y": float(random.randint(120, config.ALTO - 60)),
             "vx": math.cos(angulo) * VELOCIDADES[tipo],
             "vy": math.sin(angulo) * VELOCIDADES[tipo],
+            # Cada uno va a su propio paso, para que no se encimen al perseguir
+            "rapidez": random.uniform(0.7, 1.05),
         })
     juego: dict = {
         "enemigo": tipo,
@@ -73,13 +67,15 @@ def mover_coraline(juego: dict, dt: float) -> None:
 
 def mover_enemigo(enemigo: dict, juego: dict, dt: float) -> None:
     if juego["persiguen"]:
+        # Van volteando poco a poco hacia Coraline (no de golpe), asi se puede escapar
         dx: float = juego["x"] - enemigo["x"]
         dy: float = juego["y"] - enemigo["y"]
         distancia: float = math.hypot(dx, dy)
         if distancia > 0:
-            velocidad: float = VELOCIDADES[juego["enemigo"]]
-            enemigo["vx"] = dx / distancia * velocidad
-            enemigo["vy"] = dy / distancia * velocidad
+            velocidad: float = VELOCIDADES[juego["enemigo"]] * enemigo["rapidez"]
+            giro: float = min(1.0, GIRO * dt)
+            enemigo["vx"] = enemigo["vx"] + (dx / distancia * velocidad - enemigo["vx"]) * giro
+            enemigo["vy"] = enemigo["vy"] + (dy / distancia * velocidad - enemigo["vy"]) * giro
     enemigo["x"] = enemigo["x"] + enemigo["vx"] * dt
     enemigo["y"] = enemigo["y"] + enemigo["vy"] * dt
     # Rebotan en las orillas

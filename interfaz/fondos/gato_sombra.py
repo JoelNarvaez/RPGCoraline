@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "CON JUEGOS, NO CON GRITOS".
-
-La entrada de la otra casa (la de bienvenida_otra_madre.py), mas oscura.
-Arriba de un ropero alto, casi invisible en la sombra, esta el gato: solo se
-le ven los ojos azules, que van de un lado al otro (mueve la cabeza: no, asi
-no). En su nube: un dado y unas cartas con una palomita verde, y un grito en
-zigzag con una tache roja. Coraline lo mira desde abajo. Se usa en cap05_r20.
-
-Lo que se mueve: los ojos del gato dicen que no, parpadean, y la nube cambia
-de un dibujo al otro.
-"""
+"""FONDO DIBUJADO CON CODIGO: "CON JUEGOS, NO CON GRITOS"."""
 
 import math
 

@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "ESTO NO LO PODEMOS GUARDAR NOSOTRAS, LINDA".
-
-Afuera de la puerta de las actrices (puerta_vecinas.py, cap. 2), pero ahora
-la puerta verde esta abierta y de adentro sale la luz calida del
-departamento. La senorita Spink abrio encantada, pero al ver la llave que
-Coraline le ofrece se pone seria. Detras se asoma la naricita de un perro.
-Se usa en cap13_r07.
-
-Lo que se mueve: el brillo de la llave en la mano de Coraline, los ojos de
-la senorita Spink, el perro que olfatea y el foquito del pasillo.
-"""
+"""FONDO DIBUJADO CON CODIGO: "ESTO NO LO PODEMOS GUARDAR NOSOTRAS, LINDA"."""
 
 import math
 

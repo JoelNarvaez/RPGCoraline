@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: A LAS ESCONDIDAS CON LA OTRA MADRE.
-
-El pasillo lila del espejo (espejo_otra_madre.py), con un sillon de terciopelo
-junto a la pared. Coraline se escondio detras del respaldo y solo se le ve la
-cabeza. La otra madre cuenta con voz muy dulce (los numeros flotan: 8, 9,
-10)... y a la cuenta de diez ya esta parada justo detras de ella.
-Se usa en cap06_r04.
-
-Lo que se mueve: los numeros de la cuenta aparecen uno por uno (ciclo de
-5 s), a Coraline le salen rayitas de susto en el "10" y los botones brillan.
-"""
+"""FONDO DIBUJADO CON CODIGO: A LAS ESCONDIDAS CON LA OTRA MADRE."""
 
 
 import pygame

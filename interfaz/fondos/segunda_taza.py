@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA SEGUNDA TAZA SABE IGUAL QUE LA PRIMERA.
-
-La sala de las vecinas (sala_actrices.py). Coraline dejo su taza en la mesita
-(todavia echa vapor) y ya va hacia la salida, de espaldas. Las señoritas
-Spink y Forcible siguen platicando entre ellas de sus tiempos de teatro
-(estrellas y mascaras en sus globos): nadie le pregunta nada.
-Se usa en cap05_r12.
-
-Lo que se mueve: el vapor de la taza, los globos de las vecinas que se
-turnan y Coraline caminando.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA SEGUNDA TAZA SABE IGUAL QUE LA PRIMERA."""
 
 import math
 

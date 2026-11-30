@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "TRABAJAMOS PARA ELLA. SOMOS SUS OJOS".
-
-El atico con el hombre de ratas (ratas_partes.py). Coraline le pidio ayuda;
-el hombre de ratas se rie y se desarma un poco (se le caen ratas del hombro,
-como en hombre_ratas.py). Con muchas voces dice "SOMOS SUS OJOS", y en todo
-lo oscuro del atico se prenden pares de ojos rojos que la miran. Se usa en
-cap10_r09.
-
-Lo que se mueve: el hombre de ratas que se desarma y se vuelve a armar, los
-ojos rojos que se prenden por todos lados (cada vez mas), el globo y la
-neblina.
-"""
+"""FONDO DIBUJADO CON CODIGO: "TRABAJAMOS PARA ELLA. SOMOS SUS OJOS"."""
 
 import pygame
 

@@ -1,17 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA OTRA MADRE RECIBE A CORALINE CON LOS BRAZOS ABIERTOS.
-
-Coraline abre la puerta con la llave negra y cruza otra vez. Del otro lado
-la espera la otra madre, con los brazos abiertos y su sonrisa de botones.
-Coraline trae la llave negra en la mano. El gato, sentado en un rincon junto
-a la puerta por donde entro, le susurra que la desafie. Es la misma entrada
-lila del otro departamento de despedida_otros.py (cap03_n06), pero ahora la
-puerta da al pasillo oscuro y frio por el que llego. Se usa en cap05_n06 y
-en su rama cap05_r05.
-
-Lo que se mueve: los botones de la otra madre brillan, sus dedos tamborilean,
-el aire frio sale del pasillo, el gato parpadea y su susurro aparece en una
-burbujita.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA OTRA MADRE RECIBE A CORALINE CON LOS BRAZOS ABIERTOS."""
 
 import math
 
@@ -34,9 +21,7 @@ X_MADRE = 576
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTE FIJA
-# --------------------------------------------------
 
 def dibujar_pasillo_oscuro(lienzo: pygame.Surface) -> None:
 
@@ -89,9 +74,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_aire_frio(lienzo: pygame.Surface, tiempo: float) -> None:
 

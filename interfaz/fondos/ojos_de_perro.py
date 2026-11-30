@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LOS PERROS SE ASOMAN POR ENCIMA DE LAS BUTACAS.
-
-El teatro abandonado (teatro_abandonado.crear_base, sin los perros
-sentados). Coraline quiso esconderse detras de las butacas, pero los perros
-se asoman por encima del respaldo, uno por uno, mirandola sin parpadear con
-ojos amarillos. No hay donde esconderse: Coraline corre hacia la salida, a la
-izquierda. Se usa en cap08_r18.
-
-Lo que se mueve: cada perro asoma la cabeza a su turno y se queda viendo
-(ciclo de 6 s); sus ojos siguen a Coraline, que corre con saltitos y rayas de
-velocidad.
-"""
+"""FONDO DIBUJADO CON CODIGO: LOS PERROS SE ASOMAN POR ENCIMA DE LAS BUTACAS."""
 
 import math
 

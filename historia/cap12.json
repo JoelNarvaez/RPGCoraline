@@ -30,6 +30,27 @@
               "cordura": 1
             }
           }
+        },
+        {
+          "texto": "(Se lo contaste antes) Contarle todo a su mamá, ahora que escucha",
+          "destino": "cap12_r20",
+          "canonica": false,
+          "requiere": {
+            "recuerdos": [
+              "conto_a_mama"
+            ]
+          },
+          "efectos": {
+            "recordar": [
+              "mama_le_creyo"
+            ]
+          }
+        }
+      ],
+      "variantes": [
+        {
+          "recuerdo": "conto_a_mama",
+          "texto": "Coraline despierta en el sillón de su abuela. Su mamá la sacude con cariño: la estaban buscando por toda la casa. No recuerdan nada. Pero su mamá se le queda viendo: «¿Esto tiene que ver con el peligro que te dijeron las vecinas?». Por primera vez parece que de verdad quiere saber."
         }
       ]
     },
@@ -137,14 +158,16 @@
           }
         },
         {
-          "texto": "Prometer que no se quejará de su comida",
+          "texto": "Ofrecerse a cocinar ella esa noche",
           "destino": "cap12_n02",
           "canonica": false,
           "efectos": {
             "estadisticas": {
-              "cordura": 3
+              "cordura": 2,
+              "valentia": 1
             }
-          }
+          },
+          "puente": "Esa noche cocina espagueti: se le quema un poco, pero se lo comen todo."
         }
       ]
     },
@@ -168,7 +191,10 @@
           "efectos": {
             "estadisticas": {
               "cordura": -1
-            }
+            },
+            "recordar": [
+              "escondio_la_llave"
+            ]
           }
         }
       ]
@@ -261,7 +287,8 @@
             }
           }
         }
-      ]
+      ],
+      "musica": "triste"
     },
     "cap12_r03": {
       "texto": "Los niños le dicen que la otra madre nunca jugó limpio: ¿por qué iba a empezar ahora? La niña de la cofia le pone una flor en el pelo. «Tú tampoco tienes que jugar limpio».",
@@ -286,7 +313,8 @@
           "destino": "cap12_r12",
           "canonica": false
         }
-      ]
+      ],
+      "musica": "triste"
     },
     "cap12_r11": {
       "texto": "«Que no hagas lo que ella espera», dice el niño de la capa. «Ella espera que pelees. Tú engáñala».",
@@ -309,9 +337,11 @@
             "estadisticas": {
               "valentia": 1
             }
-          }
+          },
+          "puente": "Los niños se ríen: «Esa es nuestra Coraline»."
         }
-      ]
+      ],
+      "musica": "triste"
     },
     "cap12_r12": {
       "texto": "Los niños miran hacia el final del prado, donde el pasto se vuelve luz. «A donde se va después», dice la niña. «No sabemos qué hay. Pero ya no da miedo».",
@@ -331,7 +361,8 @@
           "destino": "cap12_r13",
           "canonica": false
         }
-      ]
+      ],
+      "musica": "triste"
     },
     "cap12_r13": {
       "texto": "Se quedan un rato más, jugando. Pero el sol empieza a bajar y los niños se van haciendo transparentes. «Ten cuidado», le dicen al irse.",
@@ -354,9 +385,11 @@
             "estadisticas": {
               "cordura": 1
             }
-          }
+          },
+          "puente": "Despierta con la mano todavía levantada."
         }
-      ]
+      ],
+      "musica": "triste"
     },
     "cap12_n04": {
       "texto": "En los días siguientes Coraline nota cosas raras: algo se arrastra debajo de los muebles y se oyen golpecitos en el piso. Sabe que algo cruzó la puerta antes de que se cerrara.",
@@ -381,7 +414,8 @@
           "destino": "cap12_r04",
           "canonica": false
         }
-      ]
+      ],
+      "musica": "suspenso"
     },
     "cap12_r04": {
       "texto": "Su papá revisa debajo de los muebles con una linterna y no encuentra nada, solo polvo y un calcetín perdido. Dice que seguro es un ratón. Coraline sabe que no es un ratón.",
@@ -411,7 +445,8 @@
           "destino": "cap12_r15",
           "canonica": false
         }
-      ]
+      ],
+      "musica": "suspenso"
     },
     "cap12_r14": {
       "texto": "Su mamá dice que mañana llama al fumigador. Esa noche, Coraline encuentra la trampa de la cocina cerrada... y vacía, con la madera rayada.",
@@ -440,9 +475,11 @@
               "valentia": 1,
               "cordura": -1
             }
-          }
+          },
+          "puente": "Las rayas son de uñas, largas y finas: cinco cada vez."
         }
-      ]
+      ],
+      "musica": "suspenso"
     },
     "cap12_r15": {
       "texto": "Coraline pone una trampa con un pedazo de queso debajo del sofá. A la mañana siguiente, la trampa está volteada al revés, muy bien acomodada, como una burla.",
@@ -467,7 +504,8 @@
           "destino": "cap12_r16",
           "canonica": false
         }
-      ]
+      ],
+      "musica": "suspenso"
     },
     "cap12_r16": {
       "texto": "Las diez trampas amanecen volteadas, en fila, como soldaditos. Coraline entiende el mensaje: eso no se atrapa con queso.",
@@ -498,7 +536,8 @@
             }
           }
         }
-      ]
+      ],
+      "musica": "suspenso"
     },
     "cap12_n05": {
       "texto": "Una noche, desde la cama, oye algo que corre por el piso con demasiados dedos. Es la mano derecha de la otra madre: blanca como hueso, con uñas rojas. Viene por la llave negra.",
@@ -528,7 +567,14 @@
             }
           }
         }
-      ]
+      ],
+      "variantes": [
+        {
+          "recuerdo": "escondio_la_llave",
+          "texto": "Una noche, desde la cama, oye algo que corre por el piso con demasiados dedos. Es la mano derecha de la otra madre, blanca como hueso. Va directo al cajón donde Coraline escondió la llave la primera noche, lo abre... y lo encuentra vacío. Entonces voltea hacia la cama."
+        }
+      ],
+      "musica": "suspenso"
     },
     "cap12_r05": {
       "texto": "La mano huye debajo de la cama, muy rápida, con un ruido de uñas. Sus papás llegan corriendo y no encuentran nada. Coraline sabe que la mano la vigila, y que volverá.",
@@ -553,7 +599,8 @@
           "destino": "cap12_r17",
           "canonica": false
         }
-      ]
+      ],
+      "musica": "suspenso"
     },
     "cap12_r17": {
       "texto": "Duerme entre sus papás, pero a medianoche oye, muy cerca, unos dedos tamborileando en la cabecera. La mano no les tiene miedo. Viene por la llave, y la va a seguir a donde sea.",
@@ -578,7 +625,8 @@
           "destino": "cap12_r18",
           "canonica": false
         }
-      ]
+      ],
+      "musica": "suspenso"
     },
     "cap12_r18": {
       "texto": "Sus papás prenden la luz: no hay nada. Coraline entiende que tiene que enfrentarlo sola.",
@@ -607,9 +655,11 @@
               "valentia": 1,
               "cordura": 1
             }
-          }
+          },
+          "puente": "Deja la lámpara prendida, pero la luz no la detiene."
         }
-      ]
+      ],
+      "musica": "suspenso"
     },
     "cap12_m01": {
       "texto": "La mano trepa por la cobija buscando la llave que cuelga del cuello de Coraline. Si la atrapa, todo habrá sido en vano.",
@@ -635,9 +685,85 @@
           }
         },
         "fallo": {
-          "destino": "final_la_mano"
+          "destino": "cap12_e01",
+          "efectos": {
+            "estadisticas": {
+              "cordura": -2
+            }
+          }
         }
+      },
+      "musica": "suspenso"
+    },
+    "cap12_e01": {
+      "texto": "Revisión automática (no se muestra): decide la ruta según la cordura acumulada.",
+      "canonico": false,
+      "opciones": [],
+      "revision": {
+        "estadistica": "cordura",
+        "minimo": 4,
+        "si_cumple": "cap12_r19",
+        "si_no": "final_la_mano"
       }
+    },
+    "cap12_r19": {
+      "texto": "La mano alcanza a cerrar los dedos sobre la llave, pero Coraline no se paraliza: la agarra de la muñeca y la avienta contra la pared. La mano cae, se sacude y huye debajo del ropero. Coraline sabe que va a volver, y la próxima vez puede no tener tanta suerte.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "mano_cobija",
+      "titulo_escena": "No se paraliza",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Armar un plan para deshacerse de ella",
+          "destino": "cap13_n01",
+          "canonica": true
+        },
+        {
+          "texto": "Esperarla despierta para la revancha",
+          "destino": "cap12_m01",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          },
+          "puente": "Esta vez la espera despierta, con la llave apretada en el puño."
+        }
+      ],
+      "musica": "suspenso"
+    },
+    "cap12_r20": {
+      "texto": "Coraline le cuenta todo, despacio, sin saltarse nada. Su mamá no se ríe. Cuando termina, se queda callada un rato y luego la abraza muy fuerte: no sabe si fue un sueño, le dice, pero nunca más la va a dejar sola tanto tiempo.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "despertar_sillon",
+      "titulo_escena": "Esta vez sí escucha",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Abrazarla también, sin decir nada",
+          "destino": "cap12_n02",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 3
+            }
+          }
+        },
+        {
+          "texto": "Enseñarle la piedra con agujero",
+          "destino": "cap12_n02",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 2,
+              "valentia": 1
+            }
+          },
+          "puente": "Su mamá mira por el agujero y se queda muy seria: «Guárdala bien»."
+        }
+      ]
     }
   }
 }

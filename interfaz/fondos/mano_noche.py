@@ -1,18 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA MANO CORRE POR EL PISO DEL CUARTO, DE NOCHE.
-
-El cuarto de verdad de Coraline (el de valentia_gato.py, cap. 5): pared azul
-con estrellitas, la ventana con la luna, el buro con el telefono rojo y la
-cama de colcha de parches. Ahora Coraline esta acostada, tapada hasta el
-cuello y con los ojos cerrados, y la llave negra le cuelga del cordel junto a
-la almohada. Por el piso, entre la luz de la luna, viene corriendo la mano
-derecha de la otra madre (personajes.py): blanca como hueso, con unas rojas y
-demasiados dedos. Va directo a la cama. Se usa en cap12_n05 y en su rama
-cap12_r05.
-
-Lo que se mueve (ciclo de 8 segundos): la mano que cruza el piso, se detiene
-a "escuchar" tamborileando y sigue; la sombra larga que hace con la luna, la
-respiracion de Coraline y el brillo de la llave.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA MANO CORRE POR EL PISO DEL CUARTO, DE NOCHE."""
 
 import math
 

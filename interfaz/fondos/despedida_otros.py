@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LOS OTROS PADRES DESPIDEN A CORALINE.
-
-Coraline dice que quiere salir a explorar. En la entrada del otro
-departamento, los otros padres la despiden con sonrisas identicas, moviendo
-la mano despacio y al mismo tiempo. Ella va hacia la puerta, que da a un
-afuera muy brillante. Se usa en cap03_n06.
-
-Lo que se mueve: las manos de los dos (iguales, como espejo), el brillo de
-sus botones y la luz que entra por la puerta.
-"""
+"""FONDO DIBUJADO CON CODIGO: LOS OTROS PADRES DESPIDEN A CORALINE."""
 
 import pygame
 

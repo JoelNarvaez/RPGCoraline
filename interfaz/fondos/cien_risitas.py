@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CIEN RISITAS CHILLONAS EN LA OSCURIDAD.
-
-El atico del otro mundo (atico_voz.py). Coraline le dijo a la voz que no le
-cree. La oscuridad del fondo se llena de risitas: "JI" que brotan por todos
-lados, cada una junto a un par de ojos rojos, y brincan y se borran. Coraline
-frunce el ceño (venita de enojo). Se usa en cap10_r08.
-
-Lo que se mueve: las risitas que aparecen en lugares distintos, brincan y se
-borran; los ojos rojos que parpadean, la venita y la neblina.
-"""
+"""FONDO DIBUJADO CON CODIGO: CIEN RISITAS CHILLONAS EN LA OSCURIDAD."""
 
 import math
 

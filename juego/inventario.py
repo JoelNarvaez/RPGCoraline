@@ -1,11 +1,4 @@
-"""Inventario de Coraline: los objetos se guardan como una lista de nombres.
-
-Ejemplo: ["piedra_con_agujero", "llave_negra"]
-
-No usa pygame: el panel que dibuja el inventario está en interfaz/pantalla_inventario.py
-
-Responsable: Persona B
-"""
+"""Inventario de Coraline: los objetos se guardan como una lista de nombres."""
 
 
 def tiene_objeto(estado: dict, objeto: str) -> bool:
@@ -25,9 +18,6 @@ def quitar_objeto(estado: dict, objeto: str) -> None:
 
 
 def nombre_para_mostrar(objeto: str) -> str:
-    """Convierte el nombre interno en texto para la pantalla.
-
-    Ejemplo: "piedra_con_agujero" -> "Piedra con agujero"
-    """
+    """Convierte el nombre interno en texto para la pantalla."""
     texto: str = objeto.replace("_", " ")
     return texto.capitalize()

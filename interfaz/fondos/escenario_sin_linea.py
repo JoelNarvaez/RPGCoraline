@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE SE QUEDA SIN LINEA EN EL ESCENARIO.
-
-La sala esta a oscuras y solo hay un reflector sobre Coraline, en medio del
-escenario. Su globo esta vacio: no se acuerda de nada. Las actrices quedan
-en la sombra, sonriendo sin moverse; en el publico solo brillan los ojitos
-de los perros, esperando. De vez en cuando un perro tose. Se usa en cap04_r13.
-
-Lo que se mueve: el globo vacio con un cursor que parpadea, el "COF" de un
-perro (cada 5 segundos) y los ojitos que parpadean.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE SE QUEDA SIN LINEA EN EL ESCENARIO."""
 
 import pygame
 

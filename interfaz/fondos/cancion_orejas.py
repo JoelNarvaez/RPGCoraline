@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE SE TAPA LAS OREJAS Y CANTA.
-
-El atico del otro mundo (atico_voz.py). Aunque se tape las orejas, la voz
-se oye igual, como si estuviera dentro de su cabeza (los hilos de susurro le
-llegan de todos modos). Coraline canta lo primero que se le ocurre: de su
-boca salen notitas de colores que empujan a los susurros grises. Se usa en
-cap10_r07.
-
-Lo que se mueve: las notitas de colores que suben, los susurros que llegan,
-los ojos rojos y la neblina.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE SE TAPA LAS OREJAS Y CANTA."""
 
 import math
 

@@ -1,12 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA PUERTA ABIERTA Y EL PASILLO OSCURO.
-
-Coraline abre otra vez la puerta del salon, pero ya no hay ladrillos: hay un
-pasillo oscuro y humedo que se pierde a lo lejos, con una luz debil al
-fondo. Ella esta en la entrada, a punto de cruzar. Se usa en cap03_n03.
-
-Lo que se mueve: la luz del fondo late, sale aire frio por la puerta y cae
-una gota del techo del pasillo.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA PUERTA ABIERTA Y EL PASILLO OSCURO."""
 
 import math
 
@@ -100,9 +92,7 @@ def crear_luz() -> pygame.Surface:
     return capa
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_luz(lienzo: pygame.Surface, tiempo: float) -> None:
 

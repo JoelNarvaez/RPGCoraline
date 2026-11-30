@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: UNA TACITA QUE CASI SE CAE. EL CORAZON LATE A MIL.
-
-La fiesta de te encima del pozo (te_pozo.py), mas de cerca. Coraline toco
-el mantel con la punta de la bota para probarlo y una tacita se ladea en la
-orilla, a punto de caer en el agujero escondido. Coraline la detiene con
-la mano, muy despacito, mientras un corazon enorme le late encima. Se usa
-en cap13_r02.
-
-Lo que se mueve: la tacita que se tambalea, el corazon que late fuerte, la
-bota que se retira, el pasto que se mece y las munecas.
-"""
+"""FONDO DIBUJADO CON CODIGO: UNA TACITA QUE CASI SE CAE. EL CORAZON LATE A MIL."""
 
 import math
 

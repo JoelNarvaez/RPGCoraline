@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "ESTAN EN ALGUN LUGAR DE ESTE MUNDO. ¿VES? QUE GENEROSA SOY".
-
-La cocina del desayuno (cocina_ramas.py). Coraline pidio una pista. La otra
-madre, divertida, primero dice que no (un globo con un candado); luego lo
-piensa mejor y le da la "pista": en su globo aparece su mundo, chiquito y
-redondo como un planeta, con la casa rosa encima y signos de pregunta
-alrededor. Destellos de satisfaccion le rodean la cara. Se usa en cap08_r02.
-
-Lo que se mueve (ciclo de 7 s): el candado, luego el mundito que gira con
-sus signos de pregunta; los destellos y los botones.
-"""
+"""FONDO DIBUJADO CON CODIGO: "ESTAN EN ALGUN LUGAR DE ESTE MUNDO. ¿VES? QUE GENEROSA SOY"."""
 
 import math
 

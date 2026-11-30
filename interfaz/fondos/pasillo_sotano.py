@@ -1,16 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL PASILLO VACIO Y LA PUERTA DEL SOTANO.
-
-El pasillo lila del otro departamento (el de espejo_otra_madre.py, cap. 6),
-pero ya no hay nadie: la puerta del bano esta abierta y adentro solo hay
-oscuridad. Coraline silba para darse valor y las notitas le salen chuecas. Al
-fondo, la puerta del sotano esta entreabierta: se ven los primeros escalones
-bajando a lo negro y sale aire frio. Se usa en cap09_n02 y en su rama
-cap09_r02.
-
-Lo que se mueve: las notitas del silbido que suben temblando, la lampara que
-falla, la puerta del sotano que rechina un poquito, el aire frio y, de vez en
-cuando, dos botoncitos que brillan en la oscuridad de abajo.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL PASILLO VACIO Y LA PUERTA DEL SOTANO."""
 
 import math
 
@@ -34,9 +22,7 @@ COLOR_MADERA = (90, 60, 50)
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTE FIJA
-# --------------------------------------------------
 
 def dibujar_bano(lienzo: pygame.Surface) -> None:
 
@@ -95,9 +81,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_luz(lienzo: pygame.Surface, tiempo: float) -> None:
 

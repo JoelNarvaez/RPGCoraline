@@ -18,7 +18,7 @@
         },
         {
           "texto": "Enfrentar a la mano a escobazos",
-          "destino": "final_la_mano",
+          "destino": "cap13_e01",
           "canonica": false
         },
         {
@@ -104,7 +104,8 @@
             "estadisticas": {
               "valentia": 1
             }
-          }
+          },
+          "puente": "Se cuelga la llave y no se la quita. Luego le pide a su mamá un mantel viejo."
         }
       ]
     },
@@ -151,7 +152,8 @@
             "estadisticas": {
               "valentia": 1
             }
-          }
+          },
+          "puente": "La señorita Spink le da un mantel de cuadros, guiñándole un ojo."
         }
       ]
     },
@@ -204,6 +206,32 @@
               "cordura": -1
             }
           }
+        },
+        {
+          "texto": "(Recuerdas los palos) Poner las tacitas justo en la orilla marcada",
+          "destino": "cap13_n03",
+          "canonica": false,
+          "requiere": {
+            "recuerdos": [
+              "marco_el_pozo"
+            ]
+          },
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": 1
+            }
+          }
+        }
+      ],
+      "variantes": [
+        {
+          "recuerdo": "marco_el_pozo",
+          "texto": "Va al pozo del jardín. Los palos que clavó el primer día siguen ahí, marcando la orilla: sabe exactamente dónde está la boca. Extiende el mantel justo encima, sostenido por las tacitas, y finge una fiesta de té con su voz más alegre, como si nada pasara."
+        },
+        {
+          "recuerdo": "se_asomo_al_pozo",
+          "texto": "Va al pozo del jardín. Se acuerda del primer día, cuando se asomó y no alcanzó a ver el fondo: lo que caiga ahí no vuelve a salir. Extiende el mantel justo encima, sostenido por las tacitas, y finge una fiesta de té con su voz más alegre."
         }
       ]
     },
@@ -319,7 +347,8 @@
             "estadisticas": {
               "valentia": 2
             }
-          }
+          },
+          "puente": "«¿Té, señora Mano?», dice, y le sirve una tacita vacía."
         }
       ]
     },
@@ -435,7 +464,8 @@
             "quitar_objetos": [
               "llave_negra"
             ]
-          }
+          },
+          "puente": "Se queda acostada mirando las nubes: una parece un gato."
         }
       ]
     },
@@ -457,7 +487,8 @@
           "destino": "cap13_r04",
           "canonica": false
         }
-      ]
+      ],
+      "musica": "alegria"
     },
     "cap13_r04": {
       "texto": "No se oye nada más. Las tablas están bien puestas. Coraline se sienta a un lado y, por primera vez en mucho tiempo, respira tranquila. El sol se pone detrás de la casa.",
@@ -482,7 +513,8 @@
           "destino": "cap13_r16",
           "canonica": false
         }
-      ]
+      ],
+      "musica": "alegria"
     },
     "cap13_r15": {
       "texto": "Coraline acarrea tres piedras grandes y las pone sobre las tablas. Le duelen los brazos, pero así está mejor: que nadie caiga, ni que nada salga. Nunca.",
@@ -507,7 +539,8 @@
             }
           }
         }
-      ]
+      ],
+      "musica": "alegria"
     },
     "cap13_r16": {
       "texto": "«Adiós», le dice Coraline al pozo. No sabe a quién se lo dice: a la mano, a la llave o a la otra madre. El pozo no contesta, y eso está muy bien.",
@@ -524,29 +557,17 @@
         },
         {
           "texto": "Quedarse a ver las primeras estrellas",
-          "destino": "cap13_r17",
-          "canonica": false
-        }
-      ]
-    },
-    "cap13_r17": {
-      "texto": "Salen las primeras estrellas. Coraline saca la piedra con agujero y mira una por el hueco: se ve igual, brillante y de verdad. Sonríe y regresa a cenar.",
-      "canonico": false,
-      "diseno": "exploracion",
-      "fondo": "estrellas_piedra",
-      "titulo_escena": "De verdad",
-      "opciones": [
-        {
-          "texto": "Continuar",
           "destino": "cap13_n05",
-          "canonica": true,
+          "canonica": false,
           "efectos": {
             "estadisticas": {
               "cordura": 1
             }
-          }
+          },
+          "puente": "Esa noche mira una estrella por la piedra: se ve igual, brillante y de verdad."
         }
-      ]
+      ],
+      "musica": "alegria"
     },
     "cap13_n05": {
       "texto": "Al día siguiente empieza la escuela. Antes de salir, el anciano del ático la detiene en la escalera: los ratones dicen que el circo ya está listo, y que ella es su invitada de honor.",
@@ -558,7 +579,7 @@
       "opciones": [
         {
           "texto": "Prometer que irá a verlo esa noche",
-          "destino": "final_canonico",
+          "destino": "desenlace",
           "canonica": true
         },
         {
@@ -566,7 +587,14 @@
           "destino": "cap13_r05",
           "canonica": false
         }
-      ]
+      ],
+      "variantes": [
+        {
+          "recuerdo": "pidio_ver_circo",
+          "texto": "Al día siguiente empieza la escuela. Antes de salir, el anciano del ático la detiene en la escalera: «Usted me pidió verlo desde el primer día», le dice muy serio. El circo de ratones ya está listo, y le guardaron el mejor lugar."
+        }
+      ],
+      "musica": "alegria"
     },
     "cap13_r05": {
       "texto": "Coraline le dice al anciano que tiene prisa: es su primer día de clases. Él asiente, muy serio, y le dice que los ratones la esperan esta noche, a las ocho en punto.",
@@ -578,7 +606,7 @@
       "opciones": [
         {
           "texto": "Prometer que irá",
-          "destino": "final_canonico",
+          "destino": "desenlace",
           "canonica": true
         },
         {
@@ -591,7 +619,8 @@
           "destino": "cap13_r19",
           "canonica": false
         }
-      ]
+      ],
+      "musica": "alegria"
     },
     "cap13_r18": {
       "texto": "El anciano se rasca el bigote. «Los ratones saben muchas cosas», dice. «Dicen que eres muy valiente. Y que ya no hay que preocuparse por la puerta».",
@@ -603,12 +632,12 @@
       "opciones": [
         {
           "texto": "Prometer que irá al circo",
-          "destino": "final_canonico",
+          "destino": "desenlace",
           "canonica": true
         },
         {
           "texto": "Pedirle que les dé las gracias",
-          "destino": "final_canonico",
+          "destino": "desenlace",
           "canonica": false,
           "efectos": {
             "estadisticas": {
@@ -616,7 +645,8 @@
             }
           }
         }
-      ]
+      ],
+      "musica": "alegria"
     },
     "cap13_r19": {
       "texto": "En la escuela, Coraline cuenta que esta noche verá un circo de ratones. Nadie le cree, claro. Por primera vez, no le importa.",
@@ -628,18 +658,55 @@
       "opciones": [
         {
           "texto": "Volver a casa para la función",
-          "destino": "final_canonico",
+          "destino": "desenlace",
           "canonica": true
         },
         {
           "texto": "Invitar a una compañera nueva",
-          "destino": "final_canonico",
+          "destino": "desenlace",
           "canonica": false,
           "efectos": {
             "estadisticas": {
               "cordura": 1
             }
           }
+        }
+      ],
+      "musica": "alegria"
+    },
+    "cap13_e01": {
+      "texto": "Revisión automática (no se muestra): decide la ruta según la cordura acumulada.",
+      "canonico": false,
+      "opciones": [],
+      "revision": {
+        "estadistica": "cordura",
+        "minimo": 7,
+        "si_cumple": "cap13_r20",
+        "si_no": "final_la_mano"
+      }
+    },
+    "cap13_r20": {
+      "texto": "Coraline espera a la mano con la escoba en alto. Cuando salta, le da un golpe seco y la manda rodando hasta la cocina. Pero la mano se levanta, se sacude y se esconde otra vez, más lista que antes. Coraline entiende que así nunca va a ganar: necesita que caiga en un lugar del que no pueda salir.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "plan_picnic",
+      "titulo_escena": "A escobazos",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Volver al plan del picnic",
+          "destino": "cap13_m01",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 1
+            }
+          }
+        },
+        {
+          "texto": "Perseguirla hasta la cocina",
+          "destino": "final_la_mano",
+          "canonica": false
         }
       ]
     }

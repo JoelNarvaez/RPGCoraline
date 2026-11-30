@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CAMBIANDO DE CANAL HASTA QUE SE CANSA EL DEDO.
-
-La sala de la tele (tele_ramas.py), Coraline sola con el control. La tele
-cambia de canal sin parar (la de sala_tele.py) y en la pared un reloj gira
-rapidisimo: pasa una hora y su mama no regresa. En la nube de Coraline, la
-llave negra: no se le quita de la cabeza. Se usa en cap03_r02.
-
-Lo que se mueve: los canales con su luz, las manecillas que vuelan, el dedo
-que aprieta el boton ("CLIC") y la llave que brilla en la nube.
-"""
+"""FONDO DIBUJADO CON CODIGO: CAMBIANDO DE CANAL HASTA QUE SE CANSA EL DEDO."""
 
 import math
 

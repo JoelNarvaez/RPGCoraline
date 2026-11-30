@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA MANO DE LA OTRA MADRE SABE A POLVO Y A CERA.
-
-El mismo acercamiento rojizo de dedos_largos.py. Coraline le muerde la mano
-a la otra madre con todas sus fuerzas (su cara agrandada, con los dientes
-encajados en el dorso). La mano ni se mueve: brilla como cera y suelta
-polvito gris. Se usa en cap06_r18.
-
-Lo que se mueve: Coraline aprieta la mordida (tiembla), el polvito sube y se
-borra y un brillo de cera recorre la mano.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA MANO DE LA OTRA MADRE SABE A POLVO Y A CERA."""
 
 import math
 

@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: AFUERA DE LA CASA, DE NOCHE Y CON VIENTO.
-
-Coraline sale de noche a buscar a sus papas, pero afuera solo hay oscuridad
-y el viento entre los arboles. La casona rosa es la de regreso_niebla.py,
-ahora de noche: casi todas las ventanas apagadas, menos las del departamento
-de Coraline, que dejo todas las luces prendidas. Se usa en cap05_r01.
-
-Lo que se mueve: los arboles se mecen con el viento, vuelan hojas y la luz
-de la puerta titila.
-"""
+"""FONDO DIBUJADO CON CODIGO: AFUERA DE LA CASA, DE NOCHE Y CON VIENTO."""
 
 import math
 
@@ -30,9 +21,7 @@ ARBOLES = [(420, 120, 70), (468, 96, 56), (360, 140, 80)]
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTE FIJA
-# --------------------------------------------------
 
 def dibujar_cielo(lienzo: pygame.Surface) -> None:
 
@@ -83,9 +72,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_arboles(lienzo: pygame.Surface, tiempo: float) -> None:
 

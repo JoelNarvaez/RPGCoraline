@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: UN ERROR. LA OTRA MADRE SE PONE DELANTE DE LA CHIMENEA.
-
-La chimenea grande de bola_nieve.py, pero ahora la otra madre se planto
-delante, justo entre Coraline y la repisa: de la bola de nieve solo se
-asoma una orillita detras de su cabeza. Abre los brazos para que nadie pase. Su sonrisa se tensa (rayitas en las
-comisuras y una venita). Coraline se quedo con el brazo a medio levantar,
-como si fuera a senalar, y una gotita de nervios: eso fue un error. Se usa
-con "espejo" en cap11_r02 (como cap11_n02), asi que no lleva letras.
-
-Lo que se mueve: el fuego, la orillita de la bola que brilla, los botones,
-la sonrisa que tiembla, la venita y la gotita.
-"""
+"""FONDO DIBUJADO CON CODIGO: UN ERROR. LA OTRA MADRE SE PONE DELANTE DE LA CHIMENEA."""
 
 import math
 

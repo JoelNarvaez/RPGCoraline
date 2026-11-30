@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE SE TROPIEZA EN EL TERCER ESCALON.
-
-El sotano de sotano.py. Coraline quiso subir corriendo y se cayo sentada en
-el tercer escalon. El ruido la delata: el monton de cortinas se mueve y algo
-blanco y blando se levanta despacio (lo que queda del otro padre), pero no
-se lanza contra ella: solo la mira con sus dos botones. Se usa en cap09_r03.
-
-Lo que se mueve (ciclo de 8 s): la masa se levanta de entre las cortinas y
-se queda mirando; el "¡PUM!" del tropezon al principio, el foco que se
-mece, las moscas y la gota.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE SE TROPIEZA EN EL TERCER ESCALON."""
 
 import math
 

@@ -1,17 +1,4 @@
-"""PARTES COMPARTIDAS DEL CAPITULO 10: EL ATICO DEL OTRO MUNDO.
-
-Es el atico del anciano de atico_ratones.py (cap. 2), pero en el otro mundo y
-cuando a la otra madre ya se le acaba el truco: las tablas estan mas oscuras,
-la luz es morada y verdosa (huele a especias podridas), el papel tapiz se
-despega y en las vigas hay telaranas. No hay circo de ratones: solo ratas
-negras de ojos rojos.
-
-Lo usan atico_voz, atico_ratas y hombre_ratas:
-  - crear_cuarto(): el cuarto sin personajes, ya teñido (se guarda armado).
-  - dibujar_neblina(lienzo, tiempo): el aire verdoso que flota (las especias podridas).
-  - dibujar_ojos_rojos(lienzo, tiempo, puntos): pares de ojos que parpadean en lo oscuro.
-  - dibujar_ratas_corriendo(lienzo, tiempo, carriles): ratas que cruzan el piso.
-"""
+"""PARTES COMPARTIDAS DEL CAPITULO 10: EL ATICO DEL OTRO MUNDO."""
 
 import math
 

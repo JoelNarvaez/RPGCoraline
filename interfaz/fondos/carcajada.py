@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: POR PRIMERA VEZ EN DIAS, CORALINE SE RIE.
-
-El salon de tarde con el sillon de la abuela (despertar_sillon.py), con la
-luz mas dorada que nunca. El papa se hace el ofendido: brazos cruzados,
-nariz para arriba, una venita de enojo de caricatura y un "HMF" de humo. La
-mama suelta una carcajada ("JA JA") y Coraline tambien se rie desde el
-sillon, con una lagrimita de risa. Se usa en cap12_r08.
-
-Lo que se mueve: los "JA" de la mama y de Coraline, el sillon que se
-sacude de risa, la venita y el humito del papa y las motitas de sol.
-"""
+"""FONDO DIBUJADO CON CODIGO: POR PRIMERA VEZ EN DIAS, CORALINE SE RIE."""
 
 import math
 

@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: PAN PARA UNA RATA (QUE NI VOLTEA).
-
-El atico con el hombre de ratas (ratas_partes.py). Coraline le ofrece un
-pedazo de pan a la rata mas grande. La rata ni voltea:
-aprieta la canica que brilla como estrella entre las garras y se escurre
-por la puerta entreabierta del atico. Se usa en cap10_r02.
-
-Lo que se mueve (ciclo de 6 s): la rata con la canica corre del centro a la
-puerta y desaparece; el pan en la mano de Coraline que tiembla tantito, las
-migajas y el hombre de ratas que se remueve.
-"""
+"""FONDO DIBUJADO CON CODIGO: PAN PARA UNA RATA (QUE NI VOLTEA)."""
 
 import math
 

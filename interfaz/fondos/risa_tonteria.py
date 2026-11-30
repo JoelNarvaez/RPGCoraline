@@ -1,16 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "¿LA BOLA DE NIEVE? QUE TONTERIA". UNA RISA DEMASIADO FUERTE.
-
-La chimenea grande de bola_nieve.py. La otra madre sigue plantada delante
-de la repisa (no se quita de enfrente), pero ahora se rie demasiado fuerte:
-se sacude, echa la cabeza hacia atras y de su boca salen ondas y zigzags de
-carcajada. Coraline le da la espalda, mira la puerta de ladrillos y piensa:
-en su nube, la llave entrando en la cerradura y la puerta abierta. Necesita
-que abra la puerta y que se distraiga. Se usa con "espejo" en cap11_r09,
-asi que no lleva letras.
-
-Lo que se mueve: la otra madre que se sacude de risa, las ondas y los
-zigzags, el fuego, la orillita de la bola y la llave de la nube que gira.
-"""
+"""FONDO DIBUJADO CON CODIGO: "¿LA BOLA DE NIEVE? QUE TONTERIA". UNA RISA DEMASIADO FUERTE."""
 
 import math
 

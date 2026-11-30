@@ -94,7 +94,8 @@
             "estadisticas": {
               "valentia": 1
             }
-          }
+          },
+          "puente": "Las risitas se callan de golpe."
         }
       ]
     },
@@ -119,7 +120,8 @@
             "estadisticas": {
               "cordura": -1
             }
-          }
+          },
+          "puente": "Su grito rebota por todo el ático y la voz, por fin, se calla."
         }
       ]
     },
@@ -281,7 +283,8 @@
             "estadisticas": {
               "valentia": 2
             }
-          }
+          },
+          "puente": "Las ratas se ríen de ella."
         }
       ]
     },
@@ -337,7 +340,8 @@
               "valentia": 1,
               "cordura": -1
             }
-          }
+          },
+          "puente": "La rata se escurre por debajo de la puerta antes de que la cierre."
         }
       ]
     },
@@ -412,7 +416,8 @@
             "estadisticas": {
               "confianza_gato": 1
             }
-          }
+          },
+          "puente": "«Está bien», dice el gato. «Solo porque me caes bien»."
         }
       ]
     },
@@ -473,7 +478,14 @@
             ]
           }
         }
-      ]
+      ],
+      "variantes": [
+        {
+          "recuerdo": "nombro_al_gato",
+          "texto": "Es el gato. Trae una rata entre los dientes y deja caer a sus pies la tercera canica. «¿Ves? Para esto no hace falta tener nombre», dice, muy satisfecho consigo mismo. Coraline le da las gracias de corazón."
+        }
+      ],
+      "musica": "misterio"
     },
     "cap10_r04": {
       "texto": "El gato la sigue de todos modos, con la cola muy parada y cara de ofendido. Coraline le da las gracias otra vez. El gato hace como que no oye.",
@@ -507,7 +519,8 @@
           "destino": "cap10_r14",
           "canonica": false
         }
-      ]
+      ],
+      "musica": "misterio"
     },
     "cap10_r13": {
       "texto": "El gato camina a su lado sin mirarla. En la puerta de la casa se detiene y espera, muy digno. Algo le dice a Coraline que no va a entrar si no lo invitan bien.",
@@ -536,7 +549,8 @@
           "destino": "cap10_r15",
           "canonica": false
         }
-      ]
+      ],
+      "musica": "misterio"
     },
     "cap10_r15": {
       "texto": "Coraline da dos pasos hacia la puerta y se arrepiente: sin el gato no tiene plan. Regresa y lo mira.",
@@ -571,9 +585,11 @@
             "agregar_objetos": [
               "canica_del_desvan"
             ]
-          }
+          },
+          "puente": "«Ya sé», dice el gato, y se deja cargar."
         }
-      ]
+      ],
+      "musica": "misterio"
     },
     "cap10_r14": {
       "texto": "«Los gatos no aceptamos disculpas», dice él. «Aceptamos que nos carguen. A veces».",
@@ -608,9 +624,11 @@
             "agregar_objetos": [
               "canica_del_desvan"
             ]
-          }
+          },
+          "puente": "El gato ronronea como un motorcito y se deja cargar."
         }
-      ]
+      ],
+      "musica": "misterio"
     },
     "cap10_n05": {
       "texto": "La casa se aplasta cada vez más: ya no parece una foto, sino un garabato de carboncillo. Con el gato en brazos y las tres canicas en el bolsillo, Coraline empuja la puerta, que también es un dibujo.",
@@ -632,10 +650,54 @@
         },
         {
           "texto": "Buscar el pasillo de regreso sin sus padres",
-          "destino": "final_padres_perdidos",
+          "destino": "cap10_e01",
           "canonica": false
         }
-      ]
+      ],
+      "musica": "peligro"
+    },
+    "cap10_e01": {
+      "texto": "Revisión automática (no se muestra): decide la ruta según la confianza_gato acumulada.",
+      "canonico": false,
+      "opciones": [],
+      "revision": {
+        "estadistica": "confianza_gato",
+        "minimo": 7,
+        "si_cumple": "cap10_r19",
+        "si_no": "final_padres_perdidos"
+      }
+    },
+    "cap10_r19": {
+      "texto": "Coraline da media vuelta hacia el pasillo, pero el gato salta de sus brazos y se le planta enfrente con el lomo erizado. Le bufa, no con odio: como un amigo que no la va a dejar cometer una tontería. Luego camina hacia la puerta dibujada y voltea a verla, esperando.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "casa_carboncillo",
+      "titulo_escena": "El gato no la deja",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Hacerle caso y entrar con él",
+          "destino": "cap11_n01",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "confianza_gato": 1
+            }
+          }
+        },
+        {
+          "texto": "Pasar por encima del gato e irse",
+          "destino": "final_padres_perdidos",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "confianza_gato": -3
+            }
+          }
+        }
+      ],
+      "musica": "peligro"
     }
   }
 }

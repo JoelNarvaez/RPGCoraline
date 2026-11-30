@@ -1,16 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA VOZ QUE SUSURRA EN EL ATICO.
-
-Coraline acaba de subir por la trampilla al atico del otro mundo (atico_otro.py).
-Huele a especias podridas: una neblina verdosa flota a ras del piso. Desde el
-fondo, donde todo esta negro, una voz la llama: sus susurros vienen flotando
-como rizos palidos y traen burbujas con "mundos nuevos" (un carrusel, un
-planeta con anillo, una casita de dulce, una estrella) que le promete si se
-queda con la otra madre. En la oscuridad se prenden y se apagan ojos rojos.
-Se usa en cap10_n01 y en su rama cap10_r01.
-
-Lo que se mueve: la neblina, los susurros que se acercan y se deshacen, las
-burbujas que flotan y brillan, los ojos rojos y la luz de la trampilla.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA VOZ QUE SUSURRA EN EL ATICO."""
 
 import math
 
@@ -41,9 +29,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_susurros(lienzo: pygame.Surface, tiempo: float) -> None:
 

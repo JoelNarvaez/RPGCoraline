@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL GATO EXPLICA QUE LE GUSTA "ALGO QUE QUERER".
-
-La conversacion de gato_dialogo se pone seria: la noche se enfria y se
-oscurece, el gato se lame una pata antes de hablar y en una nube aparece lo
-que cuenta: la otra madre (pelo negro y ojos de boton) abrazando un corazon
-que se agrieta cuando "se cansa de quererlo". Se usa en cap04_r10.
-
-Lo que se mueve: la pata del gato sube y baja con la lengua de fuera, el
-corazon de la nube late, se parte y vuelve a empezar (ciclo de 6 s).
-"""
+"""FONDO DIBUJADO CON CODIGO: EL GATO EXPLICA QUE LE GUSTA "ALGO QUE QUERER"."""
 
 import math
 

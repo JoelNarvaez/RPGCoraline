@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: HASTA LA TIERRA ES DE MENTIRAS.
-
-Afuera de la casa torcida (jardin_torcido.py), de cerca (al doble).
-Coraline, de rodillas junto a las flores de papel, escarbo un hueco:
-salen mas recortes de papel y, al fondo, solo hay un hueco blanco, como el
-fin del mundo. Se usa en cap09_r07.
-
-Lo que se mueve: los papelitos que salen volando del
-hueco, el blanco del fondo que "respira" un poco y las flores que se doblan.
-"""
+"""FONDO DIBUJADO CON CODIGO: HASTA LA TIERRA ES DE MENTIRAS."""
 
 import math
 

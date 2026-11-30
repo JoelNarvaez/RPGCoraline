@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL GATO DA LA VUELTA AL MUNDO EN CINCO MINUTOS.
-
-Una isla de mundo en medio de la blancura: el pasto, dos arboles y la casa
-rosa completa (vista desde atras, chiquita). Todo lo demas es blanco. Una
-linea punteada le da la vuelta a la casa: por ahi se fue el gato... y ahora
-aparece asomandose por la otra esquina. Coraline lo mira, sorprendida.
-Se usa en cap06_r10 ("espejo": true, como cap06_n02).
-
-Lo que se mueve: un puntito recorre la vuelta, el gato se asoma y se
-esconde, y las rayitas de sorpresa de Coraline.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL GATO DA LA VUELTA AL MUNDO EN CINCO MINUTOS."""
 
 import math
 

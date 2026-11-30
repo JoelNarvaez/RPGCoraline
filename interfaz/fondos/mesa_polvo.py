@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA MESA DEL DESAYUNO, POR LA PIEDRA, TIENE CIEN ANOS DE POLVO.
-
-Desde los ojos de Coraline, como en vista_piedra.py: la mesa del desayuno al
-doble, con los hot cakes, el chocolate, el jugo y las fresas. Por el agujero
-de la piedra la mesa esta cubierta de polvo y telaranas, los platos vacios y
-rotos, como si nadie hubiera comido ahi en cien anos. Se usa en cap08_r13.
-
-Lo que se mueve: la piedra recorre la mesa (2.5 s en cada lugar); afuera
-sube el vapor del chocolate y, por la piedra, una arana baja de su hilo.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA MESA DEL DESAYUNO, POR LA PIEDRA, TIENE CIEN ANOS DE POLVO."""
 
 import math
 

@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: POR FIN TRANQUILA. EL SOL SE PONE DETRAS DE LA CASA.
-
-El claro con el pozo tapado de tablas (pozo_tablas.py), mas tarde: el sol
-ya se esta escondiendo detras de la casa rosa y todo se vuelve naranja y
-morado. Coraline esta sentada en el pasto junto al pozo, abrazando sus
-rodillas, con los ojos cerrados: respira tranquila por primera vez en
-mucho tiempo (nubecitas suaves de aliento y un corazoncito). Se usa en
-cap13_r04.
-
-Lo que se mueve: la respiracion lenta de Coraline, el corazoncito, las
-luciernagas y el resplandor del sol que se va.
-"""
+"""FONDO DIBUJADO CON CODIGO: POR FIN TRANQUILA. EL SOL SE PONE DETRAS DE LA CASA."""
 
 import math
 

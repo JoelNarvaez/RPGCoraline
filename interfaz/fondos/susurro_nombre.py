@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: ENTRE LOS CHILLIDOS, ALGUIEN SUSURRA SU NOMBRE.
-
-La puerta del atico (puerta_atico.py). Coraline pega la oreja a la madera.
-Por la rendija salen chillidos (rayitas) y, entre ellos, muy palido, se
-forma "...CORALINE..." como un susurro que se borra. Coraline se aparta de
-golpe (signos de susto). Por la ventanita de la escalera empiezan a caer las
-primeras gotas. Se usa en cap01_r14.
-
-Lo que se mueve (ciclo de 6 s): los chillidos, el susurro con su nombre que
-aparece y se desvanece, el susto, y las gotas de la ventana.
-"""
+"""FONDO DIBUJADO CON CODIGO: ENTRE LOS CHILLIDOS, ALGUIEN SUSURRA SU NOMBRE."""
 
 import math
 

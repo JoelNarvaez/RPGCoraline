@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "ES EL DEPARTAMENTO VACIO. NO HAY NADA NI NADIE AHI".
-
-El salon con la puerta abierta a los ladrillos (ladrillos_partes.py). La
-mama explica que del otro lado esta el departamento en venta que nadie ha
-querido comprar: en su globo, una casita oscura con un letrero de "SE VENDE"
-y telaranas. Coraline no se queda convencida: un signo de pregunta sobre su
-cabeza. Se usa en cap01_r22.
-
-Lo que se mueve: el letrero que se mece en el globo, el signo de pregunta,
-el polvo del salon.
-"""
+"""FONDO DIBUJADO CON CODIGO: "ES EL DEPARTAMENTO VACIO. NO HAY NADA NI NADIE AHI"."""
 
 import math
 

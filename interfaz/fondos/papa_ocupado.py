@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: PAPA ESTA OCUPADO (Y MAMA TECLEA EN EL OTRO CUARTO).
-
-La sala del estudio lluvioso (estudio_partes.py). El papa ni voltea: en su
-globo, un calendario con la hoja de HOY marcada en rojo (tiene que entregar
-un trabajo hoy) y despues una luna con un plato (si lo interrumpen, cenan a
-medianoche). Desde la izquierda llega el "TAC TAC" del teclado de la mama.
-La lluvia golpea la ventana sin parar. Se usa en cap01_r04.
-
-Lo que se mueve: la lluvia y el monitor, el globo que cambia (ciclo de 6 s) y
-el tecleo que va y viene.
-"""
+"""FONDO DIBUJADO CON CODIGO: PAPA ESTA OCUPADO (Y MAMA TECLEA EN EL OTRO CUARTO)."""
 
 import math
 

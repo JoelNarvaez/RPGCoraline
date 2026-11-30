@@ -11,3 +11,7 @@ partidas/*.json
 
 # Capturas de la vista previa
 capturas/
+
+# Archivos temporales de PyInstaller
+build/
+*.spec

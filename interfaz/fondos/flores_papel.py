@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "BUSCA DONDE CRECEN LAS FLORES"... Y SON DE PAPEL.
-
-Afuera de la casa torcida (jardin_torcido.py). Coraline busca entre las
-flores del jardin: son recortes de papel que se doblan tiesos y enseñan la
-orilla blanca; debajo solo hay mas papel. Coraline no entiende ("?") y
-detras, la otra madre se rie con los brazos cruzados ("JA JA"). Se usa en
-cap09_r01.
-
-Lo que se mueve: la casa ondula, las flores se doblan de golpe, pedacitos de
-papel vuelan, la risa brinca y los botones brillan.
-"""
+"""FONDO DIBUJADO CON CODIGO: "BUSCA DONDE CRECEN LAS FLORES"... Y SON DE PAPEL."""
 
 import math
 

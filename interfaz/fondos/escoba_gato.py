@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE CORRE AL GATO CON LA ESCOBA... Y EL GATO VUELVE.
-
-El pasillo del espejo (espejo_pasillo.py). Coraline tiene la escoba en las
-manos y una venita de enojo, pero el gato ya esta otra vez sentado frente al
-espejo, muy digno: por el piso se ven sus huellitas, que vienen desde la
-puerta de la cocina. Se usa en cap05_r03.
-
-Lo que se mueve: las huellitas aparecen una por una, la escoba barre de un
-lado al otro y el gato mueve la cola tranquilo.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE CORRE AL GATO CON LA ESCOBA... Y EL GATO VUELVE."""
 
 import math
 

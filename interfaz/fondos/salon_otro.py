@@ -1,18 +1,4 @@
-"""PARTES COMPARTIDAS DEL CAPITULO 11: EL SALON DE LA OTRA MADRE.
-
-Es el salon del otro departamento, el del final: papel tapiz color vino con
-rombos, una chimenea con repisa a la derecha y, sobre la repisa, la bola de
-nieve con dos figuritas adentro (los papas de Coraline). En la pared esta la
-puerta pequena, que en este mundo da a una pared de ladrillos. Como el otro
-mundo ya se esta gastando, los colores estan un poco apagados y las orillas
-del cuarto se pierden en lo oscuro.
-
-Lo usan salon_reclamo, bola_nieve, puerta_pasillo y salon_gato:
-  - dibujar_salon(lienzo, puerta): pared, piso, chimenea y la puerta pequena
-    ("cerrada", "ladrillos" o "pasillo").
-  - dibujar_fuego(lienzo, tiempo): las llamas de la chimenea.
-  - dibujar_bola_nieve(lienzo, centro, radio, tiempo): la bola con los papas y la nieve.
-"""
+"""PARTES COMPARTIDAS DEL CAPITULO 11: EL SALON DE LA OTRA MADRE."""
 
 import math
 
@@ -192,10 +178,7 @@ def dibujar_fuego(lienzo: pygame.Surface, tiempo: float) -> None:
 
 def dibujar_bola_nieve(lienzo: pygame.Surface, centro: tuple, radio: int, tiempo: float, con_papas: bool = True) -> None:
 
-    """LA BOLA DE NIEVE: BASE DE MADERA, DOS FIGURITAS (LOS PAPAS) Y COPOS QUE CAEN DESPACIO.
-
-    Con con_papas = False la bola ya esta vacia (cap. 12): la nieve cae sobre nada.
-    """
+    """LA BOLA DE NIEVE: BASE DE MADERA, DOS FIGURITAS (LOS PAPAS) Y COPOS QUE CAEN DESPACIO."""
 
     x, y = centro
     r = radio

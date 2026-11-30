@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: UN PROGRAMA DE JARDINERIA Y UNA CORRIENTE FRIA.
-
-La sala de la tele (tele_ramas.py) al anochecer. En la tele dan un programa
-de jardineria (una macetita con una flor que crece despacio). Por la
-ventana el cielo se pone azul oscuro y la sala se apaga. Desde el salon, a
-la izquierda, entra una corriente de aire frio (rayitas azules) que le pone
-la piel chinita a Coraline. Se usa en cap03_r13.
-
-Lo que se mueve: la flor de la tele que crece y se reinicia, la sala que se
-va oscureciendo (ciclo de 10 s), el aire frio y el escalofrio.
-"""
+"""FONDO DIBUJADO CON CODIGO: UN PROGRAMA DE JARDINERIA Y UNA CORRIENTE FRIA."""
 
 import math
 

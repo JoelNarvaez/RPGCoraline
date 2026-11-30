@@ -1,17 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA AGUJA, DE CERCA.
-
-Muy de cerca, sobre el mantel de rayas de la mesa: la cajita abierta con los
-dos botones negros y el carrete de hilo. La mano de Coraline (con la manga
-del impermeable) sostiene la aguja, larga, plateada y muy afilada. Al fondo,
-desenfocada, la cocina de cocina_propuesta.py con la otra madre que se rie
-bajito. Se usa en cap04_r17.
-
-cajita_completa.py (cap04_r19) reutiliza el fondo desenfocado, la mesa y la
-cajita (con la aguja de vuelta en su lugar).
-
-Lo que se mueve: un destello corre por la aguja, el "pinchazo" (una
-estrellita roja en la yema del dedo) y el "je je" de la otra madre.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA AGUJA, DE CERCA."""
 
 import math
 
@@ -36,9 +23,7 @@ AGUJA = ((330, 214), (494, 166))          # punta (a la izquierda) y ojo (entre 
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTES COMPARTIDAS CON cajita_completa.py
-# --------------------------------------------------
 
 def crear_fondo_cerca() -> pygame.Surface:
 
@@ -145,9 +130,7 @@ def dibujar_mano(lienzo: pygame.Surface, x: int, y: int, u: int) -> None:
     lienzo.blit(grande, (x - 3 * u, y - 8 * u))
 
 
-# --------------------------------------------------
 # ESTA ESCENA
-# --------------------------------------------------
 
 def crear_fijo() -> pygame.Surface:
 
@@ -167,7 +150,6 @@ def crear_fijo() -> pygame.Surface:
     orillas_oscuras(lienzo)
 
     return lienzo
-
 
 
 def dibujar_destello(lienzo: pygame.Surface, tiempo: float) -> None:

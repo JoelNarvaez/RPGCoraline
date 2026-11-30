@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: POR LA PIEDRA, SU MAMA DE VERDAD.
-
-Desde los ojos de Coraline, como en vista_piedra.py, pero al reves de lo de
-siempre: la sala de la tele al doble con la mama y su cafe. Afuera de la
-piedra todo queda en sombra; por el agujero la mama se ve igual que siempre
-(no gris ni fea): cansada, despeinada, con una mancha de cafe en la blusa, y
-con una luz tibia alrededor. Su mama de verdad. Se usa en cap02_r27.
-
-Lo que se mueve: la piedra va de la cara a la mancha de cafe y de regreso, el
-vapor del cafe (adentro y afuera) y un corazoncito que sale cuando la piedra
-esta en su cara.
-"""
+"""FONDO DIBUJADO CON CODIGO: POR LA PIEDRA, SU MAMA DE VERDAD."""
 
 import math
 

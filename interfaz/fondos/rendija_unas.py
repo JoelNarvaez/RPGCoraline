@@ -1,16 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: UNAS ROJAS EN LA RENDIJA.
-
-Acercamiento a la puerta pequena del salon de verdad, de noche
-(manos_fantasma.py). Coraline la abrio un poco para ver y por la rendija
-algo palido intenta colarse: unos dedos larguisimos con unas rojas que
-tantean la orilla de la puerta. Las manos heladas de los ninos fantasma
-vuelven a apoyarse en la puerta, brillando azul, y empujan junto con ella.
-Se usa en cap11_r05.
-
-Lo que se mueve: los dedos que tantean y se estiran, el brillo de las manos
-fantasma, los fantasmas que flotan, la rendija que se abre y se cierra un
-poquito y Coraline que empuja con esfuerzo.
-"""
+"""FONDO DIBUJADO CON CODIGO: UNAS ROJAS EN LA RENDIJA."""
 
 import math
 

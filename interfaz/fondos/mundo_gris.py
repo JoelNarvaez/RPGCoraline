@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: AFUERA, EL MUNDO ESTA GRIS Y VACIO.
-
-Coraline sube del sotano y cierra la puerta. Afuera ya no queda casi nada del
-jardin bonito del otro mundo: todo es gris, el pasto es una mancha lisa y los
-arboles parecen recortes de papel que se doblan con el aire. Coraline se queda
-sola en medio y se dice que es valiente: en su pecho late una lucecita calida,
-lo unico con color en toda la escena. Se usa en cap09_n05 y en su rama
-cap09_r05.
-
-Lo que se mueve: los arboles de papel que se doblan, pedacitos grises que caen
-como ceniza, la niebla y la lucecita de valor que crece y se encoge.
-"""
+"""FONDO DIBUJADO CON CODIGO: AFUERA, EL MUNDO ESTA GRIS Y VACIO."""
 
 import math
 
@@ -50,9 +39,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_arbol_de_papel(lienzo: pygame.Surface, x: int, alto: int, gris: float, tiempo: float) -> None:
 

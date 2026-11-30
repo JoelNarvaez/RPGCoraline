@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "LAS COSAS MALAS SE VAN POR DONDE VINIERON... O POR UN LUGAR MUY HONDO".
-
-La sala de las actrices (sala_actrices.py), con su papel tapiz, sus cuadros
-y su lampara. La senorita Forcible, con la taza en la mano, le da un
-consejo con mucho misterio (la lampara titubea). Coraline la escucha y
-piensa en el pozo: en su nube, el pozo viejo del prado con su boca negra
-que se hace mas y mas honda. Se usa en cap13_r09.
-
-Lo que se mueve: la nube con el pozo que se hunde en espiral, los ojos de
-la senorita Forcible, el vapor del te y la lampara que titubea.
-"""
+"""FONDO DIBUJADO CON CODIGO: "LAS COSAS MALAS SE VAN POR DONDE VINIERON... O POR UN LUGAR MUY HONDO"."""
 
 import math
 

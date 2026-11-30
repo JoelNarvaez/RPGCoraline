@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: POR LA PIEDRA, EL HUECO BLANCO ES GRIS Y RESPIRA.
-
-Desde los ojos de Coraline, como en vista_piedra.py: el hueco que escarbo
-entre las flores de papel (tierra_mentiras.py), al doble. Sin la piedra es
-blanco y quieto. Por el agujero de la piedra es gris oscuro y se mueve: unos
-anillos se inflan y desinflan, como si algo respirara ahi abajo. Se usa en
-cap09_r08.
-
-Lo que se mueve: la piedra pasa por el hueco (se queda ahi) y por el agujero
-los anillos respiran; afuera las flores se doblan.
-"""
+"""FONDO DIBUJADO CON CODIGO: POR LA PIEDRA, EL HUECO BLANCO ES GRIS Y RESPIRA."""
 
 import math
 

@@ -1,16 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA SEÑORITA SPINK ABRE LA PUERTA EN BATA.
-
-El pasillo de abajo (puerta_vecinas.py) de noche, con el foco amarillo. La
-puerta verde de las vecinas esta abierta y adentro se ve una luz tibia. La
-señorita Spink se asoma en bata rosa y con gorro de dormir, con los ojos
-llenos de sueño. Detras de sus piernas, los perros gruñen con los ojos
-rojos. Coraline le cuenta que sus papas no han llegado. Se usa en cap05_r08.
-
-spink_bostezo.py (cap05_r09) usa crear_escena() con la puerta mas cerrada.
-
-Lo que se mueve: los perros gruñen (rayitas rojas), Spink cabecea de sueño
-y el foco del pasillo zumba.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA SEÑORITA SPINK ABRE LA PUERTA EN BATA."""
 
 import math
 

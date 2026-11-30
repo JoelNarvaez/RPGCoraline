@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "SEGURO FUERON AL CINE".
-
-La misma puerta de spink_bata.py, pero ya mas cerrada: la señorita Spink
-bosteza con la boca muy abierta, tiene la mano en la perilla y en una nube
-se imagina a los papas de Coraline en el cine (una pantalla y dos cabecitas
-con palomitas). Coraline la mira con una gotita de nervios. Se usa en
-cap05_r09.
-
-Lo que se mueve: el bostezo (la boca se abre y se cierra), las "Z" de sueño
-y la pantalla del cine de la nube que parpadea.
-"""
+"""FONDO DIBUJADO CON CODIGO: "SEGURO FUERON AL CINE"."""
 
 import math
 

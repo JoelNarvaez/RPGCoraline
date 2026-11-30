@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: POR LA PIEDRA, LOS FANTASMAS SE VEN COMO NINOS DE VERDAD.
-
-Desde los ojos de Coraline, como en vista_piedra.py: el hueco detras del
-espejo al doble, con los tres fantasmas palidos. Coraline pasa la piedra con
-agujero de uno a otro y, por el agujero, cada uno se ve como era: un nino
-vivo, con ropa de color, cara de piel y cachetes rosas, mirandola con
-esperanza (partes_ramas.nino_de_verdad). Se usa en cap07_r17.
-
-Lo que se mueve: la piedra va de un fantasma a otro (3 s cada uno) con un
-temblorcito; los fantasmas flotan y, por la piedra, el nino tiene una luz
-tibia alrededor.
-"""
+"""FONDO DIBUJADO CON CODIGO: POR LA PIEDRA, LOS FANTASMAS SE VEN COMO NINOS DE VERDAD."""
 
 import math
 

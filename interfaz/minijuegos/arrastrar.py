@@ -1,13 +1,4 @@
-"""Minijuego de arrastrar: llevar un objeto con el mouse hasta su lugar.
-
-Datos del JSON:
-  "objeto": "llave", "mantel" o "gato"
-  "zona": "cerradura", "pozo" u "otra_madre"
-  "zona_se_mueve": true si el destino se mueve (más difícil)
-  "tiempo": segundos
-
-Responsable: Persona B
-"""
+"""Minijuego de arrastrar: llevar un objeto con el mouse hasta su lugar."""
 
 import math
 

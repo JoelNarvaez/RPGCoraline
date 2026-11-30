@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "MUCHO", "MAS"... Y EL PEQUENO YA NO SE ACUERDA.
-
-El hueco de hueco_espejo.py visto de cerca (al doble). Coraline les pregunta
-cuanto tiempo llevan ahi. Contestan por turnos: el nino de la capa dice
-"MUCHO", la nina de la cofia "MAS" y el pequeno no contesta: su globo sale
-vacio. Entre ellos flota un reloj de arena que nunca se acaba. Se usa en
-cap07_r11.
-
-Lo que se mueve: los globos salen uno detras de otro (ciclo de 7.5 s), la
-arena del reloj cae sin vaciarse y los fantasmas flotan.
-"""
+"""FONDO DIBUJADO CON CODIGO: "MUCHO", "MAS"... Y EL PEQUENO YA NO SE ACUERDA."""
 
 import math
 

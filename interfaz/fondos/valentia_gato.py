@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE LE CUENTA AL GATO LO DE LAS AVISPAS.
-
-El policia no le creyo. Esa noche, en su cuarto, Coraline le cuenta al gato
-la vez que su papa se quedo quieto mientras lo picaban las avispas, para que
-ella pudiera escapar. El recuerdo sale en una nube de pensamiento: el papa
-quieto, rodeado de avispas, y Coraline chiquita corriendo. En el buro esta el
-telefono con el que llamo a la policia. Coraline va en pijama (la de
-pasillo_noche.py) y el gato esta echado en la cama. Se usa en cap05_n05.
-
-Lo que se mueve: las avispas zumban alrededor del papa del recuerdo, la
-Coraline del recuerdo corre, el gato parpadea y una nube tapa la luna.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE LE CUENTA AL GATO LO DE LAS AVISPAS."""
 
 import math
 
@@ -38,9 +27,7 @@ COLOR_RECUERDO = (236, 222, 186)
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTE FIJA
-# --------------------------------------------------
 
 def dibujar_cuarto(lienzo: pygame.Surface) -> None:
 
@@ -217,9 +204,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_avispas(lienzo: pygame.Surface, tiempo: float) -> None:
 

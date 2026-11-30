@@ -1,16 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "¡GATO!". EL GATO VUELA CON LAS UNAS POR DELANTE.
-
-Acercamiento a la parte de arriba del salon de la otra madre
-(puerta_pasillo.py): la cara de la otra madre, el espejo ovalado y la repisa.
-Desde abajo, Coraline grita "¡GATO!" (su globo sale de la orilla de la
-pantalla) y el gato ya va en el aire, estirado, con las unas por delante,
-directo a la cara de la otra madre. Ella abre los brazos de sorpresa. Se
-usa en cap11_r12.
-
-Lo que se mueve (ciclo de 1.8 s): el gato que cruza volando con sus rayas
-de velocidad, las rayitas de sorpresa, los botones, el fuego y el globo
-que tiembla.
-"""
+"""FONDO DIBUJADO CON CODIGO: "¡GATO!". EL GATO VUELA CON LAS UNAS POR DELANTE."""
 
 import math
 

@@ -1,13 +1,4 @@
-"""PARTES COMPARTIDAS: LAS RAMAS DEL ESTUDIO DEL OTRO PADRE (CAPITULO 6).
-
-Arma el estudio de estudio_otro_padre.py (cuarto, librero, silla, otro padre
-y escritorio) con Coraline donde haga falta, para que cada rama le ponga
-encima lo suyo. Los nodos que las usan tienen "espejo": true y el diseño
-exploracion_derecha, igual que cap06_n03, asi que estas escenas no llevan
-letras (saldrian al reves).
-
-Lo de estudio_otro_padre.py no cambio.
-"""
+"""PARTES COMPARTIDAS: LAS RAMAS DEL ESTUDIO DEL OTRO PADRE (CAPITULO 6)."""
 
 import pygame
 

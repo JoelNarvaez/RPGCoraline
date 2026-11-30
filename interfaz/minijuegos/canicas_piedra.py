@@ -1,23 +1,4 @@
-"""Minijuego "canicas_piedra": encontrar con la piedra la canica que guarda un alma.
-
-Pixel art dibujado con código, con la misma técnica que los fondos de las
-escenas (lienzo de 640x360 escalado x2, capa fija + lo que se mueve).
-Se ve desde arriba el tapete de colores del otro cuarto (otro_cuarto.py), con
-la caja de juguetes volteada y todo regado. Está casi a oscuras.
-
-El mouse es la piedra con agujero: solo por el agujero se ve con luz, y solo
-ahí la canica del alma (gris y aburrida) arde roja como una brasa. Las demás
-canicas son bonitas pero no son nada: cada clic en una falsa quita segundos
-y la deja tachada.
-
-En el nodo:
-  "tipo": "canicas_piedra"
-  "instruccion": texto que se muestra antes de empezar
-  "tiempo": segundos
-  "senuelos": cuántas canicas falsas hay
-
-Responsable: Persona A
-"""
+"""Minijuego "canicas_piedra": encontrar con la piedra la canica que guarda un alma."""
 
 import math
 import random
@@ -50,7 +31,7 @@ COLOR_OSCURO: tuple = (46, 42, 70)        # el tinte de la oscuridad (se multipl
 CAPAS: dict = {}
 
 
-# ------------------------------------------------------------ parte fija
+# PARTE FIJA
 
 def dibujar_piso(lienzo: pygame.Surface) -> None:
     """Tablas de madera vistas desde arriba y el tapete redondo de colores."""
@@ -136,7 +117,7 @@ def crear_capas() -> None:
     CAPAS["piedra"] = roca
 
 
-# ------------------------------------------------------------ el juego
+# EL JUEGO
 
 def acomodar_canicas(cuantas: int) -> list:
     """Lugares al azar para las canicas, sin encimarse entre ellas ni caer en la caja."""
@@ -203,7 +184,7 @@ def actualizar(juego: dict, dt: float) -> None:
         juego["resultado"] = "fallo"
 
 
-# ------------------------------------------------------------ lo que se mueve
+# LO QUE SE MUEVE
 
 def dibujar_canica(lienzo: pygame.Surface, x: int, y: int, color: tuple, tachada: bool) -> None:
     """Canica de vidrio con su remolino. Las tachadas quedan opacas con una rayita."""

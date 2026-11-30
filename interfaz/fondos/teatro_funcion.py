@@ -1,9 +1,4 @@
-"""
-SEGUNDA PARTE DE LA FUNCION DEL TEATRO.
-
-UN PERRITO LE OFRECE CHOCOLATES A CORALINE.
-MIENTRAS TANTO, EL TRUCO DE LAS ACTRICES SALE MAL.
-"""
+"""SEGUNDA PARTE DE LA FUNCION DEL TEATRO."""
 
 import math
 import pygame
@@ -16,9 +11,7 @@ from interfaz.fondos import personajes
 CAPAS = {}
 
 
-# --------------------------------------------------
 # AMBIENTE DE LA SEGUNDA FUNCION
-# --------------------------------------------------
 
 def dibujar_ambiente_inquietante(lienzo):
 
@@ -47,9 +40,7 @@ def dibujar_ambiente_inquietante(lienzo):
     )
 
 
-# --------------------------------------------------
 # TRUCO DE MAGIA
-# --------------------------------------------------
 
 def dibujar_aura_magica(lienzo, tiempo):
 
@@ -212,9 +203,7 @@ def dibujar_truco_fallido(lienzo, tiempo):
         )
 
 
-# --------------------------------------------------
 # PERRITO QUE OFRECE CHOCOLATES
-# --------------------------------------------------
 
 def dibujar_bolsita(lienzo, tiempo):
 
@@ -365,9 +354,7 @@ def dibujar_perrito_chocolates(lienzo, tiempo):
     )
 
 
-# --------------------------------------------------
 # APLAUSOS DEL PUBLICO
-# --------------------------------------------------
 
 def dibujar_aplausos(lienzo, tiempo):
 
@@ -414,9 +401,7 @@ def dibujar_aplausos(lienzo, tiempo):
             )
 
 
-# --------------------------------------------------
 # FONDO FIJO
-# --------------------------------------------------
 
 def crear_fijo():
 
@@ -425,9 +410,7 @@ def crear_fijo():
     return teatro_vecinas.crear_fijo()
 
 
-# --------------------------------------------------
 # DIBUJO PRINCIPAL
-# --------------------------------------------------
 
 def dibujar(ventana):
 

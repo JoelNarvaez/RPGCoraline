@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA PIEDRA TIBIA EN LA OSCURIDAD.
-
-Desde los ojos de Coraline, como en vista_piedra.py: en lo negro del hueco
-detras del espejo, su mano con guante levanta la piedra con agujero. No se ve
-nada todavia, pero la piedra esta tibia, como viva, y en el fondo del
-agujero brilla una lucecita igual que una estrella muy lejos. Se usa en
-cap07_r05.
-
-Lo que se mueve: la luz tibia que late alrededor de la piedra, la estrella
-del agujero que titila y se hace cruz, motitas de polvo y un temblorcito de
-la mano.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA PIEDRA TIBIA EN LA OSCURIDAD."""
 
 import math
 

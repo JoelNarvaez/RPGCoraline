@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL GATO ESPERA UNA INVITACION EN LA PUERTA.
-
-El descanso de la escalera (escalera_otra.py), ahora con la puerta del
-departamento al fondo. El gato camino al lado de Coraline sin mirarla y se
-sento frente a la puerta, muy digno, con la cola enroscada en las patas.
-Espera: algo le dice a Coraline que no va a entrar si no lo invitan bien. En
-su globo solo hay tres puntitos. Se usa en cap10_r13.
-
-Lo que se mueve: los tres puntitos que aparecen uno por uno, el gato que
-parpadea despacio, la luz que sale por debajo de la puerta y el polvo.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL GATO ESPERA UNA INVITACION EN LA PUERTA."""
 
 import math
 

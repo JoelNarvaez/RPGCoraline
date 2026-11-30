@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL GATO NEGRO ESPERA EN LA ESCALERA DE LA CASA.
-
-El camino a la casona rosa entre la niebla, el mismo de regreso_niebla.py.
-Un gato negro grande se sento en el camino, frente a la escalera de la
-entrada, y mira a Coraline como si la hubiera estado esperando. Se usa en
-cap02_r08 y cap02_r09.
-
-El gato es el sprite de personajes.py (de Wendy).
-
-Lo que se mueve: la niebla, las cosas escondidas y el foco de
-regreso_niebla.py, y el gato parpadea despacio.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL GATO NEGRO ESPERA EN LA ESCALERA DE LA CASA."""
 
 import pygame
 

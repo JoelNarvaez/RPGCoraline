@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "ERA BROMA". LA OTRA MADRE LA MIRA UN LARGO RATO.
-
-La cara de la otra madre muy de cerca, frente a la chimenea grande de
-bola_nieve.py: los botones enormes no se mueven, la mira y la mira sin
-saber si creerle (puntos suspensivos en un globo). Cada tanto la sonrisa
-vuelve y, en su mano, aparece la llave negra que brilla. En un recuadro,
-Coraline le sonrie igualito, muy quieta. Se usa con "espejo" en cap11_r10,
-asi que no lleva letras.
-
-Lo que se mueve (ciclo de 6 s): los puntos suspensivos, los botones con su
-brillo, la sonrisa que se aplana y vuelve, la llave que sale y se mece, y el fuego.
-"""
+"""FONDO DIBUJADO CON CODIGO: "ERA BROMA". LA OTRA MADRE LA MIRA UN LARGO RATO."""
 
 import math
 

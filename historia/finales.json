@@ -3,32 +3,90 @@
   "titulo": "Finales",
   "responsable": "Persona B",
   "nodos": {
+    "desenlace": {
+      "texto": "Desenlace automático (no se muestra): motor.elegir_final() elige el final según las estadísticas y los recuerdos acumulados.",
+      "canonico": true,
+      "desenlace": true,
+      "opciones": []
+    },
     "final_canonico": {
-      "texto": "Esa noche, con la ventana abierta, Coraline escucha a lo lejos la música diminuta del circo de ratones. Mañana sigue la escuela y ya no le da miedo. Ahora sabe que ser valiente no es no tener miedo: es tenerlo y hacer lo correcto de todos modos. Se duerme sonriendo.",
+      "texto": "Esa noche, con la ventana abierta, Coraline escucha a lo lejos la música diminuta del circo de ratones. Mañana empieza la escuela y ya no le da miedo. Ahora sabe que ser valiente no es no tener miedo: es tenerlo y hacer lo correcto de todos modos. Antes de dormirse mira la puerta del salón una última vez. Sigue cerrada. Y así se va a quedar.",
       "canonico": true,
       "final": "canonico",
-      "imagen": "noche.jpg",
+      "titulo_final": "La música de los ratones",
+      "fondo": "fin_canonico",
+      "opciones": []
+    },
+    "final_bueno": {
+      "texto": "Esa noche el gato entra por la ventana como si fuera su casa y se enrosca a los pies de la cama. Ya no la mira como a una extraña. Coraline sueña con un prado lleno de luz donde tres niños le dicen adiós, y por primera vez en semanas duerme de corrido. No perdió la cabeza ni a su único amigo: aprendió a mirar de verdad, y ahora nada se le escapa.",
+      "canonico": false,
+      "final": "bueno",
+      "titulo_final": "Sin pesadillas",
+      "fondo": "fin_bueno",
+      "opciones": []
+    },
+    "final_familia": {
+      "texto": "El sábado, su papá apaga la computadora sin que nadie se lo pida y su mamá saca un mantel viejo de cuadros. Comen sándwiches en el jardín, lejos del pozo, y por primera vez sus papás le preguntan cosas y se quedan a escuchar las respuestas. Su mamá le regala unos guantes verdes fosforescentes, «para encontrarte siempre». Coraline se ríe. La casa ya no le parece tan vieja.",
+      "canonico": false,
+      "final": "bueno",
+      "titulo_final": "Los tres en el jardín",
+      "fondo": "fin_familia",
+      "opciones": []
+    },
+    "final_circo": {
+      "texto": "Esa noche Coraline sube al ático. El anciano la sienta en primera fila y apaga la luz. Bajo un foco diminuto, los ratones saltan, arman pirámides y tocan una marcha con trompetas del tamaño de un alfiler. Al final todos se inclinan hacia ella. «Dicen que usted salvó la casa», le traduce el anciano, «y que la próxima función se llamará Coraline». Ella aplaude hasta que le arden las manos.",
+      "canonico": false,
+      "final": "bueno",
+      "titulo_final": "Función de estreno",
+      "fondo": "fin_circo",
+      "opciones": []
+    },
+    "final_pesadillas": {
+      "texto": "Sus padres están a salvo y la puerta quedó cerrada para siempre, pero algo de Coraline se quedó del otro lado. Duerme con la luz prendida y cada mañana revisa los botones de su ropa. Cuando su mamá sonríe, ella le busca algo raro en los ojos. Ganó, pero se dejó llevar por el miedo tantas veces que ahora no sabe cómo soltarlo.",
+      "canonico": false,
+      "final": "agridulce",
+      "titulo_final": "La luz prendida",
+      "fondo": "fin_pesadillas",
+      "opciones": []
+    },
+    "final_fantasmas": {
+      "texto": "Sus padres volvieron y la mano está en el fondo del pozo, pero esa noche Coraline sueña con el prado y los tres niños no la esperan. Caminan hacia la luz sin voltear, y aunque los llama, ninguno contesta. Ella los liberó, pero nunca les pidió perdón por haberlos corrido. Algunas puertas se cierran antes de que uno encuentre las palabras correctas.",
+      "canonico": false,
+      "final": "agridulce",
+      "titulo_final": "Sin despedida",
+      "fondo": "fin_fantasmas",
       "opciones": []
     },
     "final_ojos_de_boton": {
-      "texto": "Coraline deja que la aguja haga su trabajo. Ya no le duele nada y ya no extraña nada. La otra madre la abraza y le dice que es su niña perfecta. Del otro lado del espejo, sus padres de verdad siguen esperando a alguien que nunca va a llegar.",
+      "texto": "Coraline deja que la aguja haga su trabajo. Ya no le duele nada y ya no extraña nada. La otra madre la abraza y le dice que es su niña perfecta. Luego levanta la vista, te mira directo a ti y sonríe: «Tú también puedes quedarte, {jugador}. Siempre hay lugar en la mesa». Del otro lado del espejo, sus padres de verdad siguen esperando.",
       "canonico": false,
       "final": "malo",
-      "imagen": "espejo.jpg",
+      "titulo_final": "La hija perfecta",
+      "fondo": "fin_ojos_de_boton",
       "opciones": []
     },
     "final_padres_perdidos": {
-      "texto": "Coraline vuelve a su casa sola. Nadie la regaña y nadie la abraza. Pasan los días y aprende a cocinar, a lavar su ropa y a no hacer preguntas. A veces, en el espejo del pasillo, cree ver dos figuras pálidas que golpean el vidrio sin hacer ruido.",
+      "texto": "Coraline vuelve a su casa sola. Nadie la regaña y nadie la abraza. Pasan los días y aprende a cocinar, a lavar su ropa y a no hacer preguntas. A veces, en el espejo del pasillo, cree ver dos figuras pálidas que golpean el vidrio sin hacer ruido. Nunca se atreve a acercarse para comprobar quiénes son.",
       "canonico": false,
       "final": "malo",
-      "imagen": "salon.jpg",
+      "titulo_final": "Una familia de una sola persona",
+      "fondo": "fin_padres_perdidos",
       "opciones": []
     },
     "final_la_mano": {
-      "texto": "La mano es más rápida. Se escurre entre sus dedos, se lleva la llave negra y desaparece debajo del sillón. Esa misma noche, mientras todos duermen, la puerta del salón vuelve a abrirse sola.",
+      "texto": "La mano es más rápida. Se escurre entre sus dedos, se lleva la llave negra y desaparece debajo del sillón. Nadie le cree a Coraline cuando cuenta lo que pasó. Esa misma noche, mientras todos duermen, la puerta del salón vuelve a abrirse sola, y del pasillo frío llega un olor a pollo asado.",
       "canonico": false,
       "final": "malo",
-      "imagen": "noche.jpg",
+      "titulo_final": "La puerta se abre sola",
+      "fondo": "fin_la_mano",
+      "opciones": []
+    },
+    "final_niebla": {
+      "texto": "Coraline camina hacia la blancura sin el gato. Al principio todavía ve la casa a sus espaldas; luego ya no ve nada. No hay frío, ni sonido, ni olor: solo blanco. Cuando por fin quiere regresar, no sabe para dónde quedaba atrás. La otra madre ni siquiera tuvo que buscarla: en el mundo que nunca terminó de hacer, una niña puede caminar para siempre.",
+      "canonico": false,
+      "final": "malo",
+      "titulo_final": "Donde termina el mundo",
+      "fondo": "fin_niebla",
       "opciones": []
     }
   }

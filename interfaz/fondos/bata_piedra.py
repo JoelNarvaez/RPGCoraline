@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CON SU BATA DE SIEMPRE, CORALINE ENCUENTRA LA PIEDRA.
-
-El otro cuarto en la mañana (cuarto_manana.py), con el sol por la ventana y
-el armario abierto. Coraline ya no esta en pijama: se puso su bata vieja
-(la pijama pintada de verde, de detalles_ramas.py) y tiene en la mano la
-piedra con agujero que encontro en el bolsillo. La ropa nueva sigue en el
-armario, brillando, como esperandola. Se usa en cap06_r01.
-
-Lo que se mueve: la piedra brilla suave, las estrellitas del sueter y las
-botas naranjas destellan, y el polvo baila en el rayo de sol.
-"""
+"""FONDO DIBUJADO CON CODIGO: CON SU BATA DE SIEMPRE, CORALINE ENCUENTRA LA PIEDRA."""
 
 import math
 

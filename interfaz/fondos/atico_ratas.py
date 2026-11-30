@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LAS RATAS CORREN POR TODO EL ATICO.
-
-El atico del otro mundo (atico_otro.py) visto de cerca y a oscuras: las ratas
-negras corren por el piso, por las vigas y por encima del baul. En el
-minijuego cap10_m01 todo se ve negro y solo por el agujero de la piedra se
-alcanza a ver este fondo, asi que aqui no sale Coraline: es lo que ella ve.
-
-Lo que se mueve: muchas ratas que cruzan en varias filas y a varias
-velocidades, una que se asoma por la trampilla, ojos rojos y la neblina.
-"""
+"""FONDO DIBUJADO CON CODIGO: LAS RATAS CORREN POR TODO EL ATICO."""
 
 import pygame
 

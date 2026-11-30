@@ -1,10 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA PUERTA ABIERTA Y LA PARED DE LADRILLOS.
-
-Es el mismo salon de salon_puerta.py, pero la mama ya abrio la puerta
-pequena: detras solo hay ladrillos rojos. Ella tiene la llave negra en la
-mano (en el marco de la cocina solo queda el clavo) y Coraline mira desde
-atras. Se usa en cap01_n05.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA PUERTA ABIERTA Y LA PARED DE LADRILLOS."""
 
 import pygame
 
@@ -75,9 +69,7 @@ MAMA = [
 ]
 
 
-# --------------------------------------------------
 # PARTE FIJA
-# --------------------------------------------------
 
 def dibujar_ladrillos(lienzo: pygame.Surface) -> None:
 
@@ -206,9 +198,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_destello_llave(lienzo: pygame.Surface, tiempo: float) -> None:
 

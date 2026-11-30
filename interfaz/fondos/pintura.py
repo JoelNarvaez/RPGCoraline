@@ -1,10 +1,4 @@
-"""HERRAMIENTAS DE PINTURA COMPARTIDAS POR LOS FONDOS DIBUJADOS.
-
-Todos los fondos se dibujan en un lienzo de ANCHO x ALTO que luego se agranda
-2 veces para llenar la ventana.
-
-Archivo compartido: si se cambia algo aqui, avisar al otro.
-"""
+"""HERRAMIENTAS DE PINTURA COMPARTIDAS POR LOS FONDOS DIBUJADOS."""
 
 import math
 
@@ -145,9 +139,7 @@ def mostrar(ventana: pygame.Surface, lienzo: pygame.Surface) -> None:
     )
 
 
-# --------------------------------------------------
 # PARA QUE SE VEA COMO RPG: CONTORNOS Y TEXTURAS
-# --------------------------------------------------
 
 COLOR_CONTORNO = (16, 12, 22)
 
@@ -161,12 +153,7 @@ def capa_vacia() -> pygame.Surface:
 
 def pegar_con_contorno(lienzo: pygame.Surface, capa: pygame.Surface) -> None:
 
-    """PEGA LA CAPA EN EL LIENZO CON UNA ORILLA OSCURA DE 1 PIXEL ALREDEDOR.
-
-    La orilla sale de la silueta de lo que se dibujo en la capa (las sombras
-    medio transparentes no cuentan). Asi los personajes y muebles se ven como
-    sprites de RPG, igual que Coraline.
-    """
+    """PEGA LA CAPA EN EL LIENZO CON UNA ORILLA OSCURA DE 1 PIXEL ALREDEDOR."""
 
     silueta = pygame.mask.from_surface(capa, 127).to_surface(
         setcolor=COLOR_CONTORNO,
@@ -181,10 +168,7 @@ def pegar_con_contorno(lienzo: pygame.Surface, capa: pygame.Surface) -> None:
 
 def tablas_de_madera(lienzo: pygame.Surface, rect: pygame.Rect, color: tuple, alto_tabla: int) -> None:
 
-    """TABLAS HORIZONTALES CON VETAS, UNIONES CHUECAS Y ALGUN NUDO.
-
-    Se ve igual cada vez porque las vetas salen de cuentas fijas, no al azar.
-    """
+    """TABLAS HORIZONTALES CON VETAS, UNIONES CHUECAS Y ALGUN NUDO."""
 
     oscuro = mezclar(color, (0, 0, 0), 0.3)
     claro = mezclar(color, (255, 255, 255), 0.12)

@@ -4,7 +4,9 @@
   "responsable": "Persona A",
   "nodos": {
     "cap01_n01": {
-      "texto": "Coraline y sus padres acaban de mudarse a una casona vieja dividida en departamentos. Abajo viven dos actrices retiradas con un montón de perros; arriba, un anciano de bigote enorme que dice estar entrenando un circo de ratones. Sus papás pasan el día frente a la computadora y nadie tiene tiempo para ella.",
+      "texto": "{jugador}, esta es la historia de una niña que encontró una puerta que nunca debió abrir. Coraline y sus padres acaban de mudarse a una casona vieja dividida en departamentos. Abajo viven dos actrices retiradas con un montón de perros; arriba, un anciano que entrena un circo de ratones. Sus papás pasan el día frente a la computadora y nadie tiene tiempo para ella.",
+      "diseno": "exploracion",
+      "fondo": "llegada_casa",
       "canonico": true,
       "opciones": [
         {
@@ -22,13 +24,11 @@
           "destino": "cap01_r01",
           "canonica": false
         }
-      ],
-      "imagen": "casarosa.webp"
+      ]
     },
     "cap01_r01": {
       "texto": "Coraline cambia de canal una y otra vez: noticias, un concurso, un programa de cocina. Nada le interesa. Desde abajo llegan ladridos y la voz de una de las vecinas llamando a sus perros. Afuera, el jardín sigue esperando a que alguien lo explore.",
       "canonico": false,
-      "imagen": "casa.jpg",
       "diseno": "exploracion",
       "fondo": "sala_tele",
       "titulo_escena": "Tarde de tele",
@@ -76,34 +76,20 @@
         },
         {
           "texto": "Decirles que se llama Coraline, no Caroline",
-          "destino": "cap01_r26",
-          "canonica": false
-        }
-      ]
-    },
-    "cap01_r26": {
-      "texto": "Las dos asienten muy amables y le dicen que es un nombre precioso. Le platican de sus perros, de sus obras y de sus admiradores. Al despedirse en la puerta, le dicen a coro: «¡Adiós, Caroline!». Coraline sale al jardín resoplando.",
-      "canonico": false,
-      "diseno": "exploracion",
-      "fondo": "adios_caroline",
-      "titulo_escena": "Coraline, no Caroline",
-      "opciones": [
-        {
-          "texto": "Continuar",
           "destino": "cap01_n02",
-          "canonica": true,
+          "canonica": false,
           "efectos": {
             "estadisticas": {
               "valentia": 1
             }
-          }
+          },
+          "puente": "Las vecinas le dicen que es un nombre precioso y se despiden a coro: «¡Adiós, Caroline!»."
         }
       ]
     },
     "cap01_r09": {
       "texto": "Al rato entra su mamá con una taza de café y apaga la tele. Le dice que una niña no puede pasarse el día entero frente a una pantalla. Coraline le recuerda que ella y su papá se la pasan frente a la computadora. Su mamá la mira por encima de los lentes y no contesta.",
       "canonico": false,
-      "imagen": "casa.jpg",
       "diseno": "exploracion",
       "fondo": "tele_mama",
       "titulo_escena": "La tele apagada",
@@ -129,7 +115,6 @@
     "cap01_r10": {
       "texto": "Su mamá suspira y le explica que tienen trabajo atrasado por la mudanza. Le promete que pronto irán a comprar ropa para la escuela. Coraline no quiere ropa nueva: quiere que alguien le haga caso hoy. Pero su mamá ya volvió a su escritorio.",
       "canonico": false,
-      "imagen": "casa.jpg",
       "diseno": "exploracion",
       "fondo": "nadie_tiempo",
       "titulo_escena": "Nadie tiene tiempo",
@@ -154,14 +139,20 @@
     },
     "cap01_n02": {
       "texto": "En el jardín encuentra una cancha de tenis abandonada, rosales secos y, escondido entre la hierba alta, un pozo muy antiguo. Las vecinas le advirtieron que nadie sabe qué tan hondo es. Coraline lo rodea con cuidado.",
+      "diseno": "exploracion",
+      "fondo": "jardin_cancha",
       "canonico": true,
       "mostrar_personaje": false,
-      "diseno": "exploracion",
       "opciones": [
         {
           "texto": "Marcar el borde del pozo con palos y alejarse",
           "destino": "cap01_n03",
-          "canonica": true
+          "canonica": true,
+          "efectos": {
+            "recordar": [
+              "marco_el_pozo"
+            ]
+          }
         },
         {
           "texto": "Asomarse al fondo del pozo",
@@ -170,7 +161,10 @@
           "efectos": {
             "estadisticas": {
               "cordura": -1
-            }
+            },
+            "recordar": [
+              "se_asomo_al_pozo"
+            ]
           }
         },
         {
@@ -178,15 +172,13 @@
           "destino": "cap01_r03",
           "canonica": false
         }
-      ],
-      "imagen": "jardin_pozo.jpg"
+      ]
     },
     "cap01_r02": {
       "texto": "Coraline deja caer una piedrita y cuenta en voz baja: uno, dos, tres... El ruido nunca llega. Del pozo sube un aire frío que huele a tierra mojada. Se le eriza la piel, pero la curiosidad le pica más que el miedo.",
       "canonico": false,
       "diseno": "exploracion",
       "mostrar_personaje": false,
-      "imagen": "jardin_pozo.jpg",
       "fondo": "fondo_pozo",
       "titulo_escena": "El fondo del pozo",
       "pregunta": "¿QUÉ HACES?",
@@ -211,7 +203,6 @@
     "cap01_r11": {
       "texto": "El borde de ladrillo se desmorona bajo sus manos. Coraline resbala y alcanza a agarrarse de un manojo de hierba. Sus botas cuelgan sobre la oscuridad y el corazón le late en las orejas.",
       "canonico": false,
-      "imagen": "jardin_pozo.jpg",
       "diseno": "exploracion",
       "fondo": "pozo_borde",
       "titulo_escena": "¡Cuidado!",
@@ -242,7 +233,6 @@
     "cap01_r12": {
       "texto": "El anciano de arriba llega corriendo, con el bigote revuelto, y la jala del brazo hasta el pasto. Jadeando, le dice que ese pozo es más hondo que el mar y que hasta sus ratones le tienen miedo.",
       "canonico": false,
-      "imagen": "jardin_pozo.jpg",
       "diseno": "exploracion",
       "fondo": "rescate_pozo",
       "titulo_escena": "Un rescate",
@@ -295,27 +285,14 @@
         },
         {
           "texto": "Pegar la oreja a la puerta",
-          "destino": "cap01_r14",
+          "destino": "cap01_n03",
           "canonica": false,
           "efectos": {
             "estadisticas": {
               "cordura": -1
             }
-          }
-        }
-      ]
-    },
-    "cap01_r14": {
-      "texto": "Coraline pega la oreja a la madera. Por un momento le parece que, entre los chillidos, alguien susurra su nombre. Se aparta de golpe. Seguro lo imaginó. Por la ventana de la escalera ve caer las primeras gotas de lluvia y baja corriendo.",
-      "canonico": false,
-      "diseno": "exploracion",
-      "fondo": "susurro_nombre",
-      "titulo_escena": "Un susurro",
-      "opciones": [
-        {
-          "texto": "Continuar",
-          "destino": "cap01_n03",
-          "canonica": true
+          },
+          "puente": "Entre los chillidos le parece oír su nombre, y baja la escalera casi corriendo."
         }
       ]
     },
@@ -337,15 +314,13 @@
           "destino": "cap01_r04",
           "canonica": false
         }
-      ],
-      "imagen": "salon.jpg"
+      ]
     },
     "cap01_r04": {
       "texto": "Su papá ni siquiera voltea. Le dice que tiene que entregar un trabajo hoy y que, si lo interrumpe, cenarán a medianoche. Su mamá teclea en el otro cuarto. Afuera la lluvia golpea la ventana sin parar.",
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "papa_ocupado",
-      "imagen": "salon.jpg",
       "titulo_escena": "Papá está ocupado",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -371,7 +346,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "un_renglon",
-      "imagen": "salon.jpg",
       "titulo_escena": "Un renglón más",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -382,30 +356,15 @@
         },
         {
           "texto": "Esconderle el ratón de la computadora",
-          "destino": "cap01_r17",
-          "canonica": false
-        }
-      ]
-    },
-    "cap01_r17": {
-      "texto": "Su papá busca el ratón por todo el escritorio hasta que ve a Coraline aguantándose la risa. En lugar de enojarse, le da una libreta y un lápiz: «Trato hecho. Tú cuentas puertas y yo termino esto. Luego tú eliges la cena».",
-      "canonico": false,
-      "diseno": "exploracion",
-      "fondo": "trato_hecho",
-      "imagen": "salon.jpg",
-      "titulo_escena": "Trato hecho",
-      "opciones": [
-        {
-          "texto": "Continuar",
           "destino": "cap01_m01",
-          "canonica": true
+          "canonica": false,
+          "puente": "Su papá la descubre aguantándose la risa y, en vez de enojarse, le da una libreta."
         }
       ]
     },
     "cap01_r16": {
       "texto": "Su mamá está rodeada de papeles. Sin levantar la vista, le dice que no deje lodo por la casa y que, si está aburrida, dibuje algo. Coraline mira por la ventana: todo está gris y mojado.",
       "canonico": false,
-      "imagen": "salon.jpg",
       "diseno": "exploracion",
       "fondo": "mama_papeles",
       "titulo_escena": "Mamá también",
@@ -418,23 +377,9 @@
         },
         {
           "texto": "Ponerse a dibujar la casa",
-          "destino": "cap01_r18",
-          "canonica": false
-        }
-      ]
-    },
-    "cap01_r18": {
-      "texto": "Coraline dibuja la casa como se ve desde el jardín: el techo, las chimeneas, el pozo y las ventanas. Al terminar se da cuenta de que no tiene idea de cuántas puertas hay por dentro. Toma su libreta y se pone a contar.",
-      "canonico": false,
-      "imagen": "salon.jpg",
-      "diseno": "exploracion",
-      "fondo": "dibujo_casa",
-      "titulo_escena": "Un dibujo",
-      "opciones": [
-        {
-          "texto": "Continuar",
           "destino": "cap01_m01",
-          "canonica": true
+          "canonica": false,
+          "puente": "Dibuja la casa y se da cuenta de que no sabe cuántas puertas tiene por dentro."
         }
       ]
     },
@@ -445,7 +390,6 @@
       "titulo_escena": "Puertas y ventanas",
       "pregunta": "¿LISTA PARA CONTAR?",
       "canonico": true,
-      "imagen": "salon.jpg",
       "opciones": [],
       "minijuego": {
         "tipo": "recorrido",
@@ -488,14 +432,13 @@
           }
         }
       ],
-      "imagen": "salon.jpg"
+      "musica": "misterio"
     },
     "cap01_r05": {
       "texto": "Coraline acerca una silla a la puerta de la cocina y se para de puntitas. La llave negra está allá arriba, entre el polvo, a unos centímetros de sus dedos. Desde el estudio se oye a su mamá hablando por teléfono.",
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "de_puntitas",
-      "imagen": "salon.jpg",
       "titulo_escena": "La llave en el marco",
       "pregunta": "¿CÓMO LA ALCANZAS?",
       "opciones": [
@@ -509,12 +452,12 @@
           "destino": "cap01_r19",
           "canonica": false
         }
-      ]
+      ],
+      "musica": "misterio"
     },
     "cap01_r19": {
       "texto": "La silla se tambalea sobre la mesa, pero Coraline estira el brazo y la toca. La llave está helada, más fría de lo que debería estar un pedazo de metal. La aprieta en el puño y baja con cuidado.",
       "canonico": false,
-      "imagen": "salon.jpg",
       "diseno": "exploracion",
       "fondo": "cocina_llave",
       "titulo_escena": "La llave negra",
@@ -535,14 +478,14 @@
             }
           }
         }
-      ]
+      ],
+      "musica": "misterio"
     },
     "cap01_r20": {
       "texto": "La cerradura cruje y la puerta se abre. Detrás solo hay una pared de ladrillos rojos. Su mamá aparece con los brazos cruzados: cuando dividieron la casa, taparon el paso al departamento vacío. Le quita la llave y la vuelve a subir al marco.",
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "una_pared",
-      "imagen": "salon.jpg",
       "titulo_escena": "Una pared",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -556,7 +499,8 @@
           "destino": "cap01_r06",
           "canonica": false
         }
-      ]
+      ],
+      "musica": "misterio"
     },
     "cap01_n05": {
       "texto": "Detrás de la puerta solo hay una pared de ladrillos rojos. Su mamá le explica que, cuando dividieron la casa, taparon el paso hacia el departamento vacío de al lado. Cierra otra vez y devuelve la llave negra a su lugar.",
@@ -577,14 +521,13 @@
           "canonica": false
         }
       ],
-      "imagen": "salon.jpg"
+      "musica": "misterio"
     },
     "cap01_r06": {
       "texto": "Los ladrillos están fríos y un poco húmedos. Entre dos de ellos hay una rendija tan delgada como un cabello. Por un instante, Coraline siente una corriente de aire que viene del otro lado, donde se supone que no hay nada.",
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "salon_ladrillos",
-      "imagen": "salon.jpg",
       "titulo_escena": "Ladrillos fríos",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -595,42 +538,28 @@
         },
         {
           "texto": "Asomarse por la rendija",
-          "destino": "cap01_r21",
+          "destino": "cap01_n06",
           "canonica": false,
           "efectos": {
             "estadisticas": {
               "cordura": -1
             }
-          }
+          },
+          "puente": "Por la rendija solo sale un aire frío que huele a humedad."
         },
         {
           "texto": "Preguntarle a su mamá qué hay del otro lado",
           "destino": "cap01_r22",
           "canonica": false
         }
-      ]
-    },
-    "cap01_r21": {
-      "texto": "Coraline pega un ojo a la rendija. Solo ve negro. Pero por un segundo le llega un olor a pollo asado y pan recién horneado que no viene de su cocina. Su mamá cierra la puerta y le dice que ya es hora de cenar.",
-      "canonico": false,
-      "diseno": "exploracion",
-      "fondo": "olor_dulce",
-      "imagen": "salon.jpg",
-      "titulo_escena": "Un olor dulce",
-      "opciones": [
-        {
-          "texto": "Continuar",
-          "destino": "cap01_n06",
-          "canonica": true
-        }
-      ]
+      ],
+      "musica": "misterio"
     },
     "cap01_r22": {
       "texto": "Su mamá le dice que es el otro departamento, el que está en venta y nadie ha querido comprar. Está vacío desde hace años. «No hay nada ni nadie ahí», le asegura, y cierra con llave. Coraline no se queda muy convencida.",
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "departamento_vacio",
-      "imagen": "salon.jpg",
       "titulo_escena": "El departamento vacío",
       "pregunta": "¿QUÉ LE PREGUNTAS?",
       "opciones": [
@@ -641,25 +570,12 @@
         },
         {
           "texto": "Preguntarle quién vivía ahí antes",
-          "destino": "cap01_r23",
-          "canonica": false
-        }
-      ]
-    },
-    "cap01_r23": {
-      "texto": "Su mamá no lo sabe. Una vez oyó a las vecinas hablar de alguien que vivió en la casa hace mucho, mucho tiempo, antes que todos ellos. Luego cambia de tema: hoy cocina su papá, así que más vale ir preparando el estómago.",
-      "canonico": false,
-      "diseno": "exploracion",
-      "fondo": "hace_mucho",
-      "imagen": "salon.jpg",
-      "titulo_escena": "Hace mucho tiempo",
-      "opciones": [
-        {
-          "texto": "Continuar",
           "destino": "cap01_n06",
-          "canonica": true
+          "canonica": false,
+          "puente": "Su mamá no lo sabe: alguien de hace muchísimo tiempo, dice, y cambia de tema."
         }
-      ]
+      ],
+      "musica": "misterio"
     },
     "cap01_n06": {
       "texto": "Esa noche Coraline no puede dormir. Ve una sombra cruzar el pasillo y meterse al salón, justo por donde está la puerta. Cuando por fin se duerme, sueña con criaturas negras y pequeñitas, de ojos rojos, que cantan una canción que le pone los nervios de punta.",
@@ -691,14 +607,13 @@
           }
         }
       ],
-      "imagen": "noche.jpg"
+      "musica": "misterio"
     },
     "cap01_r07": {
       "texto": "Coraline camina descalza por el pasillo. El salón está en penumbra y la puerta tallada sigue cerrada. Entonces algo pequeño y oscuro se escurre por la alfombra y se mete bajo el sillón. Coraline contiene la respiración.",
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "algo_escurre",
-      "imagen": "noche.jpg",
       "titulo_escena": "En la oscuridad",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -714,45 +629,26 @@
         },
         {
           "texto": "Asomarse debajo del sillón",
-          "destino": "cap01_r24",
+          "destino": "cap02_n01",
           "canonica": false,
           "efectos": {
             "estadisticas": {
-              "cordura": -1
+              "cordura": -2
             }
-          }
+          },
+          "puente": "Debajo del sillón solo hay polvo... y dos puntitos rojos que se apagan. Coraline vuelve corriendo a su cama."
         },
         {
           "texto": "Ir a despertar a sus papás",
           "destino": "cap01_r25",
           "canonica": false
         }
-      ]
-    },
-    "cap01_r24": {
-      "texto": "Coraline se agacha despacio. Debajo del sillón brillan dos puntitos rojos... y se apagan. Le parece oír, muy bajito, una cancioncita que no entiende. Cuando prende la luz, solo hay polvo. Vuelve a su cama y se tapa hasta la nariz.",
-      "canonico": false,
-      "imagen": "noche.jpg",
-      "diseno": "exploracion",
-      "fondo": "bajo_sillon",
-      "titulo_escena": "Dos puntitos rojos",
-      "opciones": [
-        {
-          "texto": "Continuar",
-          "destino": "cap02_n01",
-          "canonica": true,
-          "efectos": {
-            "estadisticas": {
-              "cordura": -1
-            }
-          }
-        }
-      ]
+      ],
+      "musica": "misterio"
     },
     "cap01_r25": {
       "texto": "Su papá abre un ojo y murmura que seguro fue un sueño, o una rata, o una rata soñando. Su mamá ni se mueve. Le promete que mañana lo revisan con calma y se vuelve a dormir antes de terminar la frase.",
       "canonico": false,
-      "imagen": "noche.jpg",
       "diseno": "exploracion",
       "fondo": "recamara_papas",
       "titulo_escena": "Papá medio dormido",
@@ -772,9 +668,11 @@
         {
           "texto": "Acurrucarse a los pies de su cama",
           "destino": "cap02_n01",
-          "canonica": false
+          "canonica": false,
+          "puente": "Se queda dormida a los pies de la cama de sus papás."
         }
-      ]
+      ],
+      "musica": "misterio"
     }
   }
 }

@@ -1,12 +1,4 @@
-"""DISENO PUERTA: LA PUERTA TALLADA DEL SALON.
-
-Los dos paneles quedan dentro de una puerta de madera con arco, tallado,
-manija y cerradura. La narracion va en un pergamino claro para que se lea
-bien. Se usa en las escenas de la puerta (cap01_n04 y cap01_n05).
-
-La puerta se dibuja desde el principio con el alto de las opciones, para
-que no cambie de tamano cuando estas aparecen.
-"""
+"""DISENO PUERTA: LA PUERTA TALLADA DEL SALON."""
 
 import pygame
 
@@ -44,10 +36,7 @@ ESTILO = {
 
 def maximo_lineas(fuentes: dict) -> int:
 
-    """RENGLONES QUE CABEN CON EL MAXIMO DE OPCIONES.
-
-    La madera ocupa MARCO arriba y MARCO abajo, por eso se le resta ese espacio.
-    """
+    """RENGLONES QUE CABEN CON EL MAXIMO DE OPCIONES."""
 
     return piezas.maximo_lineas(Y_PANEL + MARCO, ALTO_BOTON, fuentes)
 

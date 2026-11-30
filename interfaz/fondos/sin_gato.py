@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: NO HAY GATO EN NINGUN LADO.
-
-El mundo gris de mundo_gris.py. Coraline busca al gato: en el muro y bajo
-los arboles de papel solo queda su silueta punteada (donde deberia estar,
-pero no esta). Coraline mira a un lado y a otro con signos de pregunta; esta
-sola. Respira hondo: en su pecho se prende la lucecita de valor de
-mundo_gris.py, todavia chiquita. Se usa en cap09_r16.
-
-Lo que se mueve: las siluetas punteadas que aparecen y se borran por turnos,
-los signos de pregunta, los arboles, la ceniza y la lucecita de valor.
-"""
+"""FONDO DIBUJADO CON CODIGO: NO HAY GATO EN NINGUN LADO."""
 
 import math
 

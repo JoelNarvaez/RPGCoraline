@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "UNO, DOS, TRES... NO, NO, OTRA VEZ".
-
-La puerta cerrada del atico (puerta_atico.py). Del otro lado el anciano
-ensaya con los ratones: los numeros salen por la rendija ("1", "2", "3"),
-y luego un "NO NO" y vuelven a empezar. No quiere que lo interrumpan.
-Coraline ya tiene otro plan: en su nube, una silla debajo de la llave negra.
-Se usa en cap03_r14.
-
-Lo que se mueve (ciclo de 6 s): los numeros que salen uno por uno, el
-"NO NO" que tiembla, la nube de Coraline y las notas de la rendija.
-"""
+"""FONDO DIBUJADO CON CODIGO: "UNO, DOS, TRES... NO, NO, OTRA VEZ"."""
 
 import math
 

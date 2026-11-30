@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE Y LA OTRA MADRE HACEN EL TRATO DEL JUEGO.
-
-En la cocina del desayuno (desayuno_otra_madre.py), la otra madre levanta la
-mano para jurar. Arriba se ve el trato en una nube, como una balanza: de un
-lado lo que Coraline gana (sus papas y las tres almas, que son canicas) y del
-otro lo que pierde (dos botones negros, una aguja y un hilo). Se usa en
-cap08_n02 y en su rama cap08_r02.
-
-Lo que se mueve: la balanza que se mece sin decidirse, el brillo de la aguja
-y el de los botones de la otra madre.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE Y LA OTRA MADRE HACEN EL TRATO DEL JUEGO."""
 
 import math
 
@@ -34,9 +24,7 @@ COLOR_NUBE = (246, 236, 214)
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTE FIJA
-# --------------------------------------------------
 
 def dibujar_nube(lienzo: pygame.Surface) -> None:
 
@@ -84,9 +72,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_platillo_gana(lienzo: pygame.Surface, x: int, y: int) -> None:
 

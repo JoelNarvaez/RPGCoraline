@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "NO SOY MAS QUE ALGO QUE ELLA HIZO".
-
-El estudio del otro padre (estudio_ramas.py) con la lampara prendida y mas
-calida. Por primera vez la mira como si fuera alguien de verdad. En su nube
-se ve como lo hicieron: una aguja con hilo cosiendo una figurita con su
-copete. Sobre su cuello y sus brazos se notan unas costuras. Coraline siente
-lastima, aunque no quiere. Se usa en cap06_r13 ("espejo": true, como
-cap06_n03).
-
-Lo que se mueve: la aguja de la nube cose (el hilo avanza puntada por
-puntada), la lampara titila y los botones brillan.
-"""
+"""FONDO DIBUJADO CON CODIGO: "NO SOY MAS QUE ALGO QUE ELLA HIZO"."""
 
 
 import pygame

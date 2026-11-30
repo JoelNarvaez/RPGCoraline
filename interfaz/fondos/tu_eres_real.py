@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "YO NO SOY NADA. PERO TU... TU ERES REAL".
-
-El sotano con lo que queda del otro padre (padre_derretido.py). Le dice a
-Coraline que no le de las gracias. Una luz tibia cae sobre ella (lo unico con
-color de verdad en el sotano), mientras el se ve cada vez mas palido. En su
-globo: "TU ERES REAL". Un corazoncito palido sube de el y se deshace. Se usa
-en cap09_r13.
-
-Lo que se mueve: la luz tibia sobre Coraline que late despacio, el
-corazoncito que sube, el globo que sale y se va, la masa y el foco.
-"""
+"""FONDO DIBUJADO CON CODIGO: "YO NO SOY NADA. PERO TU... TU ERES REAL"."""
 
 import math
 

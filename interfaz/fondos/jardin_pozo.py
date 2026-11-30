@@ -1,14 +1,4 @@
-"""PARTES COMPARTIDAS DEL CAPITULO 13: EL PRADO Y EL POZO VIEJO.
-
-Detras de la casa rosa de verdad, pasando la cancha de tenis, hay un claro
-con pasto alto y el pozo viejo: un aro de piedras grises con la boca negra.
-Lo usan te_pozo, mano_cae y pozo_tablas:
-  - dibujar_cielo(lienzo, hora): "tarde" (dorada) o "atardecer" (naranja y morado).
-  - dibujar_prado(lienzo, hora): las lomas, los arboles, la casa a lo lejos y el pasto.
-  - dibujar_pozo(lienzo, centro, ancho, como): el pozo; como es "abierto", "mantel"
-    (con el mantel encima y las tacitas en las orillas) o "tablas" (tapado).
-  - dibujar_pasto_alto(lienzo, tiempo, desde, hasta, y_piso): matas de pasto que se mecen.
-"""
+"""PARTES COMPARTIDAS DEL CAPITULO 13: EL PRADO Y EL POZO VIEJO."""
 
 import math
 import random

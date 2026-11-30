@@ -1,18 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EN LA ESCUELA, NADIE LE CREE LO DEL CIRCO... Y NO LE IMPORTA.
-
-Un lugar nuevo: el patio de la escuela en la manana. Atras, el edificio de
-ladrillo con ventanas, la puerta con su letrero "ESCUELA" y una campana;
-en el piso, un avion de gis. Coraline les cuenta a tres companeras (el
-mismo dibujo de Coraline chica con otro pelo y otro impermeable, de
-pozo_ramas.py) que esta noche vera un circo de ratones: en su nube, un
-ratoncito en una carpa de rayas. Las companeras la miran con signos de
-pregunta y una se rie, pero Coraline sonrie igual: por primera vez, no le
-importa. Se usa en cap13_r19.
-
-Lo que se mueve: el ratoncito que hace malabares en la nube, los signos de
-pregunta, la risita de la companera, la campana que se mece y las hojas
-que vuelan.
-"""
+"""FONDO DIBUJADO CON CODIGO: EN LA ESCUELA, NADIE LE CREE LO DEL CIRCO... Y NO LE IMPORTA."""
 
 import math
 

@@ -1,12 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA SENORITA SPINK LE REGALA LA PIEDRA.
-
-La senorita Spink saco de su comoda una piedra con un agujero en medio y se
-la da a Coraline. Atras queda la comoda con el cajon abierto. Se usa en
-cap02_n05. La sala y Coraline estan en sala_actrices.py; la senorita Spink
-en personajes.py.
-
-Lo que se mueve: la piedra brilla de vez en cuando y la senorita Spink parpadea.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA SENORITA SPINK LE REGALA LA PIEDRA."""
 
 import pygame
 

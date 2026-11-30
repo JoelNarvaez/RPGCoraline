@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LOS DEDOS TAMBORILEAN JUSTO JUNTO A LA BOLA DE NIEVE.
-
-Muy de cerca, sobre la repisa de la chimenea (salon_otro.py): la bola de
-nieve grande, con los papas de Coraline agitando las manitas, y a su lado
-la mano de la otra madre que tamborilea sin darse cuenta de lo que tiene
-junto. En un recuadro arriba, la cara de Coraline aparta la vista rapido,
-con una gotita de nervios: que no lo note. Se usa en cap11_r08.
-
-Lo que se mueve: los dedos, la nieve y los papas dentro de la bola, el
-brillito que llama, la gotita y los ojos de Coraline que se van de lado.
-"""
+"""FONDO DIBUJADO CON CODIGO: LOS DEDOS TAMBORILEAN JUSTO JUNTO A LA BOLA DE NIEVE."""
 
 import math
 

@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA OTRA MADRE, MOLESTA, LA ESPERA EN EL SALON.
-
-El salon de la otra madre (salon_otro.py) con la puerta pequena cerrada.
-Coraline entra con el gato en brazos y las tres almas en el bolsillo. La otra
-madre la espera de brazos cruzados, molesta: en su burbuja hay un bicho
-tachado ("trajiste bichos"), le salen marcas de enojo y los botones le
-brillan. El gato le bufa. Sobre la repisa, la bola de nieve brilla un
-poquito. Se usa en cap11_n01 y en su rama cap11_r01.
-
-Lo que se mueve: las llamas, las marcas de enojo, la burbuja que tiembla,
-el bufido del gato, los botones y la bola de nieve.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA OTRA MADRE, MOLESTA, LA ESPERA EN EL SALON."""
 
 import math
 

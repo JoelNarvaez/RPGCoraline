@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE COLGADA DEL BORDE DEL POZO.
-
-El prado con el pozo viejo (las partes de jardin_pozo.py), de cerca y en
-una tarde nublada. Coraline se inclino de mas: la orilla se desmorono y quedo
-colgando por dentro, agarrada de un manojo de hierba. Solo se le ven la
-cabeza y las manos asomandose por la orilla. Se usa en cap01_r11.
-
-Lo que se mueve: pedacitos de ladrillo que caen al pozo y desaparecen en lo
-negro, la hierba que se estira con su peso y una gota de sudor.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE COLGADA DEL BORDE DEL POZO."""
 
 import math
 
@@ -98,9 +89,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_pedacitos(lienzo: pygame.Surface, tiempo: float) -> None:
 

@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL OJO DE LA CERRADURA DE LA PUERTA DEL SALON.
-
-Se ve desde los ojos de Coraline, pegada a la puerta: la madera de la
-puerta (la de salon_puerta.py) llena casi toda la pantalla y en medio esta el
-hueco de la cerradura. Del otro lado, donde deberia haber ladrillos, todo
-esta negro... hasta que, muy lejos, se mueve una lucecita palida, como
-alguien que camina con una vela. Se usa en cap03_r16.
-
-Lo que se mueve: la lucecita cruza a lo lejos, titila y se apaga; luego
-vuelve a empezar (ciclo de 7 segundos).
-"""
+"""FONDO DIBUJADO CON CODIGO: EL OJO DE LA CERRADURA DE LA PUERTA DEL SALON."""
 
 import math
 
@@ -60,7 +50,7 @@ def crear_fijo() -> pygame.Surface:
     # EL HUECO QUEDA TRANSPARENTE PARA VER LO DE ATRAS
     forma_del_hueco(lienzo, (0, 0, 0, 0), 0)
 
-    # LA LUZ DEL SALON PEGA DE LADO EN LA PUERTA Y LAS ORILLAS SE OSCURECEN (LA VISTA ESTA MUY CERCA)
+    # LUZ DEL SALON DE LADO Y ORILLAS OSCURAS
     brillo(lienzo, (ANCHO, 0), 300, (255, 220, 170), 40)
     orillas_oscuras(lienzo)
 

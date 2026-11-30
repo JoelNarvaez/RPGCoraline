@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL REFRIGERADOR LLENO DE ESCARABAJOS.
-
-Desde los ojos de Coraline, como en vista_piedra.py: el refrigerador de la
-otra cocina, abierto, al doble. Sin la piedra solo hay pasteles (de fresa,
-de chocolate y una gelatina). Por el agujero, las repisas estan llenas de
-escarabajos negros que se mueven despacio. Se usa en cap08_r12.
-
-Lo que se mueve: la piedra pasa de repisa en repisa (2.5 s en cada una) y,
-por el agujero, los escarabajos caminan y mueven las patas.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL REFRIGERADOR LLENO DE ESCARABAJOS."""
 
 import math
 

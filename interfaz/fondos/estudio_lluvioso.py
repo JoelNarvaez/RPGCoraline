@@ -1,17 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA SALA EN UNA TARDE DE LLUVIA.
-
-Coraline esta hincada en el banco de la ventana viendo llover, y su papa
-trabaja de espaldas frente a la computadora. Se usa en el reto de contar
-puertas (cap01_n03 y cap01_m01).
-
-Se dibuja en pixel art sobre un lienzo de 640x360 que se agranda 2 veces.
-Casi todo se dibuja una sola vez y se guarda (capa "frente", con la ventana
-transparente). En cada vuelta solo se dibuja lo que se mueve: la lluvia, el
-parpadeo del monitor y los relampagos.
-
-La escena importante esta a la derecha, porque a la izquierda va el panel
-de texto del diseno de exploracion.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA SALA EN UNA TARDE DE LLUVIA."""
 
 import math
 
@@ -31,9 +18,7 @@ Y_PISO = 290
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTE FIJA: CIELO (DETRAS DE LA VENTANA)
-# --------------------------------------------------
 
 def crear_cielo() -> pygame.Surface:
 
@@ -76,9 +61,7 @@ def crear_cielo() -> pygame.Surface:
     return cielo
 
 
-# --------------------------------------------------
 # PARTE FIJA: LA SALA (CON LA VENTANA TRANSPARENTE)
-# --------------------------------------------------
 
 def dibujar_pared(lienzo: pygame.Surface) -> None:
 
@@ -404,9 +387,7 @@ def crear_frente() -> pygame.Surface:
     return frente
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_lluvia(lienzo: pygame.Surface, tiempo: float) -> None:
 
@@ -462,9 +443,7 @@ def fuerza_relampago(tiempo: float) -> float:
     return 0.0
 
 
-# --------------------------------------------------
 # DIBUJAR
-# --------------------------------------------------
 
 def dibujar(ventana: pygame.Surface) -> None:
 

@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "ELLA ESPERA QUE PELEES. TU ENGANALA".
-
-El prado del sueno (picnic_prado.py). El nino de la capa flota frente a
-Coraline y le explica, muy serio, con un dedo levantado: en su nube, la
-otra madre con guantes de box esperando pelea, y al lado Coraline que le
-guina un ojo con la llave escondida detras de la espalda. Coraline lo
-piensa (una chispita de idea). Los otros dos ninos juegan al fondo. Se usa
-en cap12_r11.
-
-Lo que se mueve: los guantes que se agitan, el guino, la chispita de idea,
-los ninos que flotan y los petalos.
-"""
+"""FONDO DIBUJADO CON CODIGO: "ELLA ESPERA QUE PELEES. TU ENGANALA"."""
 
 import math
 

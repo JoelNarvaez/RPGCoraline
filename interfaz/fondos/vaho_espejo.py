@@ -1,18 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "VOY POR USTEDES", ESCRITO EN EL VAHO DEL ESPEJO.
-
-Muy de cerca, el espejo del pasillo (el de espejo_pasillo.py) ocupa casi
-toda la pantalla: marco de madera y vidrio oscuro. Coraline echo vaho y con
-el dedo escribio VOY POR USTEDES. Las letras se van borrando solas, muy
-despacio, de la ultima a la primera, como si alguien del otro lado las
-leyera. Se usa en cap05_r16.
-
-Aqui tambien estan las partes del vidrio de cerca que usan
-reflejo_coraline.py (cap05_r04) y corazon_vaho.py (cap05_r25):
-crear_vidrio_cerca() y dibujar_vaho().
-
-Lo que se mueve: el vaho respira, las letras se borran una por una (ciclo de
-10 s) y un brillo cruza el vidrio.
-"""
+"""FONDO DIBUJADO CON CODIGO: "VOY POR USTEDES", ESCRITO EN EL VAHO DEL ESPEJO."""
 
 import math
 
@@ -32,9 +18,7 @@ ESCALA_LETRAS = 4
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTES COMPARTIDAS
-# --------------------------------------------------
 
 def crear_vidrio_cerca() -> pygame.Surface:
 
@@ -96,9 +80,7 @@ def destello(lienzo: pygame.Surface, tiempo: float) -> None:
     lienzo.blit(capa, VIDRIO.topleft)
 
 
-# --------------------------------------------------
 # ESTA ESCENA
-# --------------------------------------------------
 
 def dibujar_letras(lienzo: pygame.Surface, tiempo: float) -> None:
 

@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: ENTRE LA HIERBA NO SE VE NADA... PERO SE OYE "TIC, TIC, TIC".
-
-La fiesta de te encima del pozo (te_pozo.py), con una nube que tapa el sol
-y deja todo mas oscuro. Coraline voltea hacia la hierba, del lado de la
-casa: no se ve nada, pero se oye. Unos "TIC" van saliendo del pasto, uno
-detras de otro, cada vez mas cerca del mantel, como unas sobre la tierra.
-Coraline pone la mano en la oreja. Se usa en cap13_r11.
-
-Lo que se mueve: los "TIC" que se acercan, la sombra de la nube, el pasto
-que se mece y la oreja atenta de Coraline.
-"""
+"""FONDO DIBUJADO CON CODIGO: ENTRE LA HIERBA NO SE VE NADA... PERO SE OYE "TIC, TIC, TIC"."""
 
 import math
 

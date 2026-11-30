@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE Y EL GATO VAN AL DEPARTAMENTO DE LAS VECINAS.
-
-La entrada del departamento de abajo, en la otra casa: la pared rosa de
-tablitas (la misma de exterior_gato), una puerta roja de teatro con su
-marquesina de focos que dice SPINK y FORCIBLE, dos carteles viejos de la
-funcion y un tapete. Coraline camina hacia la puerta y el gato trota a su
-lado, aunque dice que el no ayuda a nadie. Se usa en cap04_r11.
-
-Lo que se mueve: los focos de la marquesina se prenden en cadena, el gato y
-Coraline caminan en su lugar y una lucecita sale por debajo de la puerta.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE Y EL GATO VAN AL DEPARTAMENTO DE LAS VECINAS."""
 
 import math
 

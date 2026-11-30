@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE REGRESA A CASA ENTRE LA NIEBLA.
-
-Ya es tarde y la niebla esta mas oscura. Coraline va por el camino hacia la
-casona rosa (la misma de la primera escena: techo cafe, torrecita picuda,
-ventanas con marco blanco, porche de columnas y escalera de afuera), con la piedra apretada en el puno. Siente que afuera hay
-cosas escondidas: en la niebla aparecen y se borran siluetas y ojitos.
-Se usa en cap02_n06.
-
-Lo que se mueve: la niebla (la misma de niebla_spink), las cosas escondidas
-y el foco de la entrada, que titila.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE REGRESA A CASA ENTRE LA NIEBLA."""
 
 import math
 
@@ -170,9 +160,7 @@ def crear_luz_foco() -> pygame.Surface:
     return capa
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_escondidas(lienzo: pygame.Surface, tiempo: float) -> None:
 

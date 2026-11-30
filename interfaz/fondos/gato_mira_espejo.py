@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL GATO HABLA SIN PALABRAS: MIRA EL ESPEJO Y LUEGO A CORALINE.
-
-El pasillo del espejo (espejo_pasillo.py), con el gato enorme en primer
-plano (el de personajes.py al doble). No dice nada, porque de este lado los
-gatos no hablan: parpadea despacio, voltea hacia el espejo (una linea de
-puntitos va de sus ojos al vidrio) y luego vuelve a ver a Coraline, que lo
-mira con un signo de pregunta. Se usa en cap05_r14.
-
-Lo que se mueve: el gato voltea cada 2.5 segundos, la linea de puntitos
-avanza hacia el espejo y el vidrio brilla.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL GATO HABLA SIN PALABRAS: MIRA EL ESPEJO Y LUEGO A CORALINE."""
 
 
 import pygame

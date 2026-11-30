@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LOS GUANTES ESCONDIDOS... Y LA CAJERA LOS LEVANTA.
-
-La tienda de ropa con la caja (tienda_partes.py). Coraline escondio los
-guantes entre las camisas grises, pero la cajera los encontro: su mano sale
-detras del mostrador levantando los guantes verdes, que brillan, para que
-todos los vean (signos de "!"). La mama mira a Coraline con las cejas muy
-arriba, y a Coraline le sale la gotita. Se usa en cap03_r09.
-
-Lo que se mueve: la mano de la cajera que levanta los guantes, el brillo
-verde, los signos de "!", las cejas de la mama y la gotita.
-"""
+"""FONDO DIBUJADO CON CODIGO: LOS GUANTES ESCONDIDOS... Y LA CAJERA LOS LEVANTA."""
 
 import math
 

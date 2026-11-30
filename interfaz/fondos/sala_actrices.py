@@ -1,13 +1,4 @@
-"""PARTES COMPARTIDAS: LA SALA DEL DEPARTAMENTO DE LAS ACTRICES.
-
-No es un fondo por si solo: lo usan te_actrices (cap02_n03), hojas_te
-(cap02_n04) y piedra_spink (cap02_n05), que pasan en el mismo cuarto.
-
-Una sala vieja y calientita: papel tapiz color vino, fotos y carteles de
-teatro con marco dorado, una lampara de flecos, tapete y la mesita del te.
-El piso esta en y = 300, igual que en los dibujos de las vecinas
-(personajes.py).
-"""
+"""PARTES COMPARTIDAS: LA SALA DEL DEPARTAMENTO DE LAS ACTRICES."""
 
 import math
 
@@ -39,9 +30,7 @@ CUADROS = [
 ]
 
 
-# --------------------------------------------------
 # LA SALA
-# --------------------------------------------------
 
 def dibujar_cuadro(lienzo: pygame.Surface, x: int, y: int, ancho: int, alto: int, tipo: str) -> None:
 
@@ -207,9 +196,7 @@ def dibujar_luces(lienzo: pygame.Surface) -> None:
     brillo(lienzo, LAMPARA, 200, COLOR_LUZ_CALIDA, 70)
 
 
-# --------------------------------------------------
 # MESITA DEL TE Y CORALINE
-# --------------------------------------------------
 
 def dibujar_mesa(lienzo: pygame.Surface, x: int, con_tetera: bool) -> None:
 

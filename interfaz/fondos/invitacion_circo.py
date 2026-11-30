@@ -1,17 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL ANCIANO DEL ATICO LA INVITA AL CIRCO.
-
-Al dia siguiente, temprano, empieza la escuela. Junto a la escalera de afuera
-de la casa rosa de verdad (tablas rosas y ventanas blancas, como en
-regreso_niebla.py), el anciano del atico (el mismo de atico_ratones.py,
-cap. 2) detiene a Coraline: levanta su papel, que ahora es la invitacion, y
-le dice que los ratones ya tienen listo el circo y que ella es su invitada de
-honor. Los ratones desfilan por el barandal con banderitas. Coraline lleva su
-mochila de la escuela. Es de manana, hay sol y todo tiene color otra vez.
-Se usa en cap13_n05 y en su rama cap13_r05.
-
-Lo que se mueve: los ratones que desfilan, el confeti, las notitas del circo,
-el anciano que parpadea y la luz de la manana.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL ANCIANO DEL ATICO LA INVITA AL CIRCO."""
 
 import math
 
@@ -124,9 +111,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_desfile(lienzo: pygame.Surface, tiempo: float) -> None:
 

@@ -124,7 +124,8 @@
               "valentia": 1,
               "cordura": 1
             }
-          }
+          },
+          "puente": "«No pasa nada», dice la vocecita. «Todos golpeamos al principio»."
         }
       ]
     },
@@ -206,7 +207,10 @@
           "efectos": {
             "estadisticas": {
               "cordura": -1
-            }
+            },
+            "recordar": [
+              "rechazo_a_los_ninos"
+            ]
           }
         }
       ]
@@ -295,7 +299,10 @@
           "efectos": {
             "estadisticas": {
               "valentia": 1
-            }
+            },
+            "recordar": [
+              "prometio_a_los_ninos"
+            ]
           }
         },
         {
@@ -326,7 +333,10 @@
           "efectos": {
             "estadisticas": {
               "valentia": 1
-            }
+            },
+            "recordar": [
+              "prometio_a_los_ninos"
+            ]
           }
         },
         {
@@ -357,7 +367,10 @@
           "efectos": {
             "estadisticas": {
               "valentia": 1
-            }
+            },
+            "recordar": [
+              "prometio_a_los_ninos"
+            ]
           }
         },
         {
@@ -384,17 +397,19 @@
             "estadisticas": {
               "valentia": 1,
               "cordura": 1
-            }
+            },
+            "recordar": [
+              "prometio_a_los_ninos"
+            ]
           }
         },
         {
-          "texto": "Prometer que un día les contará el final",
+          "texto": "Prometer que volverá a contarles cómo termina su historia",
           "destino": "cap07_n04",
           "canonica": false,
           "efectos": {
             "estadisticas": {
-              "valentia": 1,
-              "cordura": 1
+              "cordura": 2
             }
           }
         }
@@ -416,7 +431,10 @@
           "efectos": {
             "estadisticas": {
               "valentia": 1
-            }
+            },
+            "recordar": [
+              "prometio_a_los_ninos"
+            ]
           }
         },
         {
@@ -543,7 +561,8 @@
               "valentia": 1,
               "cordura": -1
             }
-          }
+          },
+          "puente": "«Siempre», dice la niña de la cofia."
         }
       ]
     },
@@ -611,7 +630,12 @@
         {
           "texto": "Prometerles otra vez que los va a salvar",
           "destino": "cap08_n01",
-          "canonica": true
+          "canonica": true,
+          "efectos": {
+            "recordar": [
+              "prometio_a_los_ninos"
+            ]
+          }
         },
         {
           "texto": "Preguntar por qué se ven así",
@@ -642,7 +666,8 @@
             "estadisticas": {
               "cordura": 1
             }
-          }
+          },
+          "puente": "«Buenas noches», contestan tres vocecitas, y Coraline se queda dormida."
         }
       ]
     }

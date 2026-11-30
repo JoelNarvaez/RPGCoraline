@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "QUE SUENO TAN RARO". LOS PAPAS SE RIEN CON CARINO.
-
-El salon de tarde con el sillon de la abuela (despertar_sillon.py). Coraline,
-ya despierta y sentada, les cuenta todo: en su nube se ven la puerta
-pequena, un boton y el espejo. Sus papas estan parados frente a ella, se
-miran y se rien con carino ("JA"). El papa piensa en la pizza congelada:
-en su globo, una rebanada con humito. Se usa en cap12_r01.
-
-Lo que se mueve: los "JA" de los papas, la nube de Coraline que cambia de
-dibujo, el humito de la pizza y las motitas del rayo de sol.
-"""
+"""FONDO DIBUJADO CON CODIGO: "QUE SUENO TAN RARO". LOS PAPAS SE RIEN CON CARINO."""
 
 import math
 

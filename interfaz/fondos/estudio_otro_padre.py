@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL OTRO PADRE SENTADO EN SU ESTUDIO SIN HACER NADA.
-
-Al volver a la casa, Coraline se asoma al estudio. El otro padre esta sentado
-detras de un escritorio vacio, con los brazos colgando y sin sonreir. Los
-libros del librero no tienen titulo y por la ventana solo se ve blanco (afuera
-no hay nada, como en fin_del_mundo.py). Le susurra que no puede platicar con
-ella cuando la otra madre no esta. Se usa en cap06_n03 y en su rama cap06_r03.
-
-Lo que se mueve: la lamparita que titila, el brillo de los botones, el
-susurro en una burbujita y motitas de polvo.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL OTRO PADRE SENTADO EN SU ESTUDIO SIN HACER NADA."""
 
 import math
 
@@ -37,9 +27,7 @@ COLOR_MADERA_LUZ = (130, 88, 60)
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTE FIJA
-# --------------------------------------------------
 
 def dibujar_cuarto(lienzo: pygame.Surface) -> None:
 
@@ -138,9 +126,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_lampara(lienzo: pygame.Surface, tiempo: float) -> None:
 

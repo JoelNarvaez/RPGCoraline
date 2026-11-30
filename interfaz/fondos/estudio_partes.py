@@ -1,10 +1,4 @@
-"""PARTES DEL ESTUDIO LLUVIOSO PARA LAS RAMAS DEL CAPITULO 1.
-
-Las ramas con el papa ocupado (cap01_r04, r15 y r17) pasan en la sala de
-estudio_lluvioso.py: Coraline en el banco de la ventana y el papa de espaldas
-en la computadora. dibujar_base() pinta todo eso con su lluvia y su monitor
-(sin relampagos), para que cada rama le ponga encima lo suyo.
-"""
+"""PARTES DEL ESTUDIO LLUVIOSO PARA LAS RAMAS DEL CAPITULO 1."""
 
 import pygame
 

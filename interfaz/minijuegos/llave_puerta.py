@@ -1,23 +1,4 @@
-"""Minijuego "llave_puerta": meter la llave negra en la cerradura de la puerta pequeña.
-
-Pixel art dibujado con código, con la misma técnica que los fondos de las
-escenas (lienzo de 640x360 escalado x2, capa fija + lo que se mueve).
-Se ve de cerca la puerta tallada del salón. Coraline está a la izquierda y la
-llave en el piso, frente a ella.
-
-Como dice la historia, la llave está helada y pesa más de lo que parece:
-- al arrastrarla se queda atrás del mouse (pesa) y se cuelga un poco,
-- cerca de la puerta tiembla (frío),
-- si se suelta lejos de la cerradura, se cae otra vez al piso.
-Gana quien deja la punta de la llave en la cerradura.
-
-En el nodo:
-  "tipo": "llave_puerta"
-  "instruccion": texto que se muestra antes de empezar
-  "tiempo": segundos
-
-Responsable: Persona A
-"""
+"""Minijuego "llave_puerta": meter la llave negra en la cerradura de la puerta pequeña."""
 
 import math
 import random
@@ -53,7 +34,7 @@ COLOR_ORILLA_LLAVE: tuple = (176, 168, 196)
 CAPAS: dict = {}
 
 
-# ------------------------------------------------------------ parte fija
+# PARTE FIJA
 
 def dibujar_pared(lienzo: pygame.Surface) -> None:
     """Pared verde azulada con rayas del papel tapiz, guardasilla y piso de tablas."""
@@ -114,7 +95,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# ------------------------------------------------------------ el juego
+# EL JUEGO
 
 def punta(juego: dict) -> tuple:
     """La punta de la llave (lo que entra en la cerradura): a la derecha del aro."""
@@ -191,7 +172,7 @@ def actualizar(juego: dict, dt: float) -> None:
         juego["resultado"] = "fallo"
 
 
-# ------------------------------------------------------------ lo que se mueve
+# LO QUE SE MUEVE
 
 def dibujar_forma_llave(lienzo: pygame.Surface, color: tuple, x: int, y: int, grueso: int) -> None:
     """Aro a la izquierda, varilla y dientes a la derecha. grueso 1 = orilla clara de atrás."""

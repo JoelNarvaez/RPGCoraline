@@ -1,18 +1,4 @@
-"""PARTES DE LA COCINA DE LA OTRA MADRE PARA LAS RAMAS DEL CAPITULO 8.
-
-Las escenas del desayuno y del trato (cap08_r01 a r11) pasan en la cocina de
-otra_cocina.py con la mesa de desayuno_otra_madre.py. Aqui esta lo que se
-repite en todas:
-
-- crear_base(pose, con_brazo): cocina, otra madre en su pose, mesa del
-  desayuno y Coraline sentada a la mesa, con luces y orillas oscuras.
-- globo_dibujo(): un globo de dialogo de la otra madre con un dibujito
-  adentro (en lugar de letras), para que se lea igual aunque la escena este
-  volteada.
-- vista_por_la_piedra(): la cocina agrandada al doble con la piedra con
-  agujero recorriendola; por el agujero se ve "la verdad" (gris, vieja). La
-  usan las ramas de la cocina vista por la piedra (cap08_r03, r12 y r13).
-"""
+"""PARTES DE LA COCINA DE LA OTRA MADRE PARA LAS RAMAS DEL CAPITULO 8."""
 
 import math
 
@@ -45,9 +31,7 @@ BORDE_PIEDRA = vista_piedra.BORDE_PIEDRA
 SPRITES = {}
 
 
-# --------------------------------------------------
 # LA ESCENA DEL DESAYUNO
-# --------------------------------------------------
 
 def crear_base(pose: str, con_brazo: bool = False, con_coraline: bool = True, con_orillas: bool = True) -> pygame.Surface:
 
@@ -84,11 +68,7 @@ def botones(lienzo: pygame.Surface, tiempo: float) -> None:
 
 def globo_dibujo(lienzo: pygame.Surface, centro: tuple, ancho: int, alto: int, dibujo, punta: tuple = BOCA_MADRE) -> None:
 
-    """GLOBO DE DIALOGO CON UN DIBUJO ADENTRO, AL DOBLE PARA QUE SE ALCANCE A VER.
-
-    dibujo(lienzo, x, y) dibuja a tamano normal centrado en (x, y); ancho y
-    alto son los del globo a tamano normal (en pantalla mide el doble).
-    """
+    """GLOBO DE DIALOGO CON UN DIBUJO ADENTRO, AL DOBLE PARA QUE SE ALCANCE A VER."""
 
     rect = pygame.Rect(0, 0, ancho * 2, alto * 2)
     rect.center = centro
@@ -126,9 +106,7 @@ def dibujar_refri(lienzo: pygame.Surface, abierto: bool) -> None:
     pegar_con_contorno(lienzo, capa)
 
 
-# --------------------------------------------------
 # LA COCINA VISTA POR LA PIEDRA (DESDE LOS OJOS DE CORALINE)
-# --------------------------------------------------
 
 def preparar_vista(zona: pygame.Rect, normal, verdad) -> dict:
 

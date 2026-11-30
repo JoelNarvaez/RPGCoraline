@@ -1,11 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL OTRO PADRE YA NO PUEDE RESISTIR LA ORDEN.
-
-En el sotano de sotano.py, la masa blanca se levanta y anda a ciegas de un
-lado a otro con los brazos estirados, tanteando. Coraline esta a media
-escalera, quieta. Se usa en la pantalla de antes del minijuego cap09_m01.
-
-Lo que se mueve: el foco que se mece y la criatura que camina tanteando.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL OTRO PADRE YA NO PUEDE RESISTIR LA ORDEN."""
 
 import math
 

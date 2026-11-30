@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "LA PUERTA", REPITE EL... PERO DETRAS SOLO HAY LADRILLOS.
-
-El atico del anciano (atico_partes.py). Coraline piensa en la puerta del
-salon: en su nube, la puertita abierta con la pared de ladrillos detras.
-No tiene sentido: detras no hay nada. Le salen signos de pregunta. Los
-ratones siguen yendo y viniendo sobre la caja. Se usa en cap02_r13.
-
-Lo que se mueve: la puerta de la nube que se abre y se cierra, los signos de
-pregunta que brincan, los ratones, el foco y los ojos del anciano.
-"""
+"""FONDO DIBUJADO CON CODIGO: "LA PUERTA", REPITE EL... PERO DETRAS SOLO HAY LADRILLOS."""
 
 import math
 

@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: UN RENGLON, BORRADO, OTRA VEZ.
-
-La sala del estudio lluvioso (estudio_partes.py) de cerca, al doble: el papa
-frente al monitor. Coraline lo mira fijamente desde el banco. En la pantalla
-el papa escribe un renglon letra por letra, lo borra y lo vuelve a escribir.
-Al final voltea con un globo: una olla con signo de pregunta (¿le ayuda a
-probar una receta nueva?). Se usa en cap01_r15.
-
-Lo que se mueve (ciclo de 8 s): el renglon que crece, se borra y vuelve a
-crecer, el cursor, la lluvia; y el globo de la receta al final.
-"""
+"""FONDO DIBUJADO CON CODIGO: UN RENGLON, BORRADO, OTRA VEZ."""
 
 import pygame
 

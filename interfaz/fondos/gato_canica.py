@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL GATO TRAE LA TERCERA CANICA.
-
-El mismo descanso de la escalera de escalera_otra.py, pero ahora con luz: la
-canica que el gato deja caer a los pies de Coraline brilla calientita y
-alumbra todo el rincon. El gato, muy satisfecho consigo mismo, todavia tiene
-la rata colgando de la boca. Coraline ya abrio los ojos y le da las gracias:
-salen corazoncitos. Se usa con "espejo" (el descanso queda a la izquierda) en
-cap10_n04 y en su rama cap10_r04.
-
-Lo que se mueve: el brillo de la canica que late, sus destellos, la cola de
-la rata que cuelga, el gato que parpadea y los corazoncitos que suben.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL GATO TRAE LA TERCERA CANICA."""
 
 import math
 

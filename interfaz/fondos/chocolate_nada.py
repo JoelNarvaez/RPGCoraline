@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL CHOCOLATE QUE SABE A NADA.
-
-Un acercamiento todavia mas cerca de Coraline y el perro de junto (la escena
-de butaca_aplausos.py). Coraline tiene un chocolate en la mano que se le
-deshace en motitas antes de tocarle la lengua. El perro la mira muy atento,
-con los ojitos brillando, esperando algo. La luz del escenario se enfria.
-Se usa en cap04_r14.
-
-Lo que se mueve: el chocolate se deshace en motitas que suben y se borran,
-el globo con "?" de Coraline y los puntitos del perro que espera.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL CHOCOLATE QUE SABE A NADA."""
 
 import math
 

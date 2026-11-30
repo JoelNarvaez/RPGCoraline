@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "CORRE, CORALINE. CORRE YA".
-
-El sotano con lo que queda del otro padre (padre_derretido.py). Lo intenta,
-pero la orden de la otra madre le gana: sus brazos blandos tiemblan,
-peleando por no ir hacia ella, y le grita a Coraline que corra. La luz se
-pone roja como una alarma y Coraline da un paso atras, hacia la escalera.
-Se usa en cap09_r14.
-
-Lo que se mueve: los brazos que tiemblan rapido, el globo "¡CORRE!" que
-late, la luz roja que prende y apaga y las rayas de Coraline echandose atras.
-"""
+"""FONDO DIBUJADO CON CODIGO: "CORRE, CORALINE. CORRE YA"."""
 
 import math
 

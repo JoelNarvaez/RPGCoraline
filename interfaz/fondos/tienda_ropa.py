@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA TIENDA DE ROPA DEL CENTRO.
-
-La mama lleva a Coraline a comprar ropa para la escuela. Coraline se queda
-viendo unos guantes verdes fosforescentes en un exhibidor, mientras su mama
-ya trae en los brazos las camisas grises. Atras hay repisas con pilas de ropa
-(casi toda gris) y un perchero. Se usa en cap03_n01.
-
-Coraline es la chica de sala_actrices.py; la mama esta en personajes.py.
-
-Lo que se mueve: los guantes brillan como si latieran, una lampara del techo
-parpadea.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA TIENDA DE ROPA DEL CENTRO."""
 
 import math
 
@@ -136,9 +125,7 @@ def crear_brillo_guantes() -> pygame.Surface:
     return capa
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_brillo_guantes(lienzo: pygame.Surface, tiempo: float) -> None:
 

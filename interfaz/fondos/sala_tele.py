@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE FRENTE A LA TELE, EN LA SALA.
-
-El salon de verdad (el de salon_puerta.py, verde azulado) en una tarde
-nublada. Coraline esta parada frente a una tele vieja, con el control en la
-mano, cambiando de canal. Atras hay un sofa y una ventana gris. Se usa en
-cap01_r01. tele_mama.py usa las mismas partes con la tele apagada.
-
-Lo que se mueve: la pantalla cambia de canal (colores y rayitas) y su luz
-pinta a Coraline.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE FRENTE A LA TELE, EN LA SALA."""
 
 import pygame
 
@@ -30,9 +21,7 @@ CANALES = [(70, 110, 190), (220, 120, 60), (230, 200, 120), (150, 150, 150)]
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTE FIJA
-# --------------------------------------------------
 
 def dibujar_ventana(lienzo: pygame.Surface) -> None:
 
@@ -137,9 +126,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_pantalla(lienzo: pygame.Surface, tiempo: float) -> None:
 

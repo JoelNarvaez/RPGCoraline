@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LOS FANTASMAS RECUERDAN SUS CASAS DE OTROS TIEMPOS.
-
-El hueco de hueco_espejo.py visto de cerca (al doble). Cada fantasma, a su
-turno, recuerda en una nube palida: el nino de la capa, una calle empedrada
-con un caballo y un farol; la nina de la cofia, una casa con velas en las
-ventanas; el pequeno, solo una silueta sin cara que canta. Se usa en
-cap07_r12.
-
-Lo que se mueve: las nubes se turnan (4 s cada una) y el que recuerda brilla
-mas; el caballo trota, las velas titilan y las notitas suben.
-"""
+"""FONDO DIBUJADO CON CODIGO: LOS FANTASMAS RECUERDAN SUS CASAS DE OTROS TIEMPOS."""
 
 import math
 

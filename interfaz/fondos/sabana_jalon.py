@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE ARRANCA LA SABANA DE UN JALON.
-
-El pasillo del espejo con la sabana de espejo_sabana.py resbalando hacia
-abajo: Coraline la jala con fuerza (lineas de movimiento) y el vidrio queda
-otra vez a la vista. Desde muy lejos, en el vidrio aparece borrosa la voz de
-su papa que dice su nombre: CORALINE... El gato voltea a ver. Se usa en
-cap05_r24.
-
-Lo que se mueve: la sabana tiembla mientras cae, el nombre aparece letra por
-letra y se desvanece, y el vidrio brilla.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE ARRANCA LA SABANA DE UN JALON."""
 
 import math
 

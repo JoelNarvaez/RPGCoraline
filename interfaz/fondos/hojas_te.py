@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA SENORITA FORCIBLE LEE LAS HOJAS DEL TE.
-
-La senorita Forcible levanta la taza y se pone palida: ve un gran peligro.
-La senorita Spink, con los brazos cruzados, no esta de acuerdo, y las dos
-discuten mientras Coraline las mira. Se usa en cap02_n04. La sala, la mesa
-y Coraline estan en sala_actrices.py; las vecinas en personajes.py.
-
-Lo que se mueve: un brillo oscuro que late en la taza, las rayitas de la
-discusion que saltan de una cabeza a la otra y los parpadeos.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA SENORITA FORCIBLE LEE LAS HOJAS DEL TE."""
 
 import math
 
@@ -53,9 +44,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_presagio(lienzo: pygame.Surface, tiempo: float) -> None:
 

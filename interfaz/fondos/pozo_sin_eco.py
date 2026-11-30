@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL POZO SE TRAGA LOS NOMBRES (SIN ECO).
-
-El pozo visto desde arriba, como lo ve Coraline asomada: el aro de piedras,
-el pasto oscuro alrededor y la boca negrisima en medio. Las manos de Coraline
-se agarran de la orilla. Los nombres que grita ("MAMÁ", "PAPÁ") bajan y se
-hacen chiquitos hasta desaparecer en lo negro, y no regresa nada.
-Se usa en cap05_r22.
-
-Lo que se mueve: cada nombre baja girando y se borra (ciclo de 8 s, con un
-rato de silencio al final) y unas hojitas caen al pozo.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL POZO SE TRAGA LOS NOMBRES (SIN ECO)."""
 
 import math
 

@@ -1,16 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: MANANA DE NIEBLA CON LA SENORITA SPINK.
-
-Coraline sale al jardin en una manana de niebla espesa y se encuentra con la
-senorita Spink paseando a sus dos perritos negros. Atras, la casona rosa
-(con su torrecita picuda) casi no se ve entre la niebla. Se usa en cap02_n01.
-
-Coraline es la Coraline chica de personajes.py. La senorita Spink se dibuja con el
-mismo estilo que la mama (figuras con luz y sombra): bajita y redonda, pelo
-gris en chongo, lentes redondos, abrigo lila y bufanda.
-
-Lo que se mueve: la niebla pasa de lado a lado, los perros mueven la cola y
-dan saltitos, y la senorita Spink parpadea.
-"""
+"""FONDO DIBUJADO CON CODIGO: MANANA DE NIEBLA CON LA SENORITA SPINK."""
 
 import pygame
 
@@ -32,9 +20,7 @@ COLOR_PASTO = (66, 86, 70)
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTE FIJA: JARDIN CON NIEBLA
-# --------------------------------------------------
 
 def dibujar_jardin(lienzo: pygame.Surface) -> None:
 
@@ -97,9 +83,7 @@ def dibujar_jardin(lienzo: pygame.Surface) -> None:
     lienzo.blit(velo, (0, 0))
 
 
-# --------------------------------------------------
 # PARTE FIJA: CORALINE Y LA SENORITA SPINK
-# --------------------------------------------------
 
 def dibujar_sombra_piso(lienzo: pygame.Surface, x: int, ancho: int) -> None:
 
@@ -155,9 +139,7 @@ def crear_niebla() -> pygame.Surface:
     return niebla
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_perros(lienzo: pygame.Surface, tiempo: float) -> None:
 

@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: SE RIEN COMO SI FUERA UNA PREGUNTA TONTA (EL ECO DEL OTRO PADRE).
-
-El cuarto del otro mundo (otro_cuarto.py) con la otra madre, que trae una
-rebanada de pastel de postre. Se rie ("JA JA") como si Coraline hubiera
-preguntado algo muy tonto, y el otro padre se rie tambien... un segundo
-despues, igualito, como un eco. En el rincon, una rata negra la mira con su
-ojo rojo. Se usa en cap03_r06.
-
-Lo que se mueve (ciclo de 4 s): la risa de la madre y, un segundo despues, la
-del padre; las ratas de otro_cuarto.py, el robotito y los botones.
-"""
+"""FONDO DIBUJADO CON CODIGO: SE RIEN COMO SI FUERA UNA PREGUNTA TONTA (EL ECO DEL OTRO PADRE)."""
 
 import math
 

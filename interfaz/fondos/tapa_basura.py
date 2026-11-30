@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA LLAVE EN EL BOTE DE BASURA... Y LA TAPA SE MUEVE SOLA.
-
-La cocina de verdad de dia (cocina_sola.py, como en plan_picnic.py), de cerca. Junto a
-la barra hay un bote de basura de pedal. Coraline tiro ahi la llave y cerro
-la tapa, pero un minuto despues la tapa empieza a levantarse sola, muy
-despacio: por la rendija se asoman unos dedos blancos de unas rojas.
-Coraline retrocede con los ojos muy abiertos. Se usa en cap13_r01.
-
-Lo que se mueve (ciclo de 5 s): la tapa que sube poco a poco y vuelve a
-caer, los dedos que se asoman, el "crrr" de la tapa y el susto de Coraline.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA LLAVE EN EL BOTE DE BASURA... Y LA TAPA SE MUEVE SOLA."""
 
 import math
 

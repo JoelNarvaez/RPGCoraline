@@ -1,16 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: AL BORDE. LA OSCURIDAD DEL POZO JUSTO DEBAJO.
-
-Vista desde arriba, como desde los ojos de Coraline (igual que
-pozo_jardin.py, pero muchisimo mas cerca): el aro de piedras con musgo
-ocupa casi toda la pantalla y en medio hay un negro que no se acaba. El
-cordel baja hacia lo oscuro y alla abajo, chiquita, la mano blanca tira de
-el. Abajo, en la orilla, se ven los guantes de Coraline aferrados al pasto
-y unas briznas que se arrancan: se esta resbalando. Se usa en cap13_r13.
-
-Lo que se mueve: la mano que tira (y el cordel que se tensa), los guantes
-que resbalan, las briznas que caen al pozo y un mareo que hace "latir" la
-oscuridad.
-"""
+"""FONDO DIBUJADO CON CODIGO: AL BORDE. LA OSCURIDAD DEL POZO JUSTO DEBAJO."""
 
 import math
 

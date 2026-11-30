@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "A VECES SI, A VECES NO". NUNCA LA PIERDAS.
-
-La sala de las actrices (sala_ramas.py), con la comoda de piedra_spink.py.
-La senorita Spink se encoge de hombros (rayitas a los lados): en su nube, la
-piedra con agujero brilla frente a una sombra de ojos rojos... que a veces
-se va y a veces no. Luego baja la voz y le pide que nunca la pierda (un globo
-chiquito, como susurro). Se usa en cap02_r23.
-
-Lo que se mueve (ciclo de 6 s): la sombra que retrocede o se queda, la luz de
-la piedra, el globo del susurro y los ojos de Spink.
-"""
+"""FONDO DIBUJADO CON CODIGO: "A VECES SI, A VECES NO". NUNCA LA PIERDAS."""
 
 import math
 

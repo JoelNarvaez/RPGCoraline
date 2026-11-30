@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: APARECEN LOS TRES NINOS FANTASMA.
-
-En el hueco detras del espejo (hueco_espejo.py) la oscuridad se llena con la
-luz palida de tres ninos fantasma: el de capa y peluca blanca, la nina de
-cofia y el mas pequeno. Flotan alrededor de Coraline; con su luz el hueco
-parece no tener orillas. Se usa en cap07_n02 y en su rama cap07_r02.
-
-Lo que se mueve: los fantasmas flotan subiendo y bajando, cada uno a su
-ritmo, y su luz late despacio.
-"""
+"""FONDO DIBUJADO CON CODIGO: APARECEN LOS TRES NINOS FANTASMA."""
 
 import math
 

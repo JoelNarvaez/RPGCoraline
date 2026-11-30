@@ -1,8 +1,4 @@
-"""TEATRO DEL OTRO MUNDO.
-
-LAS SENORITAS SPINK Y FORCIBLE PRESENTAN UNA FUNCION
-ANTE UN PUBLICO FORMADO POR PERRITOS NEGROS.
-"""
+"""TEATRO DEL OTRO MUNDO."""
 
 import math
 import pygame
@@ -15,9 +11,7 @@ from interfaz.fondos import personajes
 CAPAS = {}
 
 
-# --------------------------------------------------
 # COLORES
-# --------------------------------------------------
 
 VINO = (83, 24, 39)
 VINO_CLARO = (137, 43, 57)
@@ -27,9 +21,7 @@ DORADO_CLARO = (244, 205, 132)
 NEGRO = (22, 18, 28)
 
 
-# --------------------------------------------------
 # PAREDES DEL TEATRO
-# --------------------------------------------------
 
 def dibujar_pared(lienzo):
 
@@ -102,9 +94,7 @@ def dibujar_pared(lienzo):
         )
 
 
-# --------------------------------------------------
 # ARCO DEL ESCENARIO
-# --------------------------------------------------
 
 def dibujar_arco(lienzo):
 
@@ -184,9 +174,7 @@ def dibujar_arco(lienzo):
         )
 
 
-# --------------------------------------------------
 # CORTINAS
-# --------------------------------------------------
 
 def dibujar_cortinas(lienzo):
 
@@ -325,9 +313,7 @@ def dibujar_cortinas(lienzo):
     )
 
 
-# --------------------------------------------------
 # ESCENARIO Y PISO
-# --------------------------------------------------
 
 def dibujar_tarima(lienzo):
 
@@ -452,9 +438,7 @@ def dibujar_actrices(lienzo, tiempo):
     )
 
 
-# --------------------------------------------------
 # PUBLICO DE PERRITOS
-# --------------------------------------------------
 
 def dibujar_butacas(lienzo):
 
@@ -544,9 +528,7 @@ def dibujar_perritos(lienzo, tiempo):
         )
 
 
-# --------------------------------------------------
 # CORALINE
-# --------------------------------------------------
 
 def dibujar_coraline(lienzo):
 
@@ -560,9 +542,7 @@ def dibujar_coraline(lienzo):
     )
 
 
-# --------------------------------------------------
 # ILUMINACION
-# --------------------------------------------------
 
 def dibujar_luces_fijas(lienzo):
 
@@ -618,9 +598,7 @@ def dibujar_focos(lienzo, tiempo):
         )
 
 
-# --------------------------------------------------
 # FONDO COMPLETO
-# --------------------------------------------------
 
 def crear_fijo():
 

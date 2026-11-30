@@ -1,12 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LOS FANTASMAS SE CALLAN Y SE DAN LA VUELTA.
-
-El hueco de hueco_espejo.py visto de cerca (al doble). Coraline les dijo que
-la dejaran en paz: los tres fantasmas se alejan de espaldas, cada vez mas
-apagados, y el silencio se vuelve frio. Se usa en cap07_r02.
-
-Lo que se mueve: la luz de los fantasmas baja y sube muy despacio, la
-escarcha crece en el vidrio y el aliento de Coraline se ve en el frio.
-"""
+"""FONDO DIBUJADO CON CODIGO: LOS FANTASMAS SE CALLAN Y SE DAN LA VUELTA."""
 
 import math
 

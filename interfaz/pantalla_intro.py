@@ -57,7 +57,6 @@ def dibujar_particulas(ventana, contexto):
 
     for particula in contexto["particulas"]:
         # HACEMOS QUE EL BRILLO CAMBIE SUAVEMENTE
-        # HACEMOS QUE EL BRILLO CAMBIE SUAVEMENTE
         brillo = math.sin(
             tiempo * 2 + particula["fase"]
         )

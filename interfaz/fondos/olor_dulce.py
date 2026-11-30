@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: POR LA RENDIJA DE LOS LADRILLOS LLEGA UN OLOR DULCE.
-
-Los ladrillos de la puerta pequena, de cerca (al doble). Entre dos ladrillos
-hay una rendija negra; Coraline pega un ojo y no ve nada. Pero por la
-rendija sale, en rizos calidos, olor a pollo asado y pan recien horneado:
-un pollito dorado y un pan flotan dentro del olor. Se usa en cap01_r21.
-
-Lo que se mueve: los rizos de olor que salen de la rendija y suben, el
-pollito y el pan que flotan y se desvanecen, un brillo en la rendija.
-"""
+"""FONDO DIBUJADO CON CODIGO: POR LA RENDIJA DE LOS LADRILLOS LLEGA UN OLOR DULCE."""
 
 import math
 

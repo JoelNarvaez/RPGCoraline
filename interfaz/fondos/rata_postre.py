@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA RATA LE ARREBATA EL POSTRE Y SIGUE CANTANDO.
-
-El otro cuarto (rata_cancion.py). La rata negra le arrebata el pedazo de
-postre de los dedos con los dientes y se lo lleva corriendo hasta debajo del
-baul; desde ahi sigue cantando (notitas que salen de lo oscuro y un ojo
-rojo). Coraline se mira el dedo: no la mordio, pero casi ("!"). Se usa en
-cap03_r25.
-
-Lo que se mueve (ciclo de 5 s): la rata que corre con el postre y se esconde,
-las notitas que salen de debajo del baul, el ojo rojo y el "!" del dedo.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA RATA LE ARREBATA EL POSTRE Y SIGUE CANTANDO."""
 
 import math
 

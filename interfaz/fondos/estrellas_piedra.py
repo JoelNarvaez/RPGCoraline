@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LAS PRIMERAS ESTRELLAS, VISTAS POR LA PIEDRA: DE VERDAD.
-
-El claro con el pozo tapado de tablas (pozo_tablas.py), ya de noche: salen
-las primeras estrellas sobre la casa con las ventanas prendidas. Coraline,
-parada junto al pozo, levanta la piedra con agujero hacia el cielo. En
-grande, la piedra: por su agujero se ve una estrella igualita, brillante y
-de verdad (no se vuelve gris como lo del otro mundo). Coraline sonrie. Se
-usa en cap13_r17.
-
-Lo que se mueve: las estrellas que titilan, la estrella del agujero que
-brilla con destellos, la piedra que se mece un poquito y las luciernagas.
-"""
+"""FONDO DIBUJADO CON CODIGO: LAS PRIMERAS ESTRELLAS, VISTAS POR LA PIEDRA: DE VERDAD."""
 
 import math
 

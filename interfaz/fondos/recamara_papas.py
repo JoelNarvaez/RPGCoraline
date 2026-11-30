@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA RECAMARA DE LOS PAPAS A MEDIANOCHE.
-
-Coraline, en pijama (la de pasillo_noche.py), va a despertar a sus papas.
-La cama grande esta de lado: la mama duerme de espaldas, hecha bolita bajo
-la cobija, y el papa abre un solo ojo y murmura algo antes de volver a
-dormirse. Entra luz de luna por la ventana. Se usa en cap01_r25.
-
-Lo que se mueve: el ojo del papa (se abre, se entrecierra y se cierra), las
-"z" de la mama, el murmullo del papa y la respiracion de la cobija.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA RECAMARA DE LOS PAPAS A MEDIANOCHE."""
 
 import math
 
@@ -127,9 +118,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_cobija(lienzo: pygame.Surface, tiempo: float) -> None:
 

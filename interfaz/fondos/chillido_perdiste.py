@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "¡PERDISTE!". LA OTRA MADRE SE LANZA CON UN CHILLIDO.
-
-El pasillo frio (aranazo_huida.py). Coraline, sin dejar de correr, le grita
-"¡PERDISTE!" por encima del hombro. La otra madre, altisima y flaca como
-insecto, ya salio de la puerta y se lanza tras ella con los brazos
-estirados y los dedos abiertos; su chillido llena el pasillo con zigzags que
-hacen temblar todo. Se usa en cap11_r14.
-
-Lo que se mueve: la otra madre que se estira hacia Coraline, el chillido
-(zigzags y temblor de pantalla), Coraline corriendo con la bola de nieve y
-el pelo de la otra madre.
-"""
+"""FONDO DIBUJADO CON CODIGO: "¡PERDISTE!". LA OTRA MADRE SE LANZA CON UN CHILLIDO."""
 
 import math
 

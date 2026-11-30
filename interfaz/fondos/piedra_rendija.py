@@ -1,18 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: POR LA PIEDRA, LA MANO ES GRIS Y VIEJA. ATRAS, SOLO DOS BOTONES.
-
-La puerta pequena del salon de verdad, de noche y muy de cerca
-(manos_fantasma.py), con la rendija abierta y los dedos palidos de unas
-rojas que se cuelan. Coraline pone la piedra con agujero frente a la
-rendija: por el agujero todo se ve gris, como es de verdad (igual que en
-vista_piedra.py). Ahi la mano no es blanca: es gris y vieja, seca como una
-hoja, con venitas y orillas quebradas. Y atras, en lo oscuro del pasillo,
-la otra madre ya no tiene cara: solo flotan dos botones. Se usa en
-cap11_r17.
-
-Lo que se mueve: los dedos que tantean (afuera blancos, adentro secos), los
-dos botones que flotan y brillan en lo oscuro, y la piedra que tiembla un
-poquito en la mano de Coraline.
-"""
+"""FONDO DIBUJADO CON CODIGO: POR LA PIEDRA, LA MANO ES GRIS Y VIEJA. ATRAS, SOLO DOS BOTONES."""
 
 import math
 

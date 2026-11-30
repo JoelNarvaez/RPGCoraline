@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EN LA COCINA, POR LA PIEDRA, NADA BRILLA.
-
-Desde los ojos de Coraline, como en vista_piedra.py: la cocina de la otra
-madre al doble, vacia, con el desayuno en la mesa. Coraline la recorre con
-la piedra: por el agujero todo se ve gris y viejo, con polvo y telaranas, y
-ninguna canica brilla. De pronto, desde el otro cuarto, se oye algo que
-rueda (ondas que entran por la orilla). Se usa en cap08_r03.
-
-Lo que se mueve: la piedra recorre la cocina (mesa, ventana, ollas; 2.5 s en
-cada lugar) y las ondas del ruido del otro cuarto cada 6 s.
-"""
+"""FONDO DIBUJADO CON CODIGO: EN LA COCINA, POR LA PIEDRA, NADA BRILLA."""
 
 import pygame
 

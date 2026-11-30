@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: UNA CAJITA EN EL FONDO DEL BAUL.
-
-Desde los ojos de Coraline, el baul de juguetes del otro cuarto
-(otro_cuarto.py) de cerca y visto por la piedra (como en armario_piedra.py).
-Afuera del agujero, los juguetes tienen sus colores de siempre. Por la
-piedra estan quietos y polvosos, grises... menos una cajita en el fondo del
-baul, cerrada con un candadito diminuto, que parece mirarla.
-Se usa en cap06_r08.
-
-Lo que se mueve: el polvo que flota dentro del agujero, el candadito que
-destella y la mano que tiembla un poco.
-"""
+"""FONDO DIBUJADO CON CODIGO: UNA CAJITA EN EL FONDO DEL BAUL."""
 
 import math
 

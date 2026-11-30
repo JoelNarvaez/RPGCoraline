@@ -1,16 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: NINGUN LUGAR ES SEGURO PARA LA LLAVE.
-
-El cuarto de Coraline de noche (valentia_gato.py), mas oscuro. Coraline, en
-pijama, aprieta la llave contra el pecho. A su lado, tres vinetas como de
-historieta con los escondites que probo: debajo del colchon, dentro de un
-zapato y entre las hojas de un libro. En cada una, al rato aparece la punta
-de unos dedos blancos con unas rojas asomandose por la orilla y una X roja
-tacha el escondite: lo que la busca puede meterse en cualquier parte. Se
-usa en cap12_r09.
-
-Lo que se mueve (ciclo de 6 s): los dedos que se asoman en cada vineta, una
-detras de otra, las X que aparecen y la gotita de Coraline.
-"""
+"""FONDO DIBUJADO CON CODIGO: NINGUN LUGAR ES SEGURO PARA LA LLAVE."""
 
 import math
 

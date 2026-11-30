@@ -31,6 +31,19 @@
               "cordura": -1
             }
           }
+        },
+        {
+          "texto": "(Cordura 6) Mirar a la otra madre por la piedra",
+          "destino": "cap09_r18",
+          "canonica": false,
+          "requiere": {
+            "objetos": [
+              "piedra_con_agujero"
+            ],
+            "estadisticas": {
+              "cordura": 6
+            }
+          }
         }
       ]
     },
@@ -92,7 +105,8 @@
             "estadisticas": {
               "valentia": 2
             }
-          }
+          },
+          "puente": "La otra madre se encoge de hombros: «Ya me escucharás»."
         }
       ]
     },
@@ -253,7 +267,8 @@
               "valentia": 1,
               "cordura": -2
             }
-          }
+          },
+          "puente": "Por la piedra, en el espejo hay alguien alto detrás de ella. Cuando voltea, no hay nadie."
         }
       ]
     },
@@ -355,7 +370,8 @@
             "estadisticas": {
               "cordura": -1
             }
-          }
+          },
+          "puente": "«Era tu otro padre», dice la cosa. «Ya no sé qué soy»."
         }
       ]
     },
@@ -445,7 +461,8 @@
             "estadisticas": {
               "cordura": 1
             }
-          }
+          },
+          "puente": "«Adiós», le dice. La masa blanca se queda quieta un segundo."
         }
       ]
     },
@@ -470,7 +487,8 @@
             "estadisticas": {
               "cordura": 1
             }
-          }
+          },
+          "puente": "«Yo también», contesta él, con una voz que casi es la de su papá."
         }
       ]
     },
@@ -644,7 +662,7 @@
           }
         },
         {
-          "texto": "Ir al ático silbando",
+          "texto": "Silbar fuerte para darse valor y luego subir",
           "destino": "cap10_n01",
           "canonica": false,
           "efectos": {
@@ -652,6 +670,40 @@
               "valentia": 2
             }
           }
+        }
+      ]
+    },
+    "cap09_r18": {
+      "texto": "Coraline levanta la piedra con agujero mientras la otra madre habla. A través del hueco, su sonrisa no es una sonrisa: es una trampa llena de dientes, y la pista que le ofrece lleva directo al pozo del jardín. Coraline baja la piedra y le da las gracias muy educada, sin pensar seguirla.",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "casa_torcida",
+      "espejo": true,
+      "titulo_escena": "Una sonrisa con dientes",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Ir directo con los otros padres",
+          "destino": "cap09_n02",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": 1
+            }
+          }
+        },
+        {
+          "texto": "Decirle en su cara que descubrió la trampa",
+          "destino": "cap09_n02",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 2,
+              "cordura": -2
+            }
+          },
+          "puente": "La sonrisa de la otra madre se congela."
         }
       ]
     }

@@ -1,17 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LAS DOS CANICAS, LO UNICO CON COLOR EN TODO EL MUNDO.
-
-Muy de cerca, en el mundo gris (mundo_gris.py): la mano de Coraline, toda
-gris, abierta, con las dos canicas encima. Las canicas brillan tibias con
-sus colores (azul y rosa) y su luz pinta un poquito el guante. Una vocecita
-le da las gracias: hilitos palidos que salen de las canicas. Junto a ellas
-queda el lugar vacio de la tercera (un circulo punteado). Se usa en
-cap09_r15.
-
-La escena se dibuja a la mitad (320 x 180) y se agranda al doble.
-
-Lo que se mueve: el latido de luz de las canicas (con BLEND_ADD, para que no
-se vea cafe), el remolino de color dentro, la ceniza y los hilitos de la voz.
-"""
+"""FONDO DIBUJADO CON CODIGO: LAS DOS CANICAS, LO UNICO CON COLOR EN TODO EL MUNDO."""
 
 import math
 

@@ -1,42 +1,32 @@
-"""PANTALLA PRINCIPAL DEL JUEGO CORALINE.
-
-Aqui solo va el flujo: preparar el nodo, recibir clics y teclas, y elegir
-opciones. Lo que se ve depende del diseno de cada escena (interfaz/disenos/).
-"""
+"""PANTALLA PRINCIPAL DEL JUEGO CORALINE."""
 
 import pygame
 
 import config
 from juego import motor
 from juego import partida
+from juego import inventario
+from juego import recuerdos
 from interfaz import dibujo
 from interfaz import animaciones
 from interfaz import pantalla_minijuego
 from interfaz import disenos
+from interfaz import musica
 
 
 PREGUNTA_POR_DEFECTO = "¿QUE DECIDES HACER?"
 
-TECLAS_NUMERO = [
-    pygame.K_1,
-    pygame.K_2,
-    pygame.K_3,
-    pygame.K_4
-]
-
-
-# --------------------------------------------------
 # PREPARAR HISTORIA
-# --------------------------------------------------
 
-def lineas_del_nodo(nodo: dict, fuentes: dict) -> list:
+def lineas_del_nodo(nodo: dict, fuentes: dict, texto: str) -> list:
 
-    """DIVIDE EL TEXTO DEL NODO EN RENGLONES SEGUN EL ANCHO DE SU DISENO."""
+    """DIVIDE EL TEXTO DE LA ESCENA EN RENGLONES SEGUN EL ANCHO DE SU DISENO.
+    EL TEXTO PUEDE SER EL NORMAL O UNA VARIANTE SEGUN LOS RECUERDOS."""
 
     diseno = disenos.del_nodo(nodo)
 
     return dibujo.dividir_en_lineas(
-        nodo["texto"],
+        texto,
         fuentes["narracion"],
         diseno.ANCHO_TEXTO
     )
@@ -44,11 +34,7 @@ def lineas_del_nodo(nodo: dict, fuentes: dict) -> list:
 
 def solo_canonicas(opciones: list) -> list:
 
-    """DEJA SOLO LAS OPCIONES DE LA RUTA DEL LIBRO.
-
-    Si ninguna es canonica (no deberia pasar), regresa todas para que el
-    jugador no se quede atorado.
-    """
+    """DEJA SOLO LAS OPCIONES DE LA RUTA DEL LIBRO."""
 
     canonicas = []
 
@@ -72,7 +58,11 @@ def preparar_nodo(contexto: dict) -> None:
         contexto["nodos"]
     )
 
-    lineas = lineas_del_nodo(nodo, contexto["fuentes"])
+    lineas = lineas_del_nodo(
+        nodo,
+        contexto["fuentes"],
+        recuerdos.texto_del_nodo(nodo, contexto["estado"])
+    )
 
     contexto["lineas"] = lineas
 
@@ -111,9 +101,51 @@ def preparar_nodo(contexto: dict) -> None:
     animaciones.reiniciar(contexto)
 
 
-# --------------------------------------------------
 # SELECCIONAR OPCIONES
-# --------------------------------------------------
+
+def avisar_efectos(contexto: dict, opcion: dict) -> None:
+
+    """MOSTRAMOS ARRIBA A LA DERECHA COMO CAMBIARON LAS ESTADISTICAS (EJ. "+1 Valentia")
+    Y SI LA DECISION SE VA A RECORDAR MAS ADELANTE."""
+
+    if "efectos" not in opcion:
+        return
+
+    efectos = opcion["efectos"]
+
+    cambios = []
+
+    if "estadisticas" in efectos:
+
+        for nombre in efectos["estadisticas"]:
+
+            cantidad = efectos["estadisticas"][nombre]
+
+            if cantidad > 0:
+                signo = "+"
+            else:
+                signo = ""
+
+            cambios.append(signo + str(cantidad) + " " + inventario.nombre_para_mostrar(nombre))
+
+    if "recordar" in efectos:
+        cambios.append("Coraline recordará esto")
+
+    if len(cambios) > 0:
+        animaciones.mostrar_mensaje(contexto, "   ".join(cambios))
+
+
+def avisar_opcion_invalida(contexto: dict) -> None:
+
+    """SI EL JUGADOR ESCRIBE ALGO QUE NO ES UNA OPCION, SE LE AVISA Y SE VUELVE A ESPERAR."""
+
+    total = len(contexto["opciones"])
+
+    animaciones.mostrar_mensaje(
+        contexto,
+        "Opción no válida: elige un número del 1 al " + str(total)
+    )
+
 
 def elegir(contexto: dict, numero: int) -> str:
 
@@ -122,6 +154,7 @@ def elegir(contexto: dict, numero: int) -> str:
     opciones = contexto["opciones"]
 
     if numero < 0 or numero >= len(opciones):
+        avisar_opcion_invalida(contexto)
         return ""
 
     if "abre_minijuego" in opciones[numero]:
@@ -130,9 +163,13 @@ def elegir(contexto: dict, numero: int) -> str:
 
         return "minijuego"
 
+    avisar_efectos(contexto, opciones[numero])
+    musica.reaccionar(contexto, opciones[numero])
+
     motor.elegir_opcion(
         opciones[numero],
-        contexto["estado"]
+        contexto["estado"],
+        contexto["nodos"]
     )
 
     preparar_nodo(contexto)
@@ -212,11 +249,11 @@ def manejar_evento(
 
             return ""
 
-        if evento.key in TECLAS_NUMERO:
+        if evento.unicode.isdigit():
+            return elegir(contexto, int(evento.unicode) - 1)
 
-            numero = TECLAS_NUMERO.index(evento.key)
-
-            return elegir(contexto, numero)
+        if evento.unicode.isalpha():
+            avisar_opcion_invalida(contexto)
 
     return ""
 
@@ -237,9 +274,7 @@ def actualizar(contexto: dict, dt: float) -> None:
     )
 
 
-# --------------------------------------------------
 # DIBUJAR PANTALLA
-# --------------------------------------------------
 
 def dibujar(
     ventana: pygame.Surface,

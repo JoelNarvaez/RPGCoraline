@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "LOS RATONES SABEN MUCHAS COSAS".
-
-Muy de cerca, el anciano del atico en la escalera de afuera
-(invitacion_circo.py): se rasca el bigote, pensativo, mientras el raton
-del tamborcito le susurra al oido desde el hombro. En su nube, lo que
-saben los ratones: Coraline con una estrella de valiente y la puerta
-pequena cerrada con un candado y un corazoncito: ya no hay que
-preocuparse. Se usa en cap13_r18.
-
-Lo que se mueve: las ondas del susurro, el raton, la estrella que brilla,
-los ojos del anciano y las rayitas de rascarse el bigote.
-"""
+"""FONDO DIBUJADO CON CODIGO: "LOS RATONES SABEN MUCHAS COSAS"."""
 
 import math
 

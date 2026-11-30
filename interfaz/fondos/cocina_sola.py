@@ -1,12 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE SOLA EN LA COCINA.
-
-La mama salio de compras y el departamento esta en silencio. Coraline mira
-hacia arriba: la llave negra cuelga de un clavo, muy alto, junto a la
-alacena. Hay una silla a la mano. Se usa en cap03_n02.
-
-Lo que se mueve: el segundero del reloj, el brillo de la llave y el polvo
-que flota en la luz de la ventana.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE SOLA EN LA COCINA."""
 
 import math
 
@@ -124,9 +116,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_reloj(lienzo: pygame.Surface, tiempo: float) -> None:
 

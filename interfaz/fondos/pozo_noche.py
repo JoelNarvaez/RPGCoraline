@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL POZO DE NOCHE, UN CIRCULO MAS NEGRO QUE LA NOCHE.
-
-El prado de atras de la casa (jardin_pozo.py), pero de noche: cielo azul
-marino con estrellas y luna, el pasto oscuro y el pozo viejo abierto. Su boca
-es lo mas negro de todo. Coraline se acerca y no se atreve a gritar. En la
-rama de un arbol seco, una lechuza la mira. Se usa en cap05_r07.
-
-pozo_sin_eco.py (cap05_r22) usa crear_noche() para el cielo y el pasto.
-
-Lo que se mueve: la lechuza parpadea y ulula ("UUU" que se borra), el pasto
-alto se mece y las estrellas titilan.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL POZO DE NOCHE, UN CIRCULO MAS NEGRO QUE LA NOCHE."""
 
 import math
 

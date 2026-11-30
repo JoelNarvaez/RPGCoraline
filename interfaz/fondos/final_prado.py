@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: DONDE EL PASTO SE VUELVE LUZ. "YA NO DA MIEDO".
-
-El prado del sueno visto de otra manera: ya sin mantel, el pasto alto sigue
-hasta el horizonte y alla al final se vuelve pura luz blanca y dorada. Los
-tres ninos estan parados mirando hacia alla, de espaldas, muy tranquilos;
-Coraline los mira a ellos desde atras. Rayos de luz suben del final del
-prado y pasan petalos. Se usa en cap12_r12.
-
-Lo que se mueve: la luz del final que respira, los rayos que giran
-despacio, el pasto que se mece, los ninos que flotan y los petalos.
-"""
+"""FONDO DIBUJADO CON CODIGO: DONDE EL PASTO SE VUELVE LUZ. "YA NO DA MIEDO"."""
 
 import math
 

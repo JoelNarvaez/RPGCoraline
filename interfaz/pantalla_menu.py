@@ -11,6 +11,7 @@ from juego import partida
 from interfaz import dibujo
 from interfaz import animaciones
 from interfaz import pantalla_juego
+from interfaz import pantalla_nombre
 
 
 OPCIONES_MENU: list = ["NUEVA PARTIDA", "CONTINUAR", "SALIR"]
@@ -262,8 +263,9 @@ def continuar(contexto: dict) -> str:
 def ejecutar(numero: int, contexto: dict) -> str:
 
     if numero == 0:
-        contexto["estado"] = partida.nuevo_estado()
-        return entrar_a_partida(contexto)
+        # ANTES DE EMPEZAR SE PIDE EL NOMBRE DEL JUGADOR
+        pantalla_nombre.iniciar(contexto)
+        return "nombre"
 
     if numero == 1:
         return continuar(contexto)
@@ -297,6 +299,13 @@ def manejar_evento(
             numero = TECLAS_NUMERO.index(evento.key)
 
             return ejecutar(numero, contexto)
+
+        # CUALQUIER OTRO NUMERO O LETRA NO ES VALIDO: SE AVISA Y SE SIGUE ESPERANDO
+        if evento.unicode.isalnum():
+            animaciones.mostrar_mensaje(
+                contexto,
+                "Opción no válida: elige un número del 1 al " + str(len(OPCIONES_MENU))
+            )
 
     return ""
 

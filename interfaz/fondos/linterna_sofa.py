@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: DEBAJO DEL SOFA SOLO HAY POLVO Y UN CALCETIN PERDIDO.
-
-El salon de noche (algo_bajo_muebles.py). El papa, en cuatro patas, alumbra debajo del sofa con una
-linterna: el rayo de luz deja ver bolitas de polvo y un calcetin perdido,
-nada mas. "Seguro es un raton". Coraline, de brazos atras, sabe que no: en
-su nube, un raton tachado. Se usa en cap12_r04.
-
-Lo que se mueve: el rayo de la linterna que barre debajo del sofa, las
-bolitas de polvo que ruedan, la nube de Coraline y la luz de la lampara.
-"""
+"""FONDO DIBUJADO CON CODIGO: DEBAJO DEL SOFA SOLO HAY POLVO Y UN CALCETIN PERDIDO."""
 
 import math
 

@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EN EL ESPEJO YA SOLO ESTA ELLA.
-
-El espejo de cerca de vaho_espejo.py. Coraline golpeo el vidrio con los
-puños y ni siquiera tembló: en el reflejo ya no estan sus papas, solo ella,
-despeinada y con los ojos rojos (la Coraline de personajes.py agrandada y
-con tono frio). Sus nudillos quedaron rojos contra el vidrio y, desde el
-piso, el gato la mira. Se usa en cap05_r04.
-
-Lo que se mueve: los nudillos laten rojos, el reflejo respira y un brillo
-cruza el vidrio.
-"""
+"""FONDO DIBUJADO CON CODIGO: EN EL ESPEJO YA SOLO ESTA ELLA."""
 
 import math
 

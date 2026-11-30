@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "ESA PIEDRA SIEMPRE FUE MUY COQUETA".
-
-La sala de las actrices (sala_ramas.py), sin la mesita. Las dos vecinas se
-ponen coloradas de gusto (cachetes rojos que laten) y la senorita Spink
-suspira mirando sus carteles (corazoncitos que suben hacia la pared).
-Coraline guarda la piedra en el bolsillo: un destello verde entre sus manos.
-Se usa en cap02_r22.
-
-Lo que se mueve: los cachetes, los corazoncitos y los suspiros, el destello
-de la piedra y los parpadeos.
-"""
+"""FONDO DIBUJADO CON CODIGO: "ESA PIEDRA SIEMPRE FUE MUY COQUETA"."""
 
 import math
 

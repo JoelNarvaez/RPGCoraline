@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA COCINA DEL OTRO DEPARTAMENTO.
-
-Es igual a la cocina de Coraline, pero mas bonita y calientita: papel tapiz
-amarillo, ollas de cobre, una mesa puesta con velas. La otra madre (como la
-mama, pero mas alta, palida y con ojos de boton) trae el pollo asado.
-Se usa en cap03_n04.
-
-Lo que se mueve: el vapor del pollo, la flama de la vela y el brillo de los
-botones.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA COCINA DEL OTRO DEPARTAMENTO."""
 
 import math
 
@@ -117,9 +108,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_flama(lienzo: pygame.Surface, tiempo: float) -> None:
 

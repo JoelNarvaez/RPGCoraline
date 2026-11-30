@@ -83,32 +83,15 @@
         },
         {
           "texto": "Asomarse a lo borroso",
-          "destino": "cap04_r09",
+          "destino": "cap04_n02",
           "canonica": false,
           "efectos": {
             "estadisticas": {
-              "cordura": -1
-            }
-          }
-        }
-      ]
-    },
-    "cap04_r09": {
-      "texto": "De cerca, lo borroso es como niebla sin olor. Coraline mete la mano y no siente nada, ni frío ni calor: nada. La saca rápido. El gato la mira con algo parecido a la lástima.",
-      "canonico": false,
-      "diseno": "exploracion",
-      "fondo": "mano_nada",
-      "titulo_escena": "Nada",
-      "opciones": [
-        {
-          "texto": "Continuar",
-          "destino": "cap04_n02",
-          "canonica": true,
-          "efectos": {
-            "estadisticas": {
+              "cordura": -1,
               "confianza_gato": 1
             }
-          }
+          },
+          "puente": "Lo borroso no es frío ni caliente: no es nada. Coraline regresa con el gato."
         }
       ]
     },
@@ -133,12 +116,13 @@
         {
           "texto": "Preguntarle cómo es que habla",
           "destino": "cap04_n02",
-          "canonica": false
+          "canonica": false,
+          "puente": "«Aquí puedo», dice el gato, y baja del muro."
         }
       ]
     },
     "cap04_n02": {
-      "texto": "El gato ladea la cabeza y observa a Coraline con sus brillantes ojos amarillos. —No tengo nombre —responde tranquilamente—. Los gatos sabemos quiénes somos. Coraline lo mira sorprendida. El gato se acerca un poco y baja la voz: —Este lugar no es bueno. A ella le gusta tener algo que amar... o algo que comer.",
+      "texto": "El gato ladea la cabeza y la observa con sus ojos amarillos. —No tengo nombre —dice tranquilamente—. Los gatos sabemos quiénes somos. Luego baja la voz: —Este lugar no es bueno. A ella le gusta tener algo que amar... o algo que comer. —Y de pronto voltea hacia ti—: Tú también, {jugador}. No le creas nada.",
       "diseno": "exploracion",
       "fondo": "gato_dialogo",
       "titulo_escena": "Una conversacion inesperada",
@@ -162,7 +146,10 @@
           "efectos": {
             "estadisticas": {
               "confianza_gato": -1
-            }
+            },
+            "recordar": [
+              "nombro_al_gato"
+            ]
           }
         }
       ]
@@ -243,7 +230,8 @@
             "estadisticas": {
               "confianza_gato": 2
             }
-          }
+          },
+          "puente": "El gato suspira, ofendido, y entra detrás de ella."
         }
       ]
     },
@@ -339,7 +327,8 @@
             "estadisticas": {
               "valentia": 1
             }
-          }
+          },
+          "puente": "Coraline dice lo primero que se le ocurre y los perros aplauden como locos."
         }
       ]
     },
@@ -363,7 +352,10 @@
           "efectos": {
             "estadisticas": {
               "cordura": -2
-            }
+            },
+            "recordar": [
+              "aplaudio_la_obra"
+            ]
           }
         }
       ]
@@ -388,8 +380,9 @@
         },
         {
           "texto": "Buscar al gato entre el público",
-          "destino": "cap04_r16",
-          "canonica": false
+          "destino": "cap04_n05",
+          "canonica": false,
+          "puente": "El gato no está entre el público, así que Coraline sale del teatro."
         }
       ]
     },
@@ -408,36 +401,9 @@
         },
         {
           "texto": "Preguntarle al perro qué espera",
-          "destino": "cap04_r15",
-          "canonica": false
-        }
-      ]
-    },
-    "cap04_r15": {
-      "texto": "El perro le explica, con voz de perro educado, que la función siempre es igual: el truco sale mal, todos aplauden y vuelve a empezar. Para siempre. Coraline se levanta y sale.",
-      "canonico": false,
-      "diseno": "exploracion",
-      "fondo": "funcion_eterna",
-      "titulo_escena": "Para siempre",
-      "opciones": [
-        {
-          "texto": "Continuar",
           "destino": "cap04_n05",
-          "canonica": true
-        }
-      ]
-    },
-    "cap04_r16": {
-      "texto": "No hay gatos en el teatro: solo perros, y todos la miran. Coraline entiende que ahí nadie está de su lado y sale por la puerta de atrás.",
-      "canonico": false,
-      "diseno": "exploracion",
-      "fondo": "perros_miran",
-      "titulo_escena": "Ningún gato",
-      "opciones": [
-        {
-          "texto": "Continuar",
-          "destino": "cap04_n05",
-          "canonica": true
+          "canonica": false,
+          "puente": "El perro le explica que la función se repite para siempre. Coraline sale del teatro."
         }
       ]
     },
@@ -475,7 +441,8 @@
           }
         }
       ],
-      "imagen": "cocina.jpg"
+      "imagen": "cocina.jpg",
+      "musica": "suspenso"
     },
     "cap04_r05": {
       "texto": "La otra madre sonríe: aquí el tiempo sobra. Deja la cajita con los botones abierta sobre la mesa y le acaricia el pelo. «Piénsalo mientras cenas».",
@@ -506,7 +473,8 @@
           "destino": "cap04_r18",
           "canonica": false
         }
-      ]
+      ],
+      "musica": "suspenso"
     },
     "cap04_r17": {
       "texto": "La aguja es larga, plateada y muy afilada. Al tocarla, Coraline siente un pinchazo... aunque la aguja ni siquiera le rozó el dedo. La otra madre se ríe bajito.",
@@ -532,7 +500,8 @@
           "destino": "cap04_r19",
           "canonica": false
         }
-      ]
+      ],
+      "musica": "suspenso"
     },
     "cap04_r19": {
       "texto": "Coraline la esconde... pero al meter la mano al bolsillo, la aguja ya no está. Sobre la mesa, la cajita vuelve a estar completa. La otra madre ni siquiera se movió.",
@@ -556,31 +525,18 @@
         },
         {
           "texto": "Preguntarle cómo lo hizo",
-          "destino": "cap04_r23",
-          "canonica": false
-        }
-      ]
-    },
-    "cap04_r23": {
-      "texto": "«Es mi casa», dice la otra madre. «Aquí todo vuelve a donde debe estar. Tú también». Coraline no espera a oír más y corre hacia el pasillo.",
-      "canonico": false,
-      "diseno": "exploracion",
-      "fondo": "cocina_todo_vuelve",
-      "imagen": "cocina.jpg",
-      "titulo_escena": "Todo vuelve",
-      "opciones": [
-        {
-          "texto": "Continuar",
           "destino": "cap04_m01",
-          "canonica": true,
+          "canonica": false,
           "efectos": {
             "estadisticas": {
               "valentia": 1,
               "cordura": -1
             }
-          }
+          },
+          "puente": "«Aquí todo vuelve a su lugar», dice la otra madre. «Tú también»."
         }
-      ]
+      ],
+      "musica": "suspenso"
     },
     "cap04_r18": {
       "texto": "«¿Doler?», repite la otra madre, como si nunca hubiera oído la palabra. «Ni un poquito. Y después ya nunca nada te va a doler». Le acerca la cajita un poco más.",
@@ -606,7 +562,8 @@
           "destino": "final_ojos_de_boton",
           "canonica": false
         }
-      ]
+      ],
+      "musica": "suspenso"
     },
     "cap04_m01": {
       "texto": "Coraline da media vuelta y corre hacia el pasillo oscuro. Las sombras de las paredes se despegan y empiezan a moverse a su alrededor.",
@@ -619,11 +576,11 @@
       "opciones": [],
       "minijuego": {
         "tipo": "esquivar",
-        "instruccion": "Mueve el mouse para guiar a Coraline y esquiva las sombras durante 15 segundos. Tienes 3 vidas.",
+        "instruccion": "Las sombras te persiguen: mueve el mouse para guiar a Coraline y que no te alcancen durante 15 segundos. Tienes 3 vidas.",
         "tiempo": 15,
         "cantidad": 5,
         "enemigo": "sombra",
-        "persiguen": false,
+        "persiguen": true,
         "exito": {
           "destino": "cap04_n06",
           "efectos": {
@@ -640,7 +597,8 @@
             }
           }
         }
-      }
+      },
+      "musica": "suspenso"
     },
     "cap04_n06": {
       "texto": "La otra madre deja de sonreír, pero la deja ir. Coraline corre por el pasillo oscuro: siente que algo muy viejo y muy lento la sigue. Choca contra un sillón y abre los ojos. Está en su salón, y detrás de la puerta otra vez hay ladrillos.",
@@ -665,7 +623,8 @@
           }
         }
       ],
-      "fondo": "salon_regreso"
+      "fondo": "salon_regreso",
+      "musica": "suspenso"
     },
     "cap04_r06": {
       "texto": "Detrás de la puerta solo hay ladrillos rojos. Pero Coraline jura que, un segundo antes, algo pálido se asomaba entre ellos. La llave negra le pesa en la mano.",
@@ -682,34 +641,22 @@
         },
         {
           "texto": "Tocar los ladrillos",
-          "destino": "cap04_r20",
+          "destino": "cap05_n01",
           "canonica": false,
           "efectos": {
             "estadisticas": {
               "cordura": -1
             }
-          }
+          },
+          "puente": "Los ladrillos están fríos y quietos, como siempre."
         },
         {
           "texto": "Ir a buscar a sus papás",
           "destino": "cap04_r21",
           "canonica": false
         }
-      ]
-    },
-    "cap04_r20": {
-      "texto": "Los ladrillos están fríos y secos, como siempre. Pero en uno hay una marca nueva: cuatro rayitas, como de unas uñas largas. Coraline cierra con llave y se aleja de la puerta.",
-      "canonico": false,
-      "diseno": "exploracion",
-      "fondo": "rayitas_ladrillo",
-      "titulo_escena": "Cuatro rayitas",
-      "opciones": [
-        {
-          "texto": "Continuar",
-          "destino": "cap05_n01",
-          "canonica": true
-        }
-      ]
+      ],
+      "musica": "suspenso"
     },
     "cap04_r21": {
       "texto": "Coraline recorre el departamento llamando a sus papás. Nadie contesta. En la cocina, la taza de café de su mamá sigue a la mitad, fría. Vuelve al salón y cierra con llave.",
@@ -734,7 +681,8 @@
             }
           }
         }
-      ]
+      ],
+      "musica": "suspenso"
     },
     "cap04_r22": {
       "texto": "La computadora sigue prendida, con un documento a medio escribir. La última línea dice: «Coraline, ¿ya viste dónde...». Y nada más. Coraline se queda mirando el cursor que parpadea.",
@@ -757,9 +705,11 @@
             "estadisticas": {
               "valentia": 1
             }
-          }
+          },
+          "puente": "Escribe «...que ya llegué» y lo deja en la pantalla."
         }
-      ]
+      ],
+      "musica": "suspenso"
     }
   }
 }

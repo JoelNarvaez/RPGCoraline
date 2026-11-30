@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "LAS HOJAS NO MIENTEN".
-
-La sala de las actrices (sala_ramas.py). La senorita Forcible detiene a
-Coraline: no puede irse sin ver la taza ella misma. Le acerca la taza, y en
-un circulo grande (como lupa) se ven las hojas de te en el fondo, que se
-acomodan solas formando una mano de dedos largos. La senorita Spink, de
-brazos cruzados, pone los ojos en blanco. Se usa en cap02_r19.
-
-Lo que se mueve: las hojas que giran en la taza y se acomodan (ciclo de 6 s),
-los ojos en blanco de Spink, el vapor y los parpadeos de Forcible.
-"""
+"""FONDO DIBUJADO CON CODIGO: "LAS HOJAS NO MIENTEN"."""
 
 import math
 

@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "DIJE DONDE BUSCAR. NO DONDE ENCONTRAR".
-
-Afuera de la casa torcida (jardin_torcido.py), con las flores de papel al
-frente. Coraline le reclama la trampa (venita de enojo). La otra madre se
-explica con dos dibujos en su globo: una lupa con una palomita (buscar) y un
-cofre con una X (encontrar). Se usa en cap09_r06.
-
-Lo que se mueve: la casa ondula, el globo cambia de la lupa al cofre (ciclo
-de 6 s), la venita de Coraline late y las flores se doblan.
-"""
+"""FONDO DIBUJADO CON CODIGO: "DIJE DONDE BUSCAR. NO DONDE ENCONTRAR"."""
 
 import math
 

@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: DETRAS DE LA CASA, EL MUNDO SE ACABA.
-
-Coraline y el gato salen por atras de la casa rosa. Al principio el jardin
-es normal, pero mientras mas se alejan los arboles se ven como dibujos a
-medio hacer: primero sin color, despues unas cuantas rayas y al final nada.
-Mas alla solo hay una blancura sin forma. Coraline camina con el gato, que va
-adelante. Se usa en cap06_n02 y en su rama cap06_r02.
-
-Lo que se mueve: motitas de pasto que se deshacen en la orilla blanca, la
-blancura que "respira" y el gato que parpadea.
-"""
+"""FONDO DIBUJADO CON CODIGO: DETRAS DE LA CASA, EL MUNDO SE ACABA."""
 
 import math
 
@@ -33,9 +23,7 @@ COLOR_CASA = (226, 150, 170)
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTE FIJA
-# --------------------------------------------------
 
 def dibujar_cielo_y_pasto(lienzo: pygame.Surface) -> None:
 
@@ -137,15 +125,13 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_respiro(lienzo: pygame.Surface, tiempo: float) -> None:
 
     """LA BLANCURA AVANZA Y SE RETIRA UN POQUITO, COMO SI RESPIRARA."""
 
-    # UNA FRANJA SUAVE, MAS CLARA EN MEDIO Y TRANSPARENTE EN LAS DOS ORILLAS (SIN CORTES QUE SE NOTEN)
+    # UNA FRANJA SUAVE, MAS CLARA EN MEDIO
     capa = pygame.Surface((80, ALTO), pygame.SRCALPHA)
 
     for x in range(80):

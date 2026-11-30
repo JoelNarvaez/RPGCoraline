@@ -1,23 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA ESCALERA DE LA CASA, CUANDO LA RATA SE ESCAPA.
-
-La escalera de adentro de la otra casa, la que baja del atico. El otro mundo
-ya se esta gastando: las paredes son lilas y deslavadas, el barandal parece
-dibujado a lapiz y los cuadros de la pared estan en blanco. Arriba a la
-derecha hay un descanso; la escalera baja hacia la izquierda y se pierde en
-lo oscuro.
-
-Coraline se sienta en el escalon de arriba abrazandose las rodillas, con los
-ojos cerrados: siente que les fallo a todos. La rata baja corriendo con la
-canica brillando entre los dientes y desaparece abajo. Al final del ciclo,
-en la sombra del descanso, se prenden dos ojos azules y se oye una tos: "cof".
-Se usa en cap10_n03 y en su rama cap10_r03.
-
-Tambien la usa gato_canica.py (cap10_n04): dibujar_escalera() arma el lugar
-sin personajes y punto_escalon() dice donde queda cada escalon.
-
-Lo que se mueve: la rata que baja, la nubecita gris de tristeza sobre
-Coraline, el polvo, y los ojos del gato con su "cof".
-"""
+"""FONDO DIBUJADO CON CODIGO: LA ESCALERA DE LA CASA, CUANDO LA RATA SE ESCAPA."""
 
 import math
 
@@ -53,9 +34,7 @@ def punto_escalon(i: int) -> tuple:
     return (X_DESCANSO - ANCHO_ESCALON // 2 - i * ANCHO_ESCALON, Y_DESCANSO + i * ALTO_ESCALON)
 
 
-# --------------------------------------------------
 # PARTE FIJA
-# --------------------------------------------------
 
 def dibujar_pared(lienzo: pygame.Surface) -> None:
 
@@ -189,9 +168,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 CICLO = 8.0
 

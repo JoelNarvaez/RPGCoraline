@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE LE ACARICIA LA CABEZA AL OTRO PADRE.
-
-En el sotano de sotano.py, lo que queda del otro padre esta sentado en el
-piso: una masa blanca y blanda que tiembla. Le pide perdon y se le cae uno de
-los botones, que rueda por el piso. Coraline, a su lado, le acaricia la
-cabeza: el solo es algo que la otra madre hizo y luego tiro. Se usa en
-cap09_n04 y en su rama cap09_r04.
-
-Lo que se mueve: el foco que se mece, la masa que tiembla, la mano de
-Coraline que lo acaricia, el boton que se cae y rueda (y vuelve a empezar) y
-una lagrima blanca que escurre.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE LE ACARICIA LA CABEZA AL OTRO PADRE."""
 
 import math
 
@@ -41,9 +30,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def ojo_que_se_cae(tiempo: float) -> tuple:
 

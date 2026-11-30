@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "SOY TU OTRA MADRE. ¿QUIEN MAS?".
-
-La cocina del otro mundo (otra_cocina.py), con la otra madre cargando el
-pollo asado. A la pregunta de Coraline contesta "¿QUIEN MAS?" como si fuera
-obvio, y sus botones brillan con la luz de la vela: dos destellos grandes que
-laten. Luego: "TE HICE TU COMIDA FAVORITA" (un corazoncito sobre el pollo).
-Se usa en cap03_r22.
-
-Lo que se mueve (ciclo de 6 s): los destellos de los botones, el globo, el
-vapor del pollo, la flama de la vela y el corazoncito.
-"""
+"""FONDO DIBUJADO CON CODIGO: "SOY TU OTRA MADRE. ¿QUIEN MAS?"."""
 
 import math
 

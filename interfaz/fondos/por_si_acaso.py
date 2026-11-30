@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "POR SI ACASO". LA PIEDRA FRIA EN LA PUERTA.
-
-El pasillo de la planta baja (puerta_vecinas.py) con la puerta de las vecinas
-abierta: adentro se ve la luz calida de la sala. La senorita Spink alcanzo a
-Coraline en la puerta y le pone en la mano una piedra con un agujero; la
-piedra esta fria (le salen cristalitos de escarcha). En su globo: "POR SI
-ACASO". Se usa en cap02_r20.
-
-Lo que se mueve: la escarcha de la piedra, el destello del agujero, el globo
-y los ojos de Spink; un perrito se asoma por la puerta.
-"""
+"""FONDO DIBUJADO CON CODIGO: "POR SI ACASO". LA PIEDRA FRIA EN LA PUERTA."""
 
 import math
 

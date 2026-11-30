@@ -1,16 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA MANO HUYE DEBAJO DE LA CAMA. LOS PAPAS LLEGAN CORRIENDO.
-
-El cuarto de Coraline de noche (valentia_gato.py). Coraline se levanto de
-un brinco y esta parada junto a la cama. La mano de la otra madre se mete
-rapidisimo debajo de la cama (rayas de velocidad y "TIC TIC" de unas) y
-solo se alcanza a ver la punta de un dedo con su una roja. Por la puerta
-entra la luz del pasillo y en la pared se ven las sombras largas de los
-papas que llegan corriendo. Se usa en cap12_r05.
-
-Lo que se mueve (ciclo de 4 s): la mano que cruza y se esconde, el dedito
-que se asoma desde lo oscuro, las sombras de los papas que crecen y la luz
-del pasillo.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA MANO HUYE DEBAJO DE LA CAMA. LOS PAPAS LLEGAN CORRIENDO."""
 
 import math
 

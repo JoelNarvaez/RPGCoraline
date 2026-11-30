@@ -1,20 +1,4 @@
-"""Minijuego "taza_te": encontrar los grumos de hojas de té en el fondo de la taza.
-
-La taza se ve desde arriba, en pixel art dibujado con código (lienzo de
-640x360 escalado x2, igual que los fondos de las escenas).
-El té da vueltas y los grumos giran con él; además cada grumo se mece por
-su cuenta, así que hay que atinarle. Al encontrar uno se queda quieto. Hay motitas sueltas
-que NO cuentan, para que haya que fijarse. Al encontrar los 9 grumos se unen
-con líneas y forman la figura que ve la señorita Forcible: una mano de dedos
-largos (el peligro que viene).
-
-En el nodo:
-  "tipo": "taza_te"
-  "instruccion": texto que se muestra antes de empezar
-  "tiempo": segundos
-
-Responsable: Persona A
-"""
+"""Minijuego "taza_te": encontrar los grumos de hojas de té en el fondo de la taza."""
 
 import math
 import random
@@ -34,8 +18,7 @@ RADIO_CLIC: int = 13                      # que tan cerca hay que dar el clic (e
 VUELTA: float = 0.8                       # que tan rapido gira el te (radianes por segundo)
 BAMBOLEO: int = 10                        # cuanto se mece cada grumo por su cuenta (en el lienzo)
 
-# GRUMOS DE HOJAS: FORMAN UNA MANO (4 EN LA PALMA, 5 PUNTAS DE DEDO).
-# POSICIONES RELATIVAS AL CENTRO DE LA TAZA.
+# GRUMOS DE HOJAS: FORMAN UNA MANO. POSICIONES RELATIVAS AL CENTRO DE LA TAZA
 GRUMOS: list = [
     (-8, 34), (18, 32), (-4, 58), (20, 56),                     # palma
     (-58, -26), (-30, -62), (2, -76), (32, -62), (56, 14),      # puntas de los dedos
@@ -53,7 +36,7 @@ COLOR_FIGURA_OSCURO: tuple = (60, 20, 80)
 CAPAS: dict = {}
 
 
-# ------------------------------------------------------------ parte fija
+# PARTE FIJA
 
 def dibujar_mesa(lienzo: pygame.Surface) -> None:
     """Mantel rosa con florecitas, el plato de galletas y la tetera vistos desde arriba."""
@@ -110,7 +93,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# ------------------------------------------------------------ el juego
+# EL JUEGO
 
 def giro(tiempo: float) -> float:
     """Cuánto ha girado el té: da vueltas sin parar, a ratos más rápido."""
@@ -152,8 +135,7 @@ def iniciar(datos: dict) -> dict:
         grumo["forma"] = random.randint(0, 2)
         grumos.append(grumo)
 
-    # MOTITAS AL AZAR DENTRO DEL TE, LEJOS DE LOS GRUMOS. ALGUNAS SON DE 2 O 3
-    # PUNTITOS PARA QUE PAREZCAN GRUMOS CHIQUITOS (Y HAYA QUE FIJARSE BIEN)
+    # MOTITAS AL AZAR DENTRO DEL TE, LEJOS DE LOS GRUMOS
     motitas: list = []
     while len(motitas) < 55:
         angulo: float = random.uniform(0, 2 * math.pi)
@@ -220,7 +202,7 @@ def actualizar(juego: dict, dt: float) -> None:
         juego["resultado"] = "fallo"
 
 
-# ------------------------------------------------------------ lo que se mueve
+# LO QUE SE MUEVE
 
 def dibujar_remolino(lienzo: pygame.Surface, tiempo: float) -> None:
     """Rayitas claras que dan vueltas en el té y un brillo que se mueve."""

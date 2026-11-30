@@ -1,12 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "LOS GATOS ACEPTAMOS QUE NOS CARGUEN. A VECES".
-
-El descanso de la escalera (gato_canica.py). Coraline le pidio perdon al
-gato. El gato, sentado muy derecho con la canica a
-un lado, contesta "A VECES" y entrecierra los ojos (que en un gato es casi
-una sonrisa). Un corazoncito sube entre los dos. Se usa en cap10_r14.
-
-Lo que se mueve: el globo que sale, los ojos del gato, el corazoncito y la luz de la canica.
-"""
+"""FONDO DIBUJADO CON CODIGO: "LOS GATOS ACEPTAMOS QUE NOS CARGUEN. A VECES"."""
 
 import pygame
 

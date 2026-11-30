@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "TOMA LO QUE VINISTE A BUSCAR Y VETE".
-
-El teatro abandonado (teatro_partes.py). Coraline les pidio ayuda; las dos
-voces se rien, tristes, y la criatura se da la vuelta para no ver: sus dos
-cabezas quedan de espaldas (sin cara). Mientras, la canica pegada en la
-telarana brilla mas fuerte, como llamando a Coraline. Se usa en cap08_r16.
-
-Lo que se mueve: risitas tristes que suben ("JE") y se borran, la criatura
-que respira de espaldas, la canica que late con un destello y los ojos de
-los perros.
-"""
+"""FONDO DIBUJADO CON CODIGO: "TOMA LO QUE VINISTE A BUSCAR Y VETE"."""
 
 import math
 

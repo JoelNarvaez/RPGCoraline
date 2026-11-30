@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "CORALINE... NO TENGAS MIEDO... TODAVIA".
-
-El sotano de sotano.py. Coraline se queda quieta en la escalera, sin respirar. La masa blanca, a medio levantar, tambien se
-queda quieta. Despues de un rato, de ella sale una voz rota: el globo dice
-"...TODAVIA". Las orillas laten como un corazon asustado. Se usa en
-cap09_r11.
-
-Lo que se mueve: el latido de las orillas (cada vez mas rapido), el globo
-que aparece letra por letra, el foco que se mece y la gota.
-"""
+"""FONDO DIBUJADO CON CODIGO: "CORALINE... NO TENGAS MIEDO... TODAVIA"."""
 
 import pygame
 

@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "LLORAR ESTA BIEN. LO QUE NO ESTA BIEN ES QUEDARSE LLORANDO".
-
-El hueco de hueco_espejo.py visto de cerca (al doble). Coraline sentada, con
-los ojos abiertos y una ultima lagrima. La nina de la cofia cuenta que al
-principio lloraron mucho (a ella tambien le cae una lagrima palida), y del
-nino de la capa sale una lucecita que llega al hombro de Coraline mientras
-le dice que llorar esta bien. Se usa en cap07_r15.
-
-Lo que se mueve: la lucecita que llega al hombro, la lagrima de la
-nina, el globo que sale y se va, y la ultima lagrima de Coraline.
-"""
+"""FONDO DIBUJADO CON CODIGO: "LLORAR ESTA BIEN. LO QUE NO ESTA BIEN ES QUEDARSE LLORANDO"."""
 
 import math
 

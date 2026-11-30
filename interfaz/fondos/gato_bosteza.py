@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL GATO BOSTEZA Y SE VA SIN DEJARSE TOCAR.
-
-El jardin con niebla con el gato de gato_niebla.py. Coraline se le acerca; el gato la mira de arriba abajo, bosteza (un "AAH" que se estira) y se
-aleja hacia la niebla, borrandose, sin dejarse tocar. Coraline se queda con
-una gotita: los gatos de esta casa son tan raros como sus
-vecinos. Se usa en cap02_r09.
-
-Lo que se mueve (ciclo de 7 s): el bostezo, el gato que
-se aleja y se desvanece en la niebla, y la niebla.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL GATO BOSTEZA Y SE VA SIN DEJARSE TOCAR."""
 
 import pygame
 

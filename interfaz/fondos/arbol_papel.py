@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: SENTADA BAJO UN ARBOL DE PAPEL MIENTRAS EL MUNDO PIERDE COLOR.
-
-El mundo gris de mundo_gris.py. Coraline se sienta bajo un arbol que parece
-recortado en papel. En el cielo queda un ultimo pedacito azul que se va
-encogiendo hasta desaparecer: ya ni el cielo se acuerda de ser azul. Junto a
-ella, un relojito de arena: el tiempo corre en su contra. Se usa en
-cap09_r05.
-
-Lo que se mueve: el pedacito de cielo azul que se encoge y vuelve (ciclo de
-8 s), el arbol que se dobla, la ceniza que cae y la arena del reloj.
-"""
+"""FONDO DIBUJADO CON CODIGO: SENTADA BAJO UN ARBOL DE PAPEL MIENTRAS EL MUNDO PIERDE COLOR."""
 
 import pygame
 

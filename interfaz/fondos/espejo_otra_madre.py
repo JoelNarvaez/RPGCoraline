@@ -1,17 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA OTRA MADRE ENCUENTRA A CORALINE FRENTE AL ESPEJO.
-
-El pasillo lila del otro departamento (como la entrada de despedida_otros.py)
-con un espejo de cuerpo entero. Coraline esta de espaldas al espejo, que la
-refleja azulada. La otra madre le propone jugar a lo que quiera: en una
-burbuja van pasando el avion (rayuela), un rompecabezas y una pelota. Se usa
-en cap06_n04 y en su rama cap06_r04.
-
-escarabajo_espejo.py (cap06_n05) usa este mismo pasillo y este mismo espejo
-(dibujar_pasillo, dibujar_marco, ESPEJO y VIDRIO).
-
-Lo que se mueve: los juegos que cambian en la burbuja, el reflejo de luz que
-cruza el vidrio y el brillo de los botones.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA OTRA MADRE ENCUENTRA A CORALINE FRENTE AL ESPEJO."""
 
 import math
 
@@ -41,9 +28,7 @@ JUEGOS = ["avion", "rompecabezas", "pelota"]
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTE FIJA (TAMBIEN LA USA escarabajo_espejo.py)
-# --------------------------------------------------
 
 def dibujar_pasillo(lienzo: pygame.Surface) -> None:
 
@@ -125,9 +110,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_destello(lienzo: pygame.Surface, tiempo: float) -> None:
 

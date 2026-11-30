@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA PUERTA YA NO ESTA, SOLO PARED LISA.
-
-La entrada de la otra casa (despedida_otros.py), pero donde estaba la puerta
-al jardin ahora hay pared lisa, del mismo lila que todo lo demas: apenas se
-adivina la forma de la puerta, como un fantasma. Coraline la toca con la
-mano. Desde la derecha, fuera de la escena, llega la voz de la otra madre
-terminando de contar: ¡DIEZ!, y su sombra larga se estira por el piso.
-Se usa en cap06_r17.
-
-Lo que se mueve: la sombra que avanza por el piso, el globo de "¡DIEZ!" que
-late y la forma de la puerta que se borra y aparece.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA PUERTA YA NO ESTA, SOLO PARED LISA."""
 
 import math
 

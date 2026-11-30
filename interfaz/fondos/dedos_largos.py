@@ -1,18 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: UNA PATITA DE ESCARABAJO Y UNOS DEDOS DEMASIADO LARGOS.
-
-Muy de cerca, con el pasillo rojizo de escarabajo_espejo.py desenfocado
-atras: la mano palida de la otra madre agarra con fuerza el brazo de
-Coraline (la manga amarilla del impermeable). Sus dedos son demasiado
-largos: le dan la vuelta al brazo y les sobra. En un circulo de acercamiento
-se ve su boca, sonriendo, con una patita de escarabajo en la comisura que se
-limpia con la lengua. Se usa en cap06_r05.
-
-Tambien aqui esta crear_fondo_cerca() y dibujar_mano(), que usa
-mordida_cera.py (cap06_r18).
-
-Lo que se mueve: los dedos aprietan (se cierran un poquito), la patita se
-mueve y la luz roja late.
-"""
+"""FONDO DIBUJADO CON CODIGO: UNA PATITA DE ESCARABAJO Y UNOS DEDOS DEMASIADO LARGOS."""
 
 import math
 
@@ -31,9 +17,7 @@ LUPA = (560, 78, 54)                     # centro y radio del circulo con la boc
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTES COMPARTIDAS CON mordida_cera.py
-# --------------------------------------------------
 
 def crear_fondo_cerca() -> pygame.Surface:
 
@@ -76,9 +60,7 @@ def dibujar_mano(lienzo: pygame.Surface, muneca: tuple, angulo: float, largo: in
         pygame.draw.circle(lienzo, (150, 30, 40), (int(puntos[-1][0]), int(puntos[-1][1])), 3)
 
 
-# --------------------------------------------------
 # ESTA ESCENA
-# --------------------------------------------------
 
 def dibujar_brazo_coraline(lienzo: pygame.Surface) -> None:
 

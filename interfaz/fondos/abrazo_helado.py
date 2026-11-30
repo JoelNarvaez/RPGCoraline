@@ -1,16 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "GRACIAS". UN ABRAZO HELADO Y UN GOLPE DEL OTRO LADO.
-
-El salon de verdad de noche (manos_fantasma.py), de cerca, con la puerta
-pequena ya cerrada. Coraline, de espaldas a la puerta, susurra "gracias": las manos de
-los ninos fantasma le aprietan los hombros un momento, como un abrazo, y los
-tres se van desvaneciendo hacia arriba. De pronto, algo del otro lado golpea
-la puerta una vez ("TOC"): la puerta salta, sale polvo y Coraline se
-sobresalta. Se usa en cap11_r15.
-
-Lo que se mueve (ciclo de 7 s): los fantasmas que abrazan y se desvanecen
-subiendo, el brillo de sus manos, el susurro y luego el golpe con su "TOC",
-el polvo y el salto de la puerta.
-"""
+"""FONDO DIBUJADO CON CODIGO: "GRACIAS". UN ABRAZO HELADO Y UN GOLPE DEL OTRO LADO."""
 
 import math
 

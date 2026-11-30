@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: UNA JIRAFA (O UN SOMBRERO)... O ALGO CON OJOS DE BOTON.
-
-La sala de las actrices (sala_ramas.py). Cada vecina lee la taza a su
-manera, y cada una tiene su nube: la de la senorita Spink cambia entre una
-jirafa y un sombrero (buena suerte); la de la senorita Forcible, palida,
-muestra algo con muchas patas y dos ojos brillantes como botones. Se usa en
-cap02_r21.
-
-Lo que se mueve: la nube de Spink cambia de dibujo (cada 2 s), las patas del
-bicho de Forcible se mueven y sus botones brillan; parpadeos.
-"""
+"""FONDO DIBUJADO CON CODIGO: UNA JIRAFA (O UN SOMBRERO)... O ALGO CON OJOS DE BOTON."""
 
 import math
 

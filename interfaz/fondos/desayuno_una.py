@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: DESAYUNO PARA UNA.
-
-La otra cocina (otra_cocina.py) en la mañana, vacia: no hay nadie. En la
-mesa esta servido el desayuno favorito de Coraline, para una sola persona
-(la torre de hot cakes con miel y el chocolate de desayuno_otra_madre.py) y
-un vaso de jugo tan frio que el vidrio esta sudando. La silla de enfrente
-esta vacia. Coraline lo mira desde la puerta, con la bata puesta.
-Se usa en cap06_r07.
-
-Lo que se mueve: la miel que escurre, el vapor del chocolate, las gotitas
-frias del vaso y un brillo que pasa por la mesa.
-"""
+"""FONDO DIBUJADO CON CODIGO: DESAYUNO PARA UNA."""
 
 import math
 

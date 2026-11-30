@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LOS FANTASMAS LE CUENTAN QUE LES QUITARON EL ALMA.
-
-Los tres ninos fantasma de hueco_espejo.py se acercan a Coraline. El de capa
-piensa en sus almas: en una nube palida aparecen tres canicas de vidrio, las
-almas que la otra madre escondio en algun lugar de la casa (Coraline las va
-a encontrar en los capitulos 8 y 10). Se usa en cap07_n03 y en su rama
-cap07_r03.
-
-Lo que se mueve: los fantasmas flotan, las canicas brillan una por una y el
-remolino de color dentro de cada canica da vueltas.
-"""
+"""FONDO DIBUJADO CON CODIGO: LOS FANTASMAS LE CUENTAN QUE LES QUITARON EL ALMA."""
 
 import math
 

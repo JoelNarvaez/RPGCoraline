@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: A LOS TREINTA PASOS, LA PIEDRA SE VUELVE ALFOMBRA.
-
-Adentro del pasillo de piedra, visto hacia el fondo (las paredes de
-pasillo_oscuro.py, de cerca). Coraline guardo la piedra y camina contando con
-los ojos cerrados: los numeros salen uno por uno ("28", "29", "30"). Al
-llegar a treinta, el piso de piedra se va cubriendo de una alfombra roja con
-dibujos, y del fondo llega olor a comida y una luz calida de cocina. Se usa
-en cap03_r19.
-
-Lo que se mueve (ciclo de 8 s): los numeros, la alfombra que avanza por el
-piso, la luz que se calienta y los rizos de olor.
-"""
+"""FONDO DIBUJADO CON CODIGO: A LOS TREINTA PASOS, LA PIEDRA SE VUELVE ALFOMBRA."""
 
 import math
 

@@ -1,16 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE HUYE DEL TEATRO CON DOS ALMAS.
-
-El teatro abandonado de teatro_abandonado.py. Coraline ya tiene las dos
-canicas, que le brillan en la mano, y corre por el pasillo hacia la salida.
-Todos los perros del publico la miran con ojos rojos, sin moverse, y la
-criatura del escenario avanza un poco hacia la orilla. La voz de la nina
-fantasma le grita que huya: una burbuja palida con un signo de admiracion.
-Se usa en cap08_n05 y en su rama cap08_r05.
-
-Lo que se mueve: Coraline que da saltitos al correr, las rayitas de
-velocidad, las canicas que brillan, la criatura que avanza y se regresa, los
-ojos rojos de los perros y la burbuja del grito que late.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE HUYE DEL TEATRO CON DOS ALMAS."""
 
 import math
 
@@ -43,9 +31,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_coraline(lienzo: pygame.Surface, tiempo: float) -> None:
 

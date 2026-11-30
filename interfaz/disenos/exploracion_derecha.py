@@ -1,9 +1,4 @@
-"""DISENO EXPLORACION_DERECHA: IGUAL QUE EXPLORACION, PERO CON LOS PANELES A LA DERECHA.
-
-Para que no todas las escenas tengan la accion del mismo lado. Se usa junto
-con "espejo": true en el nodo, que voltea el fondo dibujado: asi lo importante
-de la escena queda a la izquierda y el texto a la derecha.
-"""
+"""DISENO EXPLORACION_DERECHA: IGUAL QUE EXPLORACION, PERO CON LOS PANELES A LA DERECHA."""
 
 import pygame
 

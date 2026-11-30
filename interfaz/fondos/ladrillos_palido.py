@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: DETRAS DE LA PUERTA SOLO HAY LADRILLOS... CASI.
-
-El salon de verdad (salon_puerta.py) ya de noche: luz azul fria y la cocina
-con su foco calido. La puerta chiquita esta abierta y detras solo hay
-ladrillos rojos (los de salon_ladrillos.py). Coraline la mira con la llave
-negra en la mano. Cada tanto, por un segundo, algo palido se asoma entre los
-ladrillos: unos dedos blancos y un brillo de boton. Se usa en cap04_r06.
-
-Lo que se mueve: los dedos palidos (medio segundo cada 6 segundos), el
-destello de la llave negra y el polvo del salon.
-"""
+"""FONDO DIBUJADO CON CODIGO: DETRAS DE LA PUERTA SOLO HAY LADRILLOS... CASI."""
 
 import math
 

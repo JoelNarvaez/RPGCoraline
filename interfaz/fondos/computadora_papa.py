@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA COMPUTADORA DEL PAPA, CON UNA FRASE A MEDIAS.
-
-Acercamiento al escritorio del estudio del papa, a oscuras. La computadora
-sigue prendida: en la pantalla hay un documento a medio escribir y la ultima
-linea dice "CORALINE, ¿YA VISTE DONDE..." y nada mas. El cursor parpadea.
-La luz azul de la pantalla alumbra la taza de lapices, las hojas sueltas y,
-en el vidrio, se refleja la silueta de Coraline. Se usa en cap04_r22.
-
-Lo que se mueve: el cursor que parpadea, el brillo de la pantalla y la
-lluvia en la ventana de atras.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA COMPUTADORA DEL PAPA, CON UNA FRASE A MEDIAS."""
 
 import math
 

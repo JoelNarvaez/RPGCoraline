@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA MARCA EN LA PALMA. YA ES DE MANANA.
-
-Muy de cerca, sobre la colcha de parches de Coraline (bolsillos_vacios.py),
-con la luz clara de la manana que entra por la ventana. La mano de Coraline
-se abre despacio: durmio con la llave apretada en el puno y en la palma le
-quedo marcada, rojita, la forma de la llave con sus dientes. La llave negra
-descansa junto a la mano, con su cordel. Se usa en cap12_r10.
-
-Lo que se mueve: los dedos que se abren y se estiran, la marca que late un
-poquito, el destello de la llave y las motitas en el rayo de sol.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA MARCA EN LA PALMA. YA ES DE MANANA."""
 
 import math
 

@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: UNAS EN LA MADERA. CORALINE ABRE EL CAJON DE NOCHE.
-
-El cuarto de Coraline de noche (valentia_gato.py), con la cama vacia y la
-colcha revuelta: no puede dormir pensando en la llave. Se levanto en
-pijama y abre el cajon de su comoda, donde la llave negra brilla. Mientras, por
-todo el piso se oye un ruidito de unas en la madera: rasguitos y "TIC" que
-aparecen debajo de la cama y junto a la puerta. Se usa en cap12_r02.
-
-Lo que se mueve: el brillo de la llave en el cajon, los rasguitos y los
-"TIC" que aparecen en distintos lugares y las orejas atentas de Coraline.
-"""
+"""FONDO DIBUJADO CON CODIGO: UNAS EN LA MADERA. CORALINE ABRE EL CAJON DE NOCHE."""
 
 import math
 

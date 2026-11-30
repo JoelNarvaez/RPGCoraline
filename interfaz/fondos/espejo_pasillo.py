@@ -1,17 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL GATO SE SIENTA FRENTE AL ESPEJO DEL PASILLO.
-
-El gato negro entra a la casa y se sienta frente al espejo de cuerpo entero
-del pasillo, como si quisiera que Coraline mirara ahi. Es el pasillo de su
-casa de verdad, de dia y con luz gris (de noche se ve en pasillo_noche.py).
-Coraline viene del lado de la cocina. El gato es el de personajes.py. Se usa
-en cap05_n03 y en sus ramas cap05_r03 y cap05_r04.
-
-espejo_padres.py usa este mismo pasillo y este mismo espejo (dibujar_pasillo,
-dibujar_marco, ESPEJO y VIDRIO) para cuando aparecen los papas.
-
-Lo que se mueve: un reflejo de luz cruza el vidrio, el gato parpadea despacio
-y flotan motitas de polvo.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL GATO SE SIENTA FRENTE AL ESPEJO DEL PASILLO."""
 
 import math
 
@@ -41,9 +28,7 @@ COLOR_VIDRIO_ABAJO = (70, 80, 92)
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTE FIJA
-# --------------------------------------------------
 
 def dibujar_pasillo(lienzo: pygame.Surface) -> None:
 
@@ -145,9 +130,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE (TAMBIEN LO USA espejo_padres.py)
-# --------------------------------------------------
 
 def dibujar_destello(lienzo: pygame.Surface, tiempo: float) -> None:
 

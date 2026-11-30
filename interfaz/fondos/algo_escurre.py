@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: ALGO PEQUENO Y OSCURO SE ESCURRE POR LA ALFOMBRA.
-
-El pasillo de noche (pasillo_noche.py). Coraline camina descalza hacia el
-salon en penumbra. Una cosa pequena y negra, con un puntito rojo de ojo,
-cruza corriendo por el piso desde la puerta de su cuarto hasta la entrada
-del salon y se mete en lo oscuro. Coraline contiene la respiracion: se queda
-quieta y le salen las rayitas del susto. Se usa en cap01_r07.
-
-Lo que se mueve (ciclo de 5 s): la cosa que cruza con rayas de velocidad, el
-susto de Coraline cuando pasa, las nubes de la ventana.
-"""
+"""FONDO DIBUJADO CON CODIGO: ALGO PEQUENO Y OSCURO SE ESCURRE POR LA ALFOMBRA."""
 
 import pygame
 

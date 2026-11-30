@@ -1,24 +1,4 @@
-"""PARTES COMPARTIDAS POR LOS FONDOS DE LAS RAMAS DEL CAPITULO 11.
-
-Todo se arma con lo que ya existe (salon_otro.py, aranazo_huida.py,
-manos_fantasma.py, personajes.py, detalles_ramas.py y partes_ramas.py); aqui
-solo estan las piezas que se repiten en varias ramas del ultimo truco:
-
-- salon(): el salon de la otra madre ya pintado (cerrada, ladrillos o
-  pasillo), guardado para no volver a pintarlo.
-- mano_larga(): el brazo y la mano de la otra madre con los dedos largos y
-  las unas rojas (tamborilea, agarra o se abre).
-- gato_volando(): el gato negro en pleno salto, con las patas y las unas
-  por delante.
-- otra_madre_insecto(): la otra madre como es de verdad al final:
-  altisima, flaca como insecto y con el pelo que se mueve solo.
-- canica(): una de las tres almas (la canica de bolsillos_vacios.py).
-- cara_de_cerca(): un personaje que ya existe, agrandado para un recuadro.
-- recuadro(): el marco de un recuadro de acercamiento (como en las
-  historietas).
-
-Lo que ya existia no cambio.
-"""
+"""PARTES COMPARTIDAS POR LOS FONDOS DE LAS RAMAS DEL CAPITULO 11."""
 
 import math
 
@@ -40,9 +20,7 @@ ALMAS = [(120, 170, 220), (220, 120, 110), (130, 200, 150)]   # los colores de l
 CAPAS = {}
 
 
-# --------------------------------------------------
 # EL SALON YA PINTADO
-# --------------------------------------------------
 
 def salon(puerta: str) -> pygame.Surface:
 
@@ -56,9 +34,7 @@ def salon(puerta: str) -> pygame.Surface:
     return CAPAS[puerta].copy()
 
 
-# --------------------------------------------------
 # LA MANO DE DEDOS LARGOS
-# --------------------------------------------------
 
 def mano_larga(lienzo: pygame.Surface, hombro: tuple, mano: tuple, tiempo: float,
                abierta: float = 0.0, tamborilea: bool = False,
@@ -289,9 +265,7 @@ def mano_larga(lienzo: pygame.Surface, hombro: tuple, mano: tuple, tiempo: float
     # UNIR LA MANO CON EL RESTO DEL DIBUJO
     pegar_con_contorno(lienzo, capa)
 
-# --------------------------------------------------
 # EL GATO EN PLENO SALTO
-# --------------------------------------------------
 
 def gato_volando(lienzo: pygame.Surface, centro: tuple, hacia_derecha: bool, tiempo: float, tamano: int = 1) -> None:
 
@@ -337,18 +311,13 @@ def gato_volando(lienzo: pygame.Surface, centro: tuple, hacia_derecha: bool, tie
     lienzo.blit(capa, (centro[0] - capa.get_width() // 2, centro[1] - capa.get_height() // 2))
 
 
-# --------------------------------------------------
 # LA OTRA MADRE COMO ES DE VERDAD
-# --------------------------------------------------
 
 def otra_madre_insecto(lienzo: pygame.Surface, x: int, y_piso: int, alto: int, tiempo: float,
                        con_botones: bool = True, brazos: float = 0.0) -> None:
 
     """ALTISIMA Y FLACA COMO UN INSECTO: CUERPO COMO CAPARAZON, PIERNAS Y BRAZOS COMO PATAS,
-    LA CARA LARGA Y PALIDA Y EL PELO NEGRO QUE SE MUEVE SOLO. x ES EL CENTRO DE SUS PIES.
-
-    brazos: 0 = colgando, 1 = estirados hacia la izquierda (se lanza).
-    """
+    LA CARA LARGA Y PALIDA Y EL PELO NEGRO QUE SE MUEVE SOLO. x ES EL CENTRO DE SUS PIES."""
 
     capa = capa_vacia()
     piel = mezclar(PIEL, (214, 218, 224), 0.55)          # ya casi sin color
@@ -425,9 +394,7 @@ def otra_madre_insecto(lienzo: pygame.Surface, x: int, y_piso: int, alto: int, t
         personajes.dibujar_botones(lienzo, [(x - 5, cabeza.y + 12), (x + 5, cabeza.y + 12)], tiempo, False, True)
 
 
-# --------------------------------------------------
 # COSITAS
-# --------------------------------------------------
 
 def canica(lienzo: pygame.Surface, centro: tuple, cual: int, tiempo: float) -> None:
 

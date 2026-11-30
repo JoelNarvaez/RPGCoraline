@@ -1,10 +1,4 @@
-"""PARTES DEL SALON CON LA PUERTA ABIERTA A LOS LADRILLOS (RAMAS DEL CAPITULO 1).
-
-Las ramas cap01_r20 a r23 pasan en el salon de salon_puerta.py con la puerta
-pequena abierta y la pared de ladrillos de salon_ladrillos.py. crear_salon()
-arma todo eso con la mama (sprite de personajes.py, en vez del viejo) y la
-Coraline chica, en las posiciones que pida cada escena.
-"""
+"""PARTES DEL SALON CON LA PUERTA ABIERTA A LOS LADRILLOS (RAMAS DEL CAPITULO 1)."""
 
 import pygame
 

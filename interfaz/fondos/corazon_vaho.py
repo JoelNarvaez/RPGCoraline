@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: UN CORAZONCITO EN EL VAHO.
-
-El mismo espejo de cerca de vaho_espejo.py. En lo poco que queda de vaho
-aparece, muy debil, un corazoncito dibujado con un dedo desde el otro lado
-del vidrio, y luego se borra tambien. Abajo, en el reflejo, se ve la sombra
-de Coraline secandose los ojos (una lagrimita). Se usa en cap05_r25.
-
-Lo que se mueve: el corazon se dibuja trazo por trazo, se queda un momento
-y se desvanece (ciclo de 8 s); la lagrimita resbala por el vidrio.
-"""
+"""FONDO DIBUJADO CON CODIGO: UN CORAZONCITO EN EL VAHO."""
 
 import math
 

@@ -1,25 +1,4 @@
-"""PARTES COMPARTIDAS POR LOS FONDOS DE LAS RAMAS DE LOS CAPITULOS 4, 5 Y 6.
-
-Aqui solo hay cosas chiquitas que se repiten en muchas escenas de las ramas,
-para no copiarlas en cada archivo:
-
-- burbuja() y nube(): globos de dialogo y de pensamiento con contorno.
-- letras(): letras de pixel de 3 x 5 (para listas, pantallas y letreros).
-- luz(): la luz redonda de pintura.py, guardada para lo que se mueve.
-- marcas de manga: enojo, sorpresa, gotita de nervios, lineas de movimiento,
-  ondas de sonido, corazoncito y aplausos.
-- acercar(): dibuja a un personaje que ya existe en personajes.py y lo agranda
-  para las escenas de cerca, sin dibujarlo de nuevo.
-- sprite_bata(): Coraline con su bata vieja (la pijama de pasillo_noche.py
-  con otros colores).
-- dibujar_sprite() y coraline_corre(): para poner sprites con su sombra.
-- silueta_punteada(): la orilla punteada de alguien que no esta (el gato).
-- camara(), borroso() y desplazado(): acercamientos, desenfoque y mover
-  algo que se dibuja en un lugar fijo.
-
-Lo que ya existia no cambio: todo se arma con personajes.py, pintura.py y
-pasillo_noche.py.
-"""
+"""PARTES COMPARTIDAS POR LOS FONDOS DE LAS RAMAS DE LOS CAPITULOS 4, 5 Y 6."""
 
 import math
 
@@ -37,9 +16,7 @@ COLOR_ENOJO = (200, 50, 60)
 SPRITES = {}
 
 
-# --------------------------------------------------
 # GLOBOS
-# --------------------------------------------------
 
 def burbuja(lienzo: pygame.Surface, rect: pygame.Rect, punta: tuple, color: tuple = COLOR_BURBUJA) -> None:
 
@@ -88,9 +65,7 @@ def nube(lienzo: pygame.Surface, rect: pygame.Rect, hacia: tuple, color: tuple =
     pegar_con_contorno(lienzo, capa)
 
 
-# --------------------------------------------------
 # LETRAS DE PIXEL (3 x 5)
-# --------------------------------------------------
 
 LETRAS = {
     "A": ["###", "#.#", "###", "#.#", "#.#"], "B": ["##.", "#.#", "##.", "#.#", "##."],
@@ -132,10 +107,7 @@ def ancho_letras(texto: str, escala: int = 1) -> int:
 
 def letras(lienzo: pygame.Surface, texto: str, x: int, y: int, color: tuple, escala: int = 1) -> int:
 
-    """ESCRIBE texto CON LETRAS DE PIXEL DE 3 x 5 (CADA PIXEL MIDE escala). REGRESA DONDE TERMINO.
-
-    Las vocales con acento llevan una rayita arriba. Lo que no se conoce se deja en blanco.
-    """
+    """ESCRIBE texto CON LETRAS DE PIXEL DE 3 x 5 (CADA PIXEL MIDE escala). REGRESA DONDE TERMINO."""
 
     for letra in texto.upper():
 
@@ -155,9 +127,7 @@ def letras(lienzo: pygame.Surface, texto: str, x: int, y: int, color: tuple, esc
     return x
 
 
-# --------------------------------------------------
 # MARCAS DE MOVIMIENTO Y DE EMOCION
-# --------------------------------------------------
 
 def marca_enojo(lienzo: pygame.Surface, x: int, y: int, color: tuple = COLOR_ENOJO) -> None:
 
@@ -246,11 +216,7 @@ LUCES = {}
 
 def luz(lienzo: pygame.Surface, centro: tuple, radio: int, color: tuple, fuerza: int) -> None:
 
-    """LO MISMO QUE brillo() DE pintura.py, PERO LA LUZ SE CALCULA UNA SOLA VEZ Y SE GUARDA.
-
-    brillo() pinta pixel por pixel; para lo que se mueve en cada cuadro es mejor
-    usar esta. La fuerza se redondea de 4 en 4 para no guardar demasiadas.
-    """
+    """LO MISMO QUE brillo() DE pintura.py, PERO LA LUZ SE CALCULA UNA SOLA VEZ Y SE GUARDA."""
 
     if radio <= 0 or fuerza <= 0:
         return
@@ -292,9 +258,7 @@ def reflector(lienzo: pygame.Surface, centro_abajo: tuple, ancho_abajo: int, col
     lienzo.blit(capa, (0, 0))
 
 
-# --------------------------------------------------
 # PERSONAJES DE CERCA
-# --------------------------------------------------
 
 def acercar(dibujo, recorte: pygame.Rect, factor: int) -> pygame.Surface:
 
@@ -376,9 +340,7 @@ def coraline_corre(lienzo: pygame.Surface, x: int, y_piso: int, hacia_derecha: b
     lineas_movimiento(lienzo, detras, y_piso - 70 - salto, 50, not hacia_derecha, (230, 226, 236))
 
 
-# --------------------------------------------------
 # CORALINE CON SU BATA VIEJA
-# --------------------------------------------------
 
 BATA = (150, 170, 120)            # verde seco, muy usada
 BATA_SOMBRA = (114, 132, 92)

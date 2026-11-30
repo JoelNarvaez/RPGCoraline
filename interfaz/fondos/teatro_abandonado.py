@@ -1,18 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL TEATRO DE LAS VECINAS, ABANDONADO.
-
-Es el teatro de teatro_vecinas.py (cap04, de Wendy), pero oscuro, frio y
-lleno de telaranas. Una telarana enorme cruza el escenario y tiene pegada la
-segunda canica. En el escenario se mueve algo enorme y palido, hecho de dos
-cuerpos pegados (lo que queda de las otras Spink y Forcible). Los perros del
-publico estan quietos y solo les brillan los ojos. Coraline mira desde el
-pasillo. Se usa en cap08_n04 y en su rama cap08_r04.
-
-huida_teatro.py (cap08_n05) usa este mismo teatro (crear_base,
-dibujar_perros_quietos, criatura y las posiciones).
-
-Lo que se mueve: la criatura que respira, un brillo que recorre la telarana,
-la canica pegada que destella, los ojos de los perros y el polvo.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL TEATRO DE LAS VECINAS, ABANDONADO."""
 
 import math
 
@@ -43,9 +29,7 @@ COLOR_TELARANA = (196, 200, 210)
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTE FIJA (TAMBIEN LA USA huida_teatro.py)
-# --------------------------------------------------
 
 def dibujar_telarana(lienzo: pygame.Surface, centro: tuple, radio: int, desde: float, hasta: float) -> None:
 
@@ -167,9 +151,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE (TAMBIEN LO USA huida_teatro.py)
-# --------------------------------------------------
 
 def dibujar_criatura(lienzo: pygame.Surface, tiempo: float, avance: int) -> None:
 

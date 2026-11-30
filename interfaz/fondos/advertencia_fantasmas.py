@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LOS FANTASMAS LE ADVIERTEN QUE LA OTRA MADRE SIEMPRE GANA.
-
-En el hueco detras del espejo (hueco_espejo.py) los tres fantasmas se ven mas
-debiles y parpadean, como si se fueran a apagar. A Coraline se le encoge el
-estomago, pero se acuerda de su papa y las avispas: el recuerdo sale en la
-misma nube de valentia_gato.py (cap05_n05). Se usa en cap07_n04 y en su rama
-cap07_r04.
-
-Lo que se mueve: los fantasmas que se apagan y se prenden, las avispas que
-zumban alrededor del papa del recuerdo y la Coraline chiquita que corre.
-"""
+"""FONDO DIBUJADO CON CODIGO: LOS FANTASMAS LE ADVIERTEN QUE LA OTRA MADRE SIEMPRE GANA."""
 
 import math
 

@@ -1,17 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL OTRO CUARTO VISTO A TRAVES DE LA PIEDRA.
-
-Se ve desde los ojos de Coraline: el tapete con los juguetes regados de
-caja_juguetes.py, de cerca (el cuarto agrandado x2). Coraline sostiene la
-piedra con agujero (piedra.py) frente a su ojo, con la mano del guante azul
-agarrando una esquina. Afuera de la piedra todo tiene los colores bonitos y
-falsos del otro mundo; por el agujero se ve como es de verdad: gris, apagado
-y frio. Solo una cosa tiene color ahi adentro: la canica gris, que arde roja
-como una brasa. La piedra va recorriendo el tapete hasta que la encuentra.
-Se usa en cap08_n03 y en su rama cap08_r03.
-
-Lo que se mueve: la piedra que busca y se detiene en la canica (con un
-temblorcito de la mano) y la brasa que late y se aviva cuando la encuentra.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL OTRO CUARTO VISTO A TRAVES DE LA PIEDRA."""
 
 import math
 
@@ -42,9 +29,7 @@ COLOR_VERDAD = (150, 150, 172)      # el tinte frio de lo que se ve por la piedr
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTE FIJA
-# --------------------------------------------------
 
 def crear_capas() -> None:
 
@@ -80,9 +65,7 @@ def crear_capas() -> None:
     CAPAS["mascara"] = mascara
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def centro_de_la_piedra(tiempo: float) -> tuple:
 

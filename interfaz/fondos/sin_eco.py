@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: SU VOZ SUENA PLANA, SIN ECO.
-
-El mundo gris de mundo_gris.py. Coraline llama al gato con las manos en la
-boca: su globo "¡GATO!" sale con color, pero se va poniendo gris, se aplasta
-y se deshace. Las ondas de su voz no rebotan: avanzan un poco y se quedan
-planas, como rayas. Nadie contesta. Se usa en cap09_r17.
-
-Lo que se mueve (ciclo de 5 s): el grito que sale, se aplasta y se borra; las
-ondas que se aplanan; la ceniza y los arboles de papel.
-"""
+"""FONDO DIBUJADO CON CODIGO: SU VOZ SUENA PLANA, SIN ECO."""
 
 import pygame
 

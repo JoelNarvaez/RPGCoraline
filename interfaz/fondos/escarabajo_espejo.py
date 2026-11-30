@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA OTRA MADRE SE COME UN ESCARABAJO Y ABRE EL ESPEJO.
-
-Es el pasillo de espejo_otra_madre.py (cap06_n04), pero la luz se puso rojiza
-y oscura porque la otra madre se enojo. Saca un escarabajo de una bolsita de
-papel y se lo come. El vidrio del espejo esta abierto como una puerta y atras
-hay un hueco negro y frio: ahi va a encerrar a Coraline. Se usa en cap06_n05 y
-en su rama cap06_r05.
-
-Lo que se mueve: el escarabajo que patalea y desaparece en la boca (crac),
-el aire frio que sale del hueco, la oscuridad de adentro que late y el
-brillo de los botones.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA OTRA MADRE SE COME UN ESCARABAJO Y ABRE EL ESPEJO."""
 
 import math
 
@@ -32,9 +21,7 @@ X_CORALINE = 530
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTE FIJA
-# --------------------------------------------------
 
 def oscurecer(lienzo: pygame.Surface) -> None:
 
@@ -94,9 +81,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_escarabajo(lienzo: pygame.Surface, tiempo: float) -> None:
 

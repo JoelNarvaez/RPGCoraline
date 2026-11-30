@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: SOLO UNA PARED... Y LA MAMA SE LLEVA LA LLAVE.
-
-El salon con la puerta abierta a los ladrillos (ladrillos_partes.py). La
-mama aparece con cara de "te cache": en su globo, la casa partida en dos
-con una pared de ladrillos en medio (cuando dividieron la casa, taparon el
-paso). Le quita la llave a Coraline y, al rato, la llave ya esta otra vez colgada
-en el marco de la cocina, bien alto. Se usa en cap01_r20.
-
-Lo que se mueve (ciclo de 7 s): el globo, la llave en las manos de la mama
-y el destello de la llave ya colgada; el polvo del salon.
-"""
+"""FONDO DIBUJADO CON CODIGO: SOLO UNA PARED... Y LA MAMA SE LLEVA LA LLAVE."""
 
 import math
 

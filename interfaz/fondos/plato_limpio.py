@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: UN PLATO DEMASIADO LIMPIO.
-
-Muy de cerca, sobre el mantel de la otra cocina (el fondo desenfocado de
-aguja_cerca.py): el plato quedo limpio, brillante, como si nadie hubiera
-comido, con los cubiertos acomodados. A la derecha, la cara de Coraline (la
-de personajes.py agrandada) con la boca chueca y una rayita verde: siente un
-sabor raro. Se usa en cap06_r09.
-
-Lo que se mueve: los destellos del plato y la rayita del sabor raro que se
-retuerce.
-"""
+"""FONDO DIBUJADO CON CODIGO: UN PLATO DEMASIADO LIMPIO."""
 
 import math
 

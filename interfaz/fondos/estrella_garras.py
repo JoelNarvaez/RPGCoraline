@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: POR LA PIEDRA, LA RATA MAS GRANDE CARGA UNA ESTRELLA.
-
-Desde los ojos de Coraline, como en vista_piedra.py: el atico de las ratas
-al doble, con ratas negras por el piso. Por el agujero de la piedra las
-ratas se ven grises, flacas y cansadas... menos la mas grande, que brilla en
-las garras como si cargara una estrella. Se usa en cap10_r16.
-
-Lo que se mueve: las ratas que van y vienen por el piso (afuera y por la
-piedra), la piedra que las sigue y se queda en la grande, y la estrella que
-destella.
-"""
+"""FONDO DIBUJADO CON CODIGO: POR LA PIEDRA, LA RATA MAS GRANDE CARGA UNA ESTRELLA."""
 
 import math
 

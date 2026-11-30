@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE NO SE ATREVE Y EL GATO SE VA SOLO HACIA LA NADA.
-
-El fin del mundo de fin_del_mundo.py, pero Coraline se quedo atras, en la
-orilla del jardin, donde todavia hay pasto. El gato camina solo hacia la
-blancura y se va borrando poco a poco hasta desaparecer. Se usa en cap06_r02
-("espejo": true, como cap06_n02).
-
-Lo que se mueve: el gato avanza y se hace transparente (ciclo de 7 s), la
-blancura respira y unas motitas de pasto se deshacen.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE NO SE ATREVE Y EL GATO SE VA SOLO HACIA LA NADA."""
 
 import math
 

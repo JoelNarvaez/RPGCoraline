@@ -12,9 +12,7 @@ from interfaz.fondos import personajes
 CAPAS = {}
 
 
-# --------------------------------------------------
 # COLORES
-# --------------------------------------------------
 
 AZUL_PARED = (17, 43, 53)
 AZUL_OSCURO = (7, 19, 30)
@@ -28,9 +26,7 @@ NEGRO = (3, 7, 15)
 BLANCO = (170, 190, 180)
 
 
-# --------------------------------------------------
 # FONDO PRINCIPAL
-# --------------------------------------------------
 
 def crear_fijo():
 
@@ -56,9 +52,7 @@ def crear_fijo():
         ]
     )
 
-    # --------------------------------------------------
     # PAPEL TAPIZ
-    # --------------------------------------------------
 
     for x in range(25, 800, 100):
 
@@ -88,9 +82,7 @@ def crear_fijo():
                 ]
             )
 
-    # --------------------------------------------------
     # MARCOS DE LA PARED
-    # --------------------------------------------------
 
     pygame.draw.rect(
         lienzo,
@@ -133,9 +125,7 @@ def crear_fijo():
         (445, 125, 65, 100)
     )
 
-    # --------------------------------------------------
     # PUERTA DEL FONDO
-    # --------------------------------------------------
 
     pygame.draw.rect(
         lienzo,
@@ -177,9 +167,7 @@ def crear_fijo():
         7
     )
 
-    # --------------------------------------------------
     # PISO DE MADERA
-    # --------------------------------------------------
 
     pygame.draw.polygon(
         lienzo,
@@ -234,9 +222,7 @@ def crear_fijo():
     return lienzo
 
 
-# --------------------------------------------------
 # CARGAR IMAGEN DE CORALINE
-# --------------------------------------------------
 
 def cargar_rostro():
 
@@ -264,9 +250,7 @@ def cargar_rostro():
     return imagen
 
 
-# --------------------------------------------------
 # APARICION DE CORALINE
-# --------------------------------------------------
 
 def dibujar_retrato(lienzo, tiempo):
 
@@ -306,9 +290,7 @@ def dibujar_retrato(lienzo, tiempo):
     )
 
 
-# --------------------------------------------------
 # SOMBRAS QUE SALEN DE LAS PAREDES
-# --------------------------------------------------
 
 def dibujar_sombras(lienzo, tiempo):
 
@@ -365,9 +347,7 @@ def dibujar_sombras(lienzo, tiempo):
         )
 
 
-# --------------------------------------------------
 # OJOS ESCONDIDOS
-# --------------------------------------------------
 
 def dibujar_ojos(lienzo, tiempo):
 
@@ -407,9 +387,7 @@ def dibujar_ojos(lienzo, tiempo):
         )
 
 
-# --------------------------------------------------
 # PARTICULAS DEL PASILLO
-# --------------------------------------------------
 
 def dibujar_particulas(lienzo, tiempo):
 
@@ -426,9 +404,7 @@ def dibujar_particulas(lienzo, tiempo):
         )
 
 
-# --------------------------------------------------
 # CORALINE EN PRIMER PLANO
-# --------------------------------------------------
 
 def dibujar_coraline_corriendo(lienzo, tiempo):
 
@@ -462,9 +438,7 @@ def dibujar_coraline_corriendo(lienzo, tiempo):
     )
 
 
-# --------------------------------------------------
 # DIBUJO PRINCIPAL
-# --------------------------------------------------
 
 def dibujar(ventana):
 

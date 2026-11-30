@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL ESPEJO SE ABRE COMO UNA PUERTA.
-
-De cerca, el espejo del pasillo lila (espejo_otra_madre.py) con la luz
-rojiza de escarabajo_espejo.py: el vidrio esta abierto como una puerta y
-adentro hay un hueco oscuro de tablas viejas, que huele a humedad (gotas que
-caen y aire frio que sale). Coraline esta en la orilla, a punto de entrar, y
-la mano palida de dedos largos de la otra madre (la de dedos_largos.py) se
-apoya en su espalda. Se usa en cap06_r20.
-
-Lo que se mueve: las gotas que caen adentro, el aire frio, la oscuridad que
-late y los dedos que empujan un poquito.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL ESPEJO SE ABRE COMO UNA PUERTA."""
 
 import math
 

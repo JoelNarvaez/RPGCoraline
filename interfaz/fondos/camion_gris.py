@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: DE REGRESO EN EL CAMION, MAS GRIS QUE SU ROPA NUEVA.
-
-Adentro de un camion: los asientos verdes, el tubo para agarrarse y una
-ventana larga con la ciudad gris pasando y gotas de lluvia. Coraline va
-sentada junto a la ventana, mirando afuera, con una nubecita gris encima. La
-mama, en el asiento de adelante, ni voltea: no le habla en todo el camino.
-Se usa en cap03_r11.
-
-Lo que se mueve: los edificios grises que pasan (dos capas a distinta
-velocidad), las gotas que resbalan, el traqueteo del camion (todo brinca un
-pixel) y la nubecita de Coraline.
-"""
+"""FONDO DIBUJADO CON CODIGO: DE REGRESO EN EL CAMION, MAS GRIS QUE SU ROPA NUEVA."""
 
 import math
 

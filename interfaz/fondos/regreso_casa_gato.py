@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "PORQUE SOY UN GATO". JUNTOS REGRESAN A LA CASA.
-
-Coraline y el gato caminan juntos de regreso, saliendo de la blancura hacia
-la casa rosa (vista desde atras, completa), que se ve un poco mas adelante
-con su pasto y sus arboles. Detras de ellos el mundo se sigue borrando.
-Se usa en cap06_r23 ("espejo": true, como cap06_n02).
-
-Lo que se mueve: los dos caminan en su lugar (rebotan), la blancura respira
-y las motitas de pasto se deshacen detras de ellos.
-"""
+"""FONDO DIBUJADO CON CODIGO: "PORQUE SOY UN GATO". JUNTOS REGRESAN A LA CASA."""
 
 import math
 

@@ -1,17 +1,5 @@
 
-"""Punto de entrada del juego. Ejecutar con: python main.py
-
-Abre la ventana y corre el ciclo principal de pygame.
-En cada vuelta:
-1. Revisa los eventos.
-2. Actualiza la pantalla actual.
-3. Dibuja la pantalla actual.
-
-Cada pantalla vive en interfaz/ y tiene las mismas tres funciones:
-manejar_evento, actualizar y dibujar.
-
-Responsable: Persona A
-"""
+"""Punto de entrada del juego. Ejecutar con: python main.py"""
 
 import os
 import pygame
@@ -19,12 +7,14 @@ import pygame
 import config
 from juego import motor
 from interfaz import pantalla_menu
+from interfaz import pantalla_nombre
 from interfaz import pantalla_intro
 from interfaz import pantalla_juego
 from interfaz import pantalla_inventario
 from interfaz import pantalla_final
 from interfaz import pantalla_minijuego
 from interfaz import animaciones
+from interfaz import musica
 
 
 def crear_contexto() -> dict:
@@ -127,11 +117,7 @@ def crear_contexto() -> dict:
 
 
 def crear_ventana() -> pygame.Surface:
-    """Abre la ventana del juego.
-
-    Se dibuja siempre en ANCHO x ALTO; con SCALED, pygame lo agranda al tamaño
-    de la pantalla sin deformarlo y acomoda solo la posición del mouse.
-    """
+    """Abre la ventana del juego."""
 
     opciones: int = pygame.SCALED
     if config.PANTALLA_COMPLETA:
@@ -148,26 +134,34 @@ def manejar_evento(evento: pygame.event.Event, contexto: dict) -> None:
         pygame.display.toggle_fullscreen()
         return
 
+    # M QUITA O REGRESA LA MUSICA (MENOS AL ESCRIBIR EL NOMBRE, DONDE ES UNA LETRA)
+    if evento.type == pygame.KEYDOWN and evento.key == pygame.K_m and contexto["pantalla"] != "nombre":
+        musica.alternar_silencio(contexto)
+        if contexto.get("silencio", False):
+            animaciones.mostrar_mensaje(contexto, "Música: apagada (M)")
+        else:
+            animaciones.mostrar_mensaje(contexto, "Música: prendida (M)")
+        return
+
     pantalla: str = contexto["pantalla"]
     siguiente: str = ""
 
-    if pantalla == "intro":
-        siguiente = pantalla_intro.manejar_evento(evento, contexto)
-
-    elif pantalla == "menu":
-        siguiente = pantalla_menu.manejar_evento(evento, contexto)
-
-    elif pantalla == "juego":
-        siguiente = pantalla_juego.manejar_evento(evento, contexto)
-
-    elif pantalla == "inventario":
-        siguiente = pantalla_inventario.manejar_evento(evento, contexto)
-
-    elif pantalla == "final":
-        siguiente = pantalla_final.manejar_evento(evento, contexto)
-
-    elif pantalla == "minijuego":
-        siguiente = pantalla_minijuego.manejar_evento(evento, contexto)
+    # SELECCION MULTIPLE: CADA PANTALLA MANEJA SUS PROPIOS EVENTOS
+    match pantalla:
+        case "intro":
+            siguiente = pantalla_intro.manejar_evento(evento, contexto)
+        case "menu":
+            siguiente = pantalla_menu.manejar_evento(evento, contexto)
+        case "nombre":
+            siguiente = pantalla_nombre.manejar_evento(evento, contexto)
+        case "juego":
+            siguiente = pantalla_juego.manejar_evento(evento, contexto)
+        case "inventario":
+            siguiente = pantalla_inventario.manejar_evento(evento, contexto)
+        case "final":
+            siguiente = pantalla_final.manejar_evento(evento, contexto)
+        case "minijuego":
+            siguiente = pantalla_minijuego.manejar_evento(evento, contexto)
 
     if siguiente == "salir":
         contexto["salir"] = True
@@ -190,6 +184,9 @@ def actualizar(contexto: dict, dt: float) -> None:
     elif pantalla == "menu":
         pantalla_menu.actualizar(contexto, dt)
 
+    elif pantalla == "nombre":
+        pantalla_nombre.actualizar(contexto, dt)
+
     elif pantalla == "juego":
         pantalla_juego.actualizar(contexto, dt)
 
@@ -200,6 +197,7 @@ def actualizar(contexto: dict, dt: float) -> None:
         pantalla_minijuego.actualizar(contexto, dt)
 
     animaciones.avanzar_mensaje(contexto, dt)
+    musica.actualizar(contexto)
 
 
 def dibujar(ventana: pygame.Surface, contexto: dict) -> None:
@@ -214,6 +212,9 @@ def dibujar(ventana: pygame.Surface, contexto: dict) -> None:
 
     elif pantalla == "menu":
         pantalla_menu.dibujar(ventana, contexto)
+
+    elif pantalla == "nombre":
+        pantalla_nombre.dibujar(ventana, contexto)
 
     elif pantalla == "juego":
         pantalla_juego.dibujar(ventana, contexto)

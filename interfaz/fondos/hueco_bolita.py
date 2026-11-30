@@ -1,12 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE HECHA BOLITA DETRAS DEL ESPEJO.
-
-El hueco de hueco_espejo.py visto de cerca (al doble). Coraline sentada en el piso con las
-rodillas contra el pecho y los ojos cerrados. De la pared sale una manita
-palida, de nino, que busca la suya con mucho cuidado. Se usa en cap07_r01.
-
-Lo que se mueve: la manita que se acerca despacio, le roza la mano y se
-retira; Coraline tiembla un poquito cuando la toca, y el polvo del vidrio.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE HECHA BOLITA DETRAS DEL ESPEJO."""
 
 import math
 

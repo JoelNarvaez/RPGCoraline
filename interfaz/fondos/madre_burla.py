@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA OTRA MADRE SE RIE DEL BERRINCHE.
-
-La entrada de la otra casa (la de bienvenida_otra_madre.py), con la puerta
-al pasillo frio todavia abierta. La otra madre se tapa la boca y se rie
-bajito ("je je"), como de un berrinche de niña chiquita. En una nube cuenta
-su mentira: los papas de verdad se van con sus maletas, de espaldas. Coraline
-aprieta los puños, enojada. El gato sigue en su rincon. Se usa en cap05_r05.
-
-Lo que se mueve: la risa (letras que suben), la venita de enojo de Coraline,
-los botones de la otra madre y el gato que parpadea.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA OTRA MADRE SE RIE DEL BERRINCHE."""
 
 import math
 

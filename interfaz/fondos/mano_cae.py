@@ -1,16 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA MANO SALTA AL MANTEL Y CAE AL POZO.
-
-El mismo claro de te_pozo.py, pero mas de cerca: el pozo se ve grande, con el
-mantel de cuadros encima y las tacitas en las orillas. Coraline esta parada a
-un lado y estira el brazo: del cordel le cuelga la llave negra, justo encima
-del mantel, como carnada. La mano de la otra madre sale del pasto, salta
-hacia la llave... y el mantel cede: la mano se hunde en la boca del pozo con
-todo y tacitas. Se usa en cap13_n03 y en su rama cap13_r03.
-
-Lo que se mueve (ciclo de 7 segundos): el pasto que se agita, el salto de la
-mano en arco, el mantel que se hunde, las tacitas que caen, las rayitas de
-caida y la llave que se mece.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA MANO SALTA AL MANTEL Y CAE AL POZO."""
 
 import math
 

@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL PASILLO OSCURO VISTO POR LA PIEDRA.
-
-Se ve desde los ojos de Coraline, como en vista_piedra.py: la puerta abierta
-y el pasillo de pasillo_oscuro.py, de cerca (agrandados x2). Afuera de la
-piedra el pasillo se ve como siempre. Por el agujero se ve como es de verdad:
-gris, con las paredes que se inflan y desinflan como si respiraran, y al
-fondo, donde deberia estar la luz, solo un hueco gris. Se usa en cap03_r04 y
-cap03_r19.
-
-Lo que se mueve: la piedra recorre despacio el pasillo hasta el fondo y las
-costillas de las paredes laten.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL PASILLO OSCURO VISTO POR LA PIEDRA."""
 
 import math
 

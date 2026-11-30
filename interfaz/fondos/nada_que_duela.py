@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "COSITAS. NADA QUE DUELA. BUENO, CASI NADA".
-
-La entrada del otro departamento (despedida_otros.py). A Coraline se le
-enfria la mejilla (escarchita). En su globo: una aguja
-con hilo negro y dos botones (las "cositas"). Despues los dos se rien al
-mismo tiempo, igualito ("JA" de los dos, en el mismo instante). Se usa en
-cap03_r26.
-
-Lo que se mueve (ciclo de 6 s): el globo con la aguja que brilla, la
-escarcha en la mejilla, y la risa sincronizada de los dos.
-"""
+"""FONDO DIBUJADO CON CODIGO: "COSITAS. NADA QUE DUELA. BUENO, CASI NADA"."""
 
 import math
 

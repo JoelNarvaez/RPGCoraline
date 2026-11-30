@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA SENORITA SPINK SUBE RESOPLANDO: "EL TE YA ESTA SERVIDO".
-
-La sala de la tele (tele_ramas.py) con la puerta del departamento abierta a
-la izquierda. Tocaron ("TOC TOC") y es la senorita Spink, que subio la
-escalera resoplando (nubecitas de aire) para decir que el te ya esta servido
-y que no acepta un no. La mama se rie ("JA") y Coraline va a bajar. Se usa
-en cap02_r18.
-
-Lo que se mueve (ciclo de 6 s): el "TOC TOC" al principio, los resoplidos de
-Spink, su globo con una tetera, la risa de la mama y el vapor del cafe.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA SENORITA SPINK SUBE RESOPLANDO: "EL TE YA ESTA SERVIDO"."""
 
 import math
 

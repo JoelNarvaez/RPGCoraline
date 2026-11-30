@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL JARDIN DE LA OTRA CASA, COMO RECIEN PINTADO.
-
-Coraline ignora al gato y sigue de largo. Es la misma casa de exterior_gato,
-pero mas brillante: colores mas vivos, brillitos de pintura fresca en la
-fachada y el pasto. Coraline camina hacia la izquierda sin voltear y el gato
-la sigue de lejos, brincando por el muro. Se usa en cap04_r01.
-
-Lo que se mueve: Coraline camina en su lugar (rebota), el gato brinca de un
-lado del muro al otro, los brillitos de pintura y los focos de la marquesina.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL JARDIN DE LA OTRA CASA, COMO RECIEN PINTADO."""
 
 import math
 

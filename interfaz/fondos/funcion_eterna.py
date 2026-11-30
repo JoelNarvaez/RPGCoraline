@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA FUNCION QUE SE REPITE PARA SIEMPRE.
-
-La funcion rara de teatro_funcion.py sigue en el escenario, pero ahora una
-flecha enorme da vueltas alrededor del arco: el truco sale mal, todos
-aplauden y vuelve a empezar. El perro de la fila de adelante lo explica con
-un globo que dice PARA SIEMPRE. Coraline ya va subiendo por el pasillo hacia
-el letrero verde de la salida. Se usa en cap04_r15.
-
-Lo que se mueve: la flecha que gira, el truco fallido, los aplausos y la luz
-de la salida.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA FUNCION QUE SE REPITE PARA SIEMPRE."""
 
 import math
 

@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EN LA OSCURIDAD, ALGO MOJADO SE ARRASTRA.
-
-El teatro abandonado (teatro_partes.py) casi a oscuras: Coraline apago la
-linterna. La criatura deja de taparse los ojos y se arrastra hacia ella muy
-despacio por el escenario, dejando un rastro que brilla de baba. Solo se
-alcanzan a ver su silueta palida, los ojos de los perros y a Coraline, con la
-gotita de nervios y la linterna apagada en la mano. Se usa en cap08_r14.
-
-Lo que se mueve: la criatura avanza y se regresa (ciclo de 9 s), el rastro
-brillante crece detras de ella, el "chap" del arrastre (ondas) y los ojos de
-los perros.
-"""
+"""FONDO DIBUJADO CON CODIGO: EN LA OSCURIDAD, ALGO MOJADO SE ARRASTRA."""
 
 import math
 

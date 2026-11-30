@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "LOS GUARDA DONDE NADIE MIRA DOS VECES".
-
-El sotano con lo que queda del otro padre (padre_derretido.py), ya con un
-solo boton. Balbucea que no sabe donde estan los papas de Coraline: en su
-nube se ve un ojo que mira una vez... y luego se cierra (nadie mira dos
-veces). Se le cae otro pedazo de cara, que gotea al piso. Se usa en
-cap09_r04.
-
-Lo que se mueve: la nube (el ojo mira, parpadea y se queda cerrado; ciclo de
-5 s), el pedazo de cara que escurre y cae, la masa que tiembla y el foco.
-"""
+"""FONDO DIBUJADO CON CODIGO: "LOS GUARDA DONDE NADIE MIRA DOS VECES"."""
 
 import pygame
 

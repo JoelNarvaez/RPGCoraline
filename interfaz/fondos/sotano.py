@@ -1,19 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL SOTANO Y LO QUE QUEDA DEL OTRO PADRE.
-
-Un sotano bajito de piedra humeda, con vigas, un estante de botellas rotas
-(huele a vino agrio), un pan con moho y un foco que cuelga de su cable. La
-escalera baja desde la puerta, arriba a la derecha. En medio hay un monton de
-cortinas viejas y debajo asoma un pie palido. Coraline acaba de bajar y lo
-mira desde el ultimo escalon. Se usa en cap09_n03 y en su rama cap09_r03.
-
-Tambien son las partes de padre_derretido.py (cap09_n04), sotano_cazando.py
-(cap09_m01) y del minijuego escalera_sotano: el cuarto (dibujar_sotano), la
-escalera (punto_escalera) y la criatura (dibujar_padre_derretido), que es
-el otro padre convertido en una masa blanca y blanda con dos botones.
-
-Lo que se mueve: el foco que se mece y mueve la luz, el monton de cortinas
-que respira, el pie que tiembla, las moscas del pan y una gota que cae.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL SOTANO Y LO QUE QUEDA DEL OTRO PADRE."""
 
 import math
 
@@ -46,9 +31,7 @@ X_CORALINE = 548
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTES (TAMBIEN LAS USAN LAS DEMAS ESCENAS DEL SOTANO Y EL MINIJUEGO)
-# --------------------------------------------------
 
 def punto_escalera(avance: float) -> tuple:
 
@@ -149,11 +132,7 @@ def dibujar_foco(lienzo: pygame.Surface, tiempo: float) -> None:
 def dibujar_padre_derretido(lienzo: pygame.Surface, x: int, y_piso: int, tiempo: float,
                              alto: int, brazos: bool, botones: int) -> None:
 
-    """LO QUE QUEDA DEL OTRO PADRE: UNA MASA BLANCA Y BLANDA QUE TIEMBLA, CON BOTONES POR OJOS.
-
-    alto: que tan levantado esta (20 = echado, 90 = de pie). brazos: si estira dos
-    brazos blandos tanteando. botones: cuantos botones le quedan (2 o 1).
-    """
+    """LO QUE QUEDA DEL OTRO PADRE: UNA MASA BLANCA Y BLANDA QUE TIEMBLA, CON BOTONES POR OJOS."""
 
     capa = capa_vacia()
     tiembla = math.sin(tiempo * 7) * 1.5
@@ -188,9 +167,7 @@ def dibujar_padre_derretido(lienzo: pygame.Surface, x: int, y_piso: int, tiempo:
     personajes.dibujar_botones(lienzo, ojos[:botones], tiempo, True)
 
 
-# --------------------------------------------------
 # ESTA ESCENA (cap09_n03)
-# --------------------------------------------------
 
 def dibujar_cortinas(capa: pygame.Surface, respira: int) -> None:
 

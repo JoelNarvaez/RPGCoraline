@@ -1,12 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE SE DEJA CAER, CANSADA DE GOLPEAR.
-
-El hueco de hueco_espejo.py visto de cerca (al doble). Coraline sentada en
-el piso con la espalda contra el vidrio, jadeando. Enfrente, el fantasma mas
-pequeno espera, paciente, y le pregunta "¿YA?". Se usa en cap07_r08.
-
-Lo que se mueve: el aliento que se ve en el frio, la gotita de cansancio, el
-fantasma que flota y su globo; Coraline asiente (rayitas sobre la cabeza).
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE SE DEJA CAER, CANSADA DE GOLPEAR."""
 
 import pygame
 

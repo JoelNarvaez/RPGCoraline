@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "LOS GATOS NO VIENEN CUANDO LOS LLAMAS".
-
-El pasillo del espejo con la luz rojiza de escarabajo_espejo.py, todavia con
-el espejo cerrado. La otra madre sonrie y tiene a Coraline agarrada del
-brazo. Coraline grita llamando al gato: su globo en zigzag lleva una carita
-de gato. Junto a la ventana del pasillo solo esta la silueta punteada del
-gato: no vino. Se usa en cap06_r19.
-
-Lo que se mueve: el grito tiembla y las ondas salen de Coraline, la silueta
-del gato aparece y se borra, y los botones de la otra madre brillan.
-"""
+"""FONDO DIBUJADO CON CODIGO: "LOS GATOS NO VIENEN CUANDO LOS LLAMAS"."""
 
 import math
 

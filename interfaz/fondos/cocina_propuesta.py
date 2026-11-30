@@ -1,15 +1,4 @@
-"""
-COCINA DEL OTRO DEPARTAMENTO.
-
-UNA COCINA CALIDA Y ELEGANTE QUE ESCONDE ALGO INQUIETANTE.
-LA OTRA MADRE RECIBE A CORALINE CON UNA CENA ESPECIAL.
-
-ELEMENTOS ANIMADOS:
-- VAPOR DEL POLLO.
-- FLAMA DE LA VELA.
-- BRILLO DE LOS OJOS DE BOTON.
-- PEQUENAS VARIACIONES DE ILUMINACION.
-"""
+"""COCINA DEL OTRO DEPARTAMENTO."""
 
 import math
 import pygame
@@ -23,9 +12,7 @@ from interfaz.fondos import personajes
 from interfaz.fondos import sala_actrices
 
 
-# --------------------------------------------------
 # POSICIONES
-# --------------------------------------------------
 
 Y_PISO = 300
 
@@ -38,9 +25,7 @@ VELA = (494, 222)
 CAPAS = {}
 
 
-# --------------------------------------------------
 # COLORES
-# --------------------------------------------------
 
 COLOR_PARED = (226, 186, 110)
 COLOR_PARED_CLARA = (245, 211, 145)
@@ -59,9 +44,7 @@ COLOR_PISO_CLARO = (236, 220, 196)
 COLOR_CONTORNO = (72, 43, 38)
 
 
-# --------------------------------------------------
 # PARED Y PAPEL TAPIZ
-# --------------------------------------------------
 
 def dibujar_pared(lienzo):
 
@@ -140,9 +123,7 @@ def dibujar_pared(lienzo):
     )
 
 
-# --------------------------------------------------
 # VENTANA
-# --------------------------------------------------
 
 def dibujar_ventana(lienzo):
 
@@ -259,9 +240,7 @@ def dibujar_ventana(lienzo):
     )
 
 
-# --------------------------------------------------
 # ALACENAS
-# --------------------------------------------------
 
 def dibujar_alacenas(lienzo):
 
@@ -396,9 +375,7 @@ def dibujar_alacenas(lienzo):
     )
 
 
-# --------------------------------------------------
 # OLLAS Y UTENSILIOS
-# --------------------------------------------------
 
 def dibujar_ollas(lienzo):
 
@@ -493,9 +470,7 @@ def dibujar_ollas(lienzo):
     )
 
 
-# --------------------------------------------------
 # PISO
-# --------------------------------------------------
 
 def dibujar_piso(lienzo):
 
@@ -532,9 +507,7 @@ def dibujar_piso(lienzo):
     )
 
 
-# --------------------------------------------------
 # MESA Y CENA
-# --------------------------------------------------
 
 def dibujar_mesa(lienzo):
 
@@ -696,9 +669,7 @@ def dibujar_mesa(lienzo):
     )
 
 
-# --------------------------------------------------
 # ILUMINACION FIJA
-# --------------------------------------------------
 
 def dibujar_iluminacion(lienzo):
 
@@ -731,9 +702,7 @@ def dibujar_iluminacion(lienzo):
     )
 
 
-# --------------------------------------------------
 # CONSTRUCCION DEL FONDO FIJO
-# --------------------------------------------------
 
 def crear_fijo():
 
@@ -926,9 +895,7 @@ def dibujar_cajita_botones(lienzo):
         2
     )
 
-# --------------------------------------------------
 # ANIMACIONES
-# --------------------------------------------------
 
 def dibujar_flama(lienzo, tiempo):
 
@@ -1002,9 +969,7 @@ def dibujar_luz_inquietante(lienzo, tiempo):
     )
 
 
-# --------------------------------------------------
 # DIBUJO PRINCIPAL
-# --------------------------------------------------
 
 def dibujar(ventana):
 

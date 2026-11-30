@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE SUBE AL ESCENARIO DEL TEATRO.
-
-El teatro de teatro_vecinas.py, pero Coraline esta parada en medio del
-escenario, bajo un reflector. Las dos actrices jovenes se detuvieron a media
-frase y la miran sin parpadear. Abajo, todos los perros gruñen al mismo
-tiempo, como un solo perro, con los ojos rojos. Se usa en cap04_r03.
-
-Lo que se mueve: los perros brincan todos juntos, las rayitas de gruñido
-salen al mismo tiempo y los focos del arco parpadean.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE SUBE AL ESCENARIO DEL TEATRO."""
 
 import math
 

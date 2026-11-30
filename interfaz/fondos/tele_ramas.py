@@ -1,13 +1,4 @@
-"""PARTES DE LA SALA DE LA TELE PARA LAS RAMAS DE LOS CAPITULOS 1 A 3.
-
-Muchas ramas pasan en la sala de sala_tele.py, con la mama de tele_mama.py
-(su taza de cafe) o con Coraline sola. Aqui esta lo que se repite:
-
-- crear_sala(): la sala (ventana, sofa y tele) con la tele apagada o
-  prendida, la mama (si se pide) y Coraline.
-- taza_y_vapor(): la taza de cafe en la mano de la mama con su vapor.
-- BOCA_MAMA: de donde salen los globos de la mama.
-"""
+"""PARTES DE LA SALA DE LA TELE PARA LAS RAMAS DE LOS CAPITULOS 1 A 3."""
 
 import math
 

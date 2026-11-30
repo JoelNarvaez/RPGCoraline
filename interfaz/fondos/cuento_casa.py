@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE LES CUENTA DE SU CASA.
-
-El hueco de hueco_espejo.py visto de cerca (al doble). Coraline les habla; en su nube aparece lo que cuenta: la casa rosa, el pozo del
-prado y los perritos de las vecinas. Los tres fantasmas la escuchan como si
-fuera el cuento mas bonito del mundo: brillan mas y les salen corazoncitos.
-Se usa en cap07_r14.
-
-Lo que se mueve: los perritos de la nube que
-brincan, los corazoncitos palidos que suben y los fantasmas que flotan.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE LES CUENTA DE SU CASA."""
 
 import math
 

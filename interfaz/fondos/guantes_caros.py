@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LOS GUANTES SON CARISIMOS (Y NADIE USA GUANTES VERDES).
-
-La tienda de ropa (tienda_partes.py). La mama ya esta formada en la caja,
-de espaldas, con las camisas grises. A los guantes verdes les cuelga una
-etiqueta enorme con "$$$" que se mece. Coraline los mira con la venita de
-terquedad: justo por eso los quiere. Se usa en cap03_r01.
-
-Lo que se mueve: la etiqueta que se mece, el brillo verde de los guantes, la
-lampara que falla y la venita de Coraline.
-"""
+"""FONDO DIBUJADO CON CODIGO: LOS GUANTES SON CARISIMOS (Y NADIE USA GUANTES VERDES)."""
 
 import math
 

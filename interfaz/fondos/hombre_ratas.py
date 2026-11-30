@@ -1,19 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL OTRO ANCIANO, HECHO DE RATAS.
-
-En el atico del otro mundo (atico_otro.py) espera el otro anciano: alto y
-flaco como el de verdad (atico_ratones.py), con bigote y ojos de boton, pero
-todo el cuerpo es un monton de ratas negras amontonadas con forma de hombre.
-Cada vez que habla se desarma: las ratas se caen desde la cabeza hasta los
-pies, corren por el piso y luego vuelven a trepar a su lugar.
-
-Coraline lo mira con la piedra en el ojo. En el circulo de arriba se ve lo que
-ella ve por el agujero: todo gris, menos algo que brilla como estrella junto a
-la puerta, en las garras de la rata mas grande. Se usa en cap10_n02 y en su
-rama cap10_r02.
-
-Lo que se mueve: las ratas del cuerpo (tiemblan, se caen y vuelven), los
-botones, la rata grande con la canica que brilla y los ojos rojos.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL OTRO ANCIANO, HECHO DE RATAS."""
 
 import math
 import random
@@ -42,9 +27,7 @@ CICLO = 9.0          # segundos: 5 entero, 2 se cae, 2 se vuelve a armar
 CAPAS = {}
 
 
-# --------------------------------------------------
 # EL CUERPO: UNA LISTA DE LUGARES, CADA UNO CON UNA RATA
-# --------------------------------------------------
 
 def dentro_del_cuerpo(x: int, y: int) -> bool:
 
@@ -168,9 +151,7 @@ def dibujar_cara(lienzo: pygame.Surface, tiempo: float) -> None:
             pygame.draw.line(lienzo, personajes.RATA_COLA, inicio, fin)
 
 
-# --------------------------------------------------
 # PARTE FIJA
-# --------------------------------------------------
 
 def dibujar_puerta(lienzo: pygame.Surface) -> None:
 
@@ -201,9 +182,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE VE POR LA PIEDRA
-# --------------------------------------------------
 
 def crear_vista_gris() -> pygame.Surface:
 

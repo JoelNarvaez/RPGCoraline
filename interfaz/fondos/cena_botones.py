@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "PIENSALO MIENTRAS CENAS".
-
-La cocina de cocina_propuesta.py, pero la otra madre ya no esta detras de la
-mesa: se acerco a Coraline y le acaricia el pelo con su mano larga. La mesa
-quedo a la derecha, servida para cenar, con la cajita de los botones abierta
-junto al plato. Se usa en cap04_r05.
-
-Lo que se mueve: la mano de la otra madre acaricia el pelo de Coraline, el
-vapor de la cena, la flama de la vela y los botones de la otra madre.
-"""
+"""FONDO DIBUJADO CON CODIGO: "PIENSALO MIENTRAS CENAS"."""
 
 import math
 

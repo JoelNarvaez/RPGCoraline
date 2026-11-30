@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: DETRAS DE LOS LADRILLOS, UNA CUCHARA CONTRA UNA OLLA.
-
-El salon de la puerta pequena (salon_partes.py) en penumbra y de cerca (al
-doble): de dia la puerta tallada era chiquita; ahora parece mas grande.
-Coraline pega la oreja a la madera y del otro lado, donde solo deberia haber
-ladrillos, se oye muy bajito "TIN... TIN..." (una cuchara contra una olla),
-en ondas pequenitas. Se usa en cap03_r15.
-
-Lo que se mueve: los "TIN" que aparecen y se desvanecen, las ondas que salen
-de la puerta, y una lucecita calida que asoma por la cerradura.
-"""
+"""FONDO DIBUJADO CON CODIGO: DETRAS DE LOS LADRILLOS, UNA CUCHARA CONTRA UNA OLLA."""
 
 import math
 

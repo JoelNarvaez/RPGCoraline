@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL GATO OFENDIDO LA SIGUE CON LA COLA MUY PARADA.
-
-El descanso de la escalera (gato_canica.py). Coraline tomo la canica (brilla
-en su mano) y dejo al gato en el piso. El gato la sigue de todos modos y suelta
-un resoplido de ofendido. Coraline le da las gracias otra vez ("¡GRACIAS!") y
-el gato hace como que no oye. Se usa en cap10_r04.
-
-Lo que se mueve: el resoplido del gato (nubecita que sale cada 3 s), la canica que late en la mano de Coraline y
-el globo que aparece y se va.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL GATO OFENDIDO LA SIGUE CON LA COLA MUY PARADA."""
 
 import math
 

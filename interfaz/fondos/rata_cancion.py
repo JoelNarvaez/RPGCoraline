@@ -1,16 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: UNA RATA NEGRA CANTA EN EL OTRO CUARTO.
-
-El otro cuarto de otro_cuarto.py (con sus juguetes que se mueven solos), sin
-el otro padre. Coraline siguio a una de las ratas negras hasta el pie de la
-cama. La rata da saltitos, la mira con su ojo rojo y le canta
-una cancioncita chillona que no se entiende. Se usa en cap03_r24 y
-cap03_r25.
-
-La rata es la de personajes.py, al doble de tamano.
-
-Lo que se mueve: la rata (patas y cola), las notitas de su cancion, el
-dinosaurio que vuela y las otras ratas que se asoman.
-"""
+"""FONDO DIBUJADO CON CODIGO: UNA RATA NEGRA CANTA EN EL OTRO CUARTO."""
 
 import math
 

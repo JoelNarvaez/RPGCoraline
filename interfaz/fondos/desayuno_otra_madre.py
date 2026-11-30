@@ -1,17 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL DESAYUNO INCREIBLE DE LA OTRA MADRE.
-
-La otra madre saca a Coraline del espejo y la sienta a desayunar en la misma
-cocina amarilla de otra_cocina.py (cap03_n04), ahora de manana: torre de
-hot cakes con miel, jugo de naranja, chocolate caliente y fruta. Coraline le
-pregunta si le gustan los juegos y a la otra madre le brillan los botones de
-emocion. Se usa en cap08_n01 y en su rama cap08_r01.
-
-trato_juego.py (cap08_n02) usa esta misma cocina y esta misma mesa
-(dibujar_mesa_desayuno).
-
-Lo que se mueve: el vapor del chocolate, la miel que escurre y destellos de
-emocion alrededor de los botones.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL DESAYUNO INCREIBLE DE LA OTRA MADRE."""
 
 import math
 
@@ -35,9 +22,7 @@ CHOCOLATE = (X_MESA + 18, 236)          # la taza
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTE FIJA (TAMBIEN LA USA trato_juego.py)
-# --------------------------------------------------
 
 def dibujar_mesa_desayuno(lienzo: pygame.Surface) -> None:
 
@@ -94,9 +79,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE (TAMBIEN LO USA trato_juego.py)
-# --------------------------------------------------
 
 def dibujar_miel(lienzo: pygame.Surface, tiempo: float) -> None:
 

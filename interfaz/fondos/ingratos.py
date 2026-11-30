@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "ESOS INGRATOS". LOS BOTONES SE OSCURECEN.
-
-La cocina del desayuno (cocina_ramas.py). Coraline le dijo que conocio a los
-fantasmas. La cocina se oscurece alrededor de la otra madre, sus botones se
-apagan y brillan rojos, y le sale una venita de enojo; murmura "ESOS
-INGRATOS". Luego se arregla el pelo, todo vuelve a la luz y le ofrece pan
-tostado. Se usa en cap08_r07.
-
-Lo que se mueve (ciclo de 8 s): la sombra que crece, el brillo rojo de los
-botones, la venita que late; despues la luz regresa y sale el globo con el
-pan tostado.
-"""
+"""FONDO DIBUJADO CON CODIGO: "ESOS INGRATOS". LOS BOTONES SE OSCURECEN."""
 
 import math
 

@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: AFUERA DE LA PUERTA DE LAS ACTRICES.
-
-El pasillo de la planta baja, frente al departamento de las senoritas Spink
-y Forcible: pared crema con lambrin, la escalera que sube a la izquierda y la
-puerta verde con su placa dorada y un tapete de bienvenida. Coraline pega la
-oreja a la puerta. Adentro murmuran, y los perros olfatean por debajo. Se
-usa en cap02_r03 y cap02_r16.
-
-Lo que se mueve: los murmullos (rayitas que salen por la orilla de la
-puerta), la nariz de un perro que se asoma por la rendija y la luz de
-adentro.
-"""
+"""FONDO DIBUJADO CON CODIGO: AFUERA DE LA PUERTA DE LAS ACTRICES."""
 
 import math
 
@@ -113,9 +102,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_luz_rendija(lienzo: pygame.Surface) -> None:
 

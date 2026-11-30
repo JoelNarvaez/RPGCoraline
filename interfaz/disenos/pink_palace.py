@@ -1,8 +1,4 @@
-"""DISENO PINK PALACE: PANELES CLAROS A LA DERECHA Y CORALINE A LA IZQUIERDA.
-
-Es el diseno por defecto. El nodo puede ocultar a Coraline con
-"mostrar_personaje": false.
-"""
+"""DISENO PINK PALACE: PANELES CLAROS A LA DERECHA Y CORALINE A LA IZQUIERDA."""
 
 import pygame
 

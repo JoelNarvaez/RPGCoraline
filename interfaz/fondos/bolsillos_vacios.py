@@ -1,17 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE VACIA SUS BOLSILLOS SOBRE LA CAMA.
-
-Vista desde arriba, de cerca: la colcha de parches de su cama de verdad (los
-mismos colores de la cama de valentia_gato.py, cap. 5), con la luz tibia de
-la lampara del buro. Encima estan las cosas que trajo: tres canicas de
-vidrio, la piedra con agujero (piedra.py), la llave negra y la bola de nieve
-de salon_otro.py, ahora vacia. Las manos de Coraline la agitan y los copos
-caen sobre nada. Se usa en cap12_n02 y en su rama cap12_r02.
-
-dibujar_colcha() tambien la usa mano_cobija.py (el minijuego de la mano).
-
-Lo que se mueve: la bola que se agita en las manos de Coraline, la nieve que
-cae adentro, los reflejos de las canicas y el brillo de la llave.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE VACIA SUS BOLSILLOS SOBRE LA CAMA."""
 
 import math
 

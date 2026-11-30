@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: NO HAY GATOS EN EL TEATRO, SOLO PERROS QUE LA MIRAN.
-
-El teatro casi a oscuras. Todos los perros del publico voltearon hacia el
-fondo de la sala, donde Coraline abre la puerta de atras (un rectangulo de
-luz). Solo se les ven los ojos amarillos. En una butaca vacia hay la silueta
-punteada de un gato con un signo de pregunta: el gato no esta. Se usa en
-cap04_r16.
-
-Lo que se mueve: los ojos de los perros parpadean a destiempo, la luz de la
-puerta tiembla y la silueta del gato aparece y se borra.
-"""
+"""FONDO DIBUJADO CON CODIGO: NO HAY GATOS EN EL TEATRO, SOLO PERROS QUE LA MIRAN."""
 
 import math
 

@@ -1,18 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE DESPIERTA EN EL SILLON DE SU ABUELA.
-
-Ya es su casa de verdad: el salon verde azulado de salon_puerta.py (cap. 1),
-con la puerta pequena cerrada y la cocina iluminada al fondo. Es de tarde y
-entra un rayo de sol calido. Coraline esta hecha bolita en el sillon de la
-abuela (de flores, con su carpetita tejida), todavia con los ojos cerrados, y
-su mama se agacha y la sacude con carino: la estaban buscando por toda la
-casa. Se usa en cap12_n01 y en su rama cap12_r01.
-
-Coraline sentada es la de escalera_otra.py (abrazandose las rodillas) y la
-mama es la de personajes.py.
-
-Lo que se mueve: las "z" del sueno que se van, la sacudidita, el polvo que
-brilla en el rayo de sol y un corazon que sube de la mama.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE DESPIERTA EN EL SILLON DE SU ABUELA."""
 
 import math
 

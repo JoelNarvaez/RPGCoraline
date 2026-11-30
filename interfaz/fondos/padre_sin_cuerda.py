@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: COMO UN JUGUETE AL QUE SE LE ACABO LA CUERDA.
-
-El estudio del otro padre (estudio_ramas.py) se queda en silencio. El otro
-padre mira la pared, muy quieto y sin color, como un juguete de cuerda: en
-la espalda tiene una llave de cuerda dorada que da su ultima media vuelta y
-se detiene. Coraline ya va saliendo, a buscar al gato. Se usa en cap06_r14
-("espejo": true, como cap06_n03).
-
-Lo que se mueve: la llave de cuerda gira cada vez mas despacio hasta pararse
-(ciclo de 6 s) y Coraline camina hacia la salida.
-"""
+"""FONDO DIBUJADO CON CODIGO: COMO UN JUGUETE AL QUE SE LE ACABO LA CUERDA."""
 
 import math
 

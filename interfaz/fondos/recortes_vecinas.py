@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LAS VECINAS Y SUS RECORTES DE PERIODICO.
-
-Coraline baja a contarle a las senoritas Spink y Forcible que sus papas
-desaparecieron, pero ellas apenas la escuchan: acaban de encontrar unos
-recortes de periodico de su epoca de teatro. La senorita Forcible tiene un
-album abierto en las manos y la senorita Spink le estira un recorte; hay mas
-recortes regados en el tapete. La sala, Coraline y las vecinas vienen de
-sala_actrices.py y personajes.py (las mismas de cap02). Se usa en cap05_n02.
-
-Lo que se mueve: los parpadeos, la cola del perro, el recorte que tiembla
-en la mano de la senorita Spink y la burbuja de Coraline que nadie contesta.
-"""
+"""FONDO DIBUJADO CON CODIGO: LAS VECINAS Y SUS RECORTES DE PERIODICO."""
 
 import math
 
@@ -38,9 +27,7 @@ RECORTES_PISO = [(452, 306, 14, 9), (540, 312, 12, 8), (566, 304, 10, 12), (612,
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTE FIJA
-# --------------------------------------------------
 
 def dibujar_recorte(lienzo: pygame.Surface, x: int, y: int, ancho: int, alto: int) -> None:
 
@@ -107,9 +94,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_recorte_en_mano(lienzo: pygame.Surface, tiempo: float) -> None:
 

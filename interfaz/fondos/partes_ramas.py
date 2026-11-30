@@ -1,22 +1,4 @@
-"""PARTES COMPARTIDAS POR LOS FONDOS DE LAS RAMAS DE LOS CAPITULOS 7 A 10.
-
-Lo mismo que detalles_ramas.py (caps. 4-6), pero con lo que hace falta en
-estos capitulos:
-
-- letras_al_reves() y globo_con_letras(): letras de pixel que se leen bien
-  aunque la escena este volteada ("espejo": true en el nodo; todo el cap. 7
-  y casi todo el 9 y el 10 lo estan). Se escriben volteadas para que, al
-  voltear la pantalla, queden derechas.
-- nino_de_verdad(): el nino fantasma con colores de nino vivo (asi lo
-  ensena la piedra).
-- coraline_sentada(): Coraline abrazando sus rodillas (la de
-  escalera_otra.py), con o sin los ojos cerrados.
-- lagrimas(), zetas() y vaho(): gotitas que caen, las "z" del sueno y el
-  aliento que se ve en el frio.
-- desvanecer(): la orilla de un pedazo que se borra en lo negro.
-- acercar() y orillas(): la escena al doble (como beso_fantasma.py), para
-  que en el hueco del espejo se vea de cerca lo que pasa.
-"""
+"""PARTES COMPARTIDAS POR LOS FONDOS DE LAS RAMAS DE LOS CAPITULOS 7 A 10."""
 
 import math
 
@@ -30,18 +12,12 @@ from interfaz.fondos import escalera_otra
 SPRITES = {}
 
 
-# --------------------------------------------------
 # LETRAS QUE SE LEEN BIEN EN UNA ESCENA VOLTEADA
-# --------------------------------------------------
 
 def letras_al_reves(lienzo: pygame.Surface, texto: str, x: int, y: int, color: tuple,
                     escala: int = 1, volteada: bool = True) -> None:
 
-    """ESCRIBE texto CON LAS LETRAS DE detalles_ramas.py. (x, y) ES LA ESQUINA DE ARRIBA A LA IZQUIERDA.
-
-    Si volteada es True, el texto se escribe al reves: al voltear la escena
-    completa, se lee normal.
-    """
+    """ESCRIBE texto CON LAS LETRAS DE detalles_ramas.py. (x, y) ES LA ESQUINA DE ARRIBA A LA IZQUIERDA."""
 
     ancho = detalles_ramas.ancho_letras(texto, escala) + 1
     capa = pygame.Surface((ancho, 7 * escala), pygame.SRCALPHA)
@@ -68,9 +44,7 @@ def globo_con_letras(lienzo: pygame.Surface, centro: tuple, texto: str, punta: t
     letras_al_reves(lienzo, texto, rect.x + 5 * escala, rect.y + 4 * escala, tinta, escala, volteada)
 
 
-# --------------------------------------------------
 # LOS NINOS FANTASMA COMO ERAN DE VERDAD
-# --------------------------------------------------
 
 # (ROPA, ROPA EN SOMBRA, LO BLANCO: PELUCA, COFIA O ENCAJE)
 COLORES_NINO = {
@@ -140,9 +114,7 @@ def nino_de_verdad(quien: str) -> pygame.Surface:
     return sprite
 
 
-# --------------------------------------------------
 # CORALINE Y LOS DETALLES QUE SE REPITEN
-# --------------------------------------------------
 
 def coraline_sentada(lienzo: pygame.Surface, x: int, y_piso: int, ojos_cerrados: bool,
                      mira_derecha: bool = True) -> None:
@@ -241,9 +213,7 @@ def chispas(lienzo: pygame.Surface, centro: tuple, radio: int, tiempo: float, co
                     lienzo.set_at((x + dx, y + dy), mezclar(color, (0, 0, 0), 0.3))
 
 
-# --------------------------------------------------
 # ACERCAMIENTOS
-# --------------------------------------------------
 
 def orillas(lienzo: pygame.Surface) -> None:
 
@@ -259,12 +229,7 @@ def orillas(lienzo: pygame.Surface) -> None:
 
 def acercar(lienzo: pygame.Surface, x: int, y: int) -> pygame.Surface:
 
-    """LA ESCENA AL DOBLE: EL PEDAZO DE 320 x 180 QUE EMPIEZA EN (x, y) LLENA LA PANTALLA.
-
-    Se dibuja todo a tamano normal (tambien lo que se mueve) y al final se
-    agranda, para que los pixeles midan lo mismo en toda la escena. Despues
-    van las orillas oscuras.
-    """
+    """LA ESCENA AL DOBLE: EL PEDAZO DE 320 x 180 QUE EMPIEZA EN (x, y) LLENA LA PANTALLA."""
 
     grande = detalles_ramas.camara(lienzo, x, y, ANCHO // 2)
     orillas(grande)

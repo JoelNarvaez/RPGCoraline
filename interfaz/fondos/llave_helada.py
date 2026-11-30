@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA LLAVE HELADA ENTRE LOS DEDOS. DEL OTRO LADO, NADA... TODAVIA.
-
-El salon de la puerta pequena (salon_partes.py). Coraline cerro la puerta con
-el corazon golpeandole el pecho y se sento en el piso, frente a ella. Le da
-vueltas a la llave helada (le salen cristalitos de escarcha). La puerta esta
-cerrada y quieta... pero por debajo, de vez en cuando, pasa una sombrita. Se
-usa en cap03_r03.
-
-Lo que se mueve: la llave que gira entre sus dedos con escarcha, el corazon
-que late, la sombra que pasa por debajo de la puerta cada 6 s y el polvo.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA LLAVE HELADA ENTRE LOS DEDOS. DEL OTRO LADO, NADA... TODAVIA."""
 
 import math
 

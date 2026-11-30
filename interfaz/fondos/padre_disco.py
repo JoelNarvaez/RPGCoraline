@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "MIRA DONDE ELLA NO MIRA".
-
-El estudio del otro padre (estudio_ramas.py). Su voz suena como un disco
-rayado: en su globo da vueltas un disco negro que brinca (rayitas en
-zigzag). Luego, muy rapido, el globo cambia: un ojo cerrado y una flecha que
-apunta a un rincon oscuro, donde ella no mira. Despues se calla. Coraline lo
-escucha de cerca. Se usa en cap06_r12 ("espejo": true, como cap06_n03).
-
-Lo que se mueve: el disco gira y salta, el globo cambia de dibujo (ciclo de
-6 s), el rincon oscuro tiene un brillito y la lampara titila.
-"""
+"""FONDO DIBUJADO CON CODIGO: "MIRA DONDE ELLA NO MIRA"."""
 
 import math
 

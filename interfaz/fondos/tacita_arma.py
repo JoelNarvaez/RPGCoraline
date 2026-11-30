@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: UNA TACITA DE PLASTICO COMO ARMA. UN POCO TONTA, UN POCO VALIENTE.
-
-De cerca, junto al pozo con el mantel (te_pozo.py). Coraline esta de pie
-y aprieta una tacita de plastico en alto, como si fuera una espada; tiene
-cara de decidida pero una gotita de "me siento un poco tonta". Alrededor,
-chispitas de valor. Atras, el mantel con las tacitas y una muneca que la
-mira. Se usa en cap13_r12.
-
-Lo que se mueve: la tacita que tiembla en su mano, las chispitas, la gotita
-y el pasto que se mece.
-"""
+"""FONDO DIBUJADO CON CODIGO: UNA TACITA DE PLASTICO COMO ARMA. UN POCO TONTA, UN POCO VALIENTE."""
 
 import math
 

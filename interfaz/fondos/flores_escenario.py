@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CUANDO ERA JOVEN, LE AVENTABAN FLORES AL ESCENARIO.
-
-El jardin con niebla con la senorita Spink y sus perros (niebla_spink.py).
-La senorita Spink acepta la disculpa y sigue con su historia: en su nube,
-ella joven en un escenario con telon rojo y flores que le llueven. Mientras
-tanto, los perritos se enredan en las correas y le ladran a la niebla, como
-si vieran algo que ellas no (signos de alarma hacia la niebla). Se usa en
-cap02_r10.
-
-Lo que se mueve: las flores que caen en la nube, los perros que ladran
-("GUAU") hacia la niebla, la niebla y los ojos de Spink.
-"""
+"""FONDO DIBUJADO CON CODIGO: CUANDO ERA JOVEN, LE AVENTABAN FLORES AL ESCENARIO."""
 
 import math
 

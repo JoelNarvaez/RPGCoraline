@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE CENA SOLA EN LA CASA VACIA.
-
-Sus papas no han vuelto. Es de noche y Coraline, en pijama, cena pan tostado
-y pizza congelada en la barra de la cocina, con todas las luces prendidas.
-Es la misma cocina de cocina_sola.py (cap03_n02), pero de noche y sin la
-llave en el clavo (Coraline ya la tiene). La pijama es la de pasillo_noche.py.
-Se usa en cap05_n01.
-
-Lo que se mueve: el segundero del reloj, el foco que titila de vez en cuando
-y el vapor de la pizza recien calentada.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE CENA SOLA EN LA CASA VACIA."""
 
 import math
 
@@ -29,9 +19,7 @@ PLATO = (586, 228)                             # centro del plato sobre la barra
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTE FIJA
-# --------------------------------------------------
 
 def dibujar_ventana_noche(lienzo: pygame.Surface) -> None:
 
@@ -145,9 +133,7 @@ def crear_luz() -> pygame.Surface:
     return capa
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def foco_encendido(tiempo: float) -> bool:
 

@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: UNA VOZ HECHA DE MUCHAS BOCAS PEQUENITAS.
-
-El atico del otro mundo (atico_voz.py). La voz dice que es el que entrena a
-los ratones, pero en lo oscuro del fondo no hay ratones: hay ratas, muchas,
-y cada una abre la boquita al mismo tiempo. De cada boca salen ondas chiquitas
-que se juntan en una sola voz hacia Coraline. Se usa en cap10_r06.
-
-Lo que se mueve: las ratas del rincon abren y cierran la boca (cada una a su
-ritmo), las ondas de cada boca, los ojos rojos y la neblina.
-"""
+"""FONDO DIBUJADO CON CODIGO: UNA VOZ HECHA DE MUCHAS BOCAS PEQUENITAS."""
 
 import math
 

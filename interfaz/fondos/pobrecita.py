@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "¿POR QUE ME DIJERON POBRECITA?".
-
-La sala de la tele con la mama y su cafe (tele_ramas.py). Coraline dice que
-las vecinas estan bien, pero no deja de pensar en lo que oyo: en su nube
-aparece la palabra "POBRECITA", y a su alrededor dan vueltas signos de
-pregunta. La mama toma su cafe sin darse cuenta. Se usa en cap02_r17.
-
-Lo que se mueve: los signos de pregunta que giran, la palabra que tiembla,
-el vapor del cafe.
-"""
+"""FONDO DIBUJADO CON CODIGO: "¿POR QUE ME DIJERON POBRECITA?"."""
 
 import math
 

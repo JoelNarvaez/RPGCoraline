@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA OTRA MADRE ADORA LOS JUEGOS... Y NUNCA PIERDE.
-
-El pasillo lila del espejo (espejo_otra_madre.py). La otra madre, encantada,
-le ofrece otro juego: alrededor de ella giran los juegos (el avion, el
-rompecabezas y la pelota de espejo_otra_madre.py, mas un dado y una carta) y,
-arriba de su cabeza, una coronita dorada: siempre gana. Sus botones brillan
-mas que nunca. Coraline la mira con una gotita de nervios. Se usa en
-cap06_r15.
-
-Lo que se mueve: los juegos dan vueltas, la corona destella y los botones
-brillan.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA OTRA MADRE ADORA LOS JUEGOS... Y NUNCA PIERDE."""
 
 import math
 

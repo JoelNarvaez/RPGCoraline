@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA MAMA RODEADA DE PAPELES.
-
-El cuarto donde trabaja la mama, en la misma tarde de lluvia del reto de
-las puertas (estudio_lluvioso.py). Ella esta parada frente a su escritorio
-lleno de montones de papeles, con la lampara prendida, y no voltea. Coraline
-la mira desde atras. Hay hojas tiradas en el piso. Se usa en cap01_r16 y
-cap01_r18.
-
-Lo que se mueve: la lluvia en la ventana, una hoja que se mueve con el aire
-y la luz de la lampara que parpadea un poquito.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA MAMA RODEADA DE PAPELES."""
 
 import math
 
@@ -110,9 +100,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_lluvia(lienzo: pygame.Surface, tiempo: float) -> None:
 

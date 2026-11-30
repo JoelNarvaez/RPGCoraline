@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA PATADA. LA OTRA MADRE NI SE INMUTA, PERO AFLOJA LOS DEDOS.
-
-Acercamiento a la parte de abajo del salon de la otra madre (puerta_pasillo.py):
-el piso, el tapete, las piernas flacas de la otra madre y Coraline, que le
-acaba de dar una patada en la espinilla con su bota amarilla (una estrellita
-de golpe y el arco de la patada). Arriba, la mano de dedos largos que la
-tenia agarrada se abre un instante... y el gato ya esta en el aire. Se usa
-en cap11_r11.
-
-Lo que se mueve: la estrellita del golpe, el arco de la patada, los dedos
-que se abren y se cierran, el gato que pasa volando y el aire frio.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA PATADA. LA OTRA MADRE NI SE INMUTA, PERO AFLOJA LOS DEDOS."""
 
 import math
 

@@ -1,16 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL SUENO DEL PICNIC EN EL PRADO.
-
-Coraline suena con un prado de verano: cielo de pastel, lomas verdes, un
-arbol grande y muchas flores. En un mantel de cuadros hay un picnic (tetera,
-tacitas y sandwiches) y con ella estan los tres ninos fantasma, por fin
-libres: son los mismos de hueco_espejo.py (cap. 7), pero ahora con color y
-sonriendo. Al despedirse, la nina de la cofia le advierte que todavia no
-termina: en su burbuja aparece la mano blanca de unas rojas con un "!".
-Se usa en cap12_n03 y en su rama cap12_r03.
-
-Lo que se mueve: los ninos que flotan, las mariposas, los petalos que vuelan,
-los rayos del sol que giran despacio y la burbuja de advertencia que late.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL SUENO DEL PICNIC EN EL PRADO."""
 
 import math
 import random
@@ -36,9 +24,7 @@ NINOS = [("capa", 470, Y_PISO - 94, (110, 130, 210)), ("cofia", 586, Y_PISO - 92
 CAPAS = {}
 
 
-# --------------------------------------------------
 # LOS NINOS, YA LIBRES: CON COLOR Y SONRIENDO
-# --------------------------------------------------
 
 def sprite_nino(quien: str, color: tuple) -> pygame.Surface:
 
@@ -73,9 +59,7 @@ def sprite_nino(quien: str, color: tuple) -> pygame.Surface:
     return sprite
 
 
-# --------------------------------------------------
 # PARTE FIJA
-# --------------------------------------------------
 
 def dibujar_paisaje(lienzo: pygame.Surface) -> None:
 
@@ -162,9 +146,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_rayos(lienzo: pygame.Surface, tiempo: float) -> None:
 

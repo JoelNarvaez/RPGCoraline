@@ -114,7 +114,8 @@
             "estadisticas": {
               "valentia": 2
             }
-          }
+          },
+          "puente": "La otra madre aparta la mano, despacio, sin dejar de mirarla."
         }
       ]
     },
@@ -145,7 +146,8 @@
               "valentia": 2,
               "cordura": -1
             }
-          }
+          },
+          "puente": "«¿Que ya no son mías?», repite la otra madre, insegura por primera vez."
         }
       ]
     },
@@ -239,7 +241,8 @@
             "estadisticas": {
               "valentia": 1
             }
-          }
+          },
+          "puente": "La otra madre parpadea primero."
         }
       ]
     },
@@ -268,6 +271,21 @@
           "efectos": {
             "estadisticas": {
               "cordura": -1
+            }
+          }
+        },
+        {
+          "texto": "(Gato 9) Mirar al gato y dejar que él ataque",
+          "destino": "cap11_r18",
+          "canonica": false,
+          "requiere": {
+            "estadisticas": {
+              "confianza_gato": 9
+            }
+          },
+          "efectos": {
+            "estadisticas": {
+              "confianza_gato": 1
             }
           }
         }
@@ -330,7 +348,8 @@
               "valentia": 1,
               "cordura": -1
             }
-          }
+          },
+          "puente": "La otra madre le cierra el paso antes de que llegue a la puerta."
         }
       ]
     },
@@ -361,7 +380,8 @@
               "valentia": 1,
               "cordura": -1
             }
-          }
+          },
+          "puente": "El gato pasa volando por encima de su cabeza y cae junto a ella."
         }
       ]
     },
@@ -531,9 +551,9 @@
         "tipo": "presionar",
         "instruccion": "Presiona ESPACIO (o da clic) muy rápido para cerrar la puerta antes de que la otra madre la abra.",
         "tiempo": 15,
-        "empuje": 22,
+        "empuje": 12,
         "exito": {
-          "destino": "cap11_n05"
+          "destino": "cap11_e02"
         },
         "fallo": {
           "destino": "cap11_m02",
@@ -568,7 +588,8 @@
             }
           }
         }
-      ]
+      ],
+      "musica": "triste"
     },
     "cap11_r05": {
       "texto": "Por la rendija, algo pálido intenta colarse: unos dedos largos, con uñas rojas. Las manos de los fantasmas empujan otra vez junto con ella.",
@@ -598,7 +619,8 @@
             ]
           }
         }
-      ]
+      ],
+      "musica": "triste"
     },
     "cap11_r15": {
       "texto": "«Gracias», susurra Coraline. Las manos heladas le aprietan los hombros un momento, como un abrazo, y se desvanecen. La puerta está cerrada. Algo, del otro lado, golpea una vez.",
@@ -623,7 +645,8 @@
             }
           }
         }
-      ]
+      ],
+      "musica": "triste"
     },
     "cap11_r16": {
       "texto": "Del otro lado se oye un ruido pequeño, de muchos dedos rascando la madera. Luego, nada.",
@@ -639,16 +662,18 @@
           "canonica": true
         },
         {
-          "texto": "Echar llave dos veces",
+          "texto": "Atrancar la puerta con un sillón",
           "destino": "cap12_n01",
           "canonica": false,
           "efectos": {
             "estadisticas": {
               "cordura": 1
             }
-          }
+          },
+          "puente": "Arrastra el sillón de su abuela contra la puerta y se deja caer en él, rendida."
         }
-      ]
+      ],
+      "musica": "triste"
     },
     "cap11_r17": {
       "texto": "Por la piedra, la mano que se cuela no es blanca: es gris y vieja, seca como una hoja. Detrás, en el pasillo, la otra madre ya no tiene cara: solo dos botones.",
@@ -671,7 +696,84 @@
             "estadisticas": {
               "cordura": 1
             }
+          },
+          "puente": "Llora de alivio hasta quedarse dormida en el sillón de su abuela."
+        }
+      ],
+      "musica": "triste"
+    },
+    "cap11_r18": {
+      "texto": "Coraline no tiene que lanzarlo. El gato y ella se miran un segundo y él entiende el plan. Salta solo, como una sombra con garras, directo a la cara de la otra madre, que grita y retrocede tapándose los botones. Es la oportunidad que necesitaba.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "salon_gato",
+      "titulo_escena": "Sin lanzarlo",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Tomar la bola de nieve y la llave",
+          "destino": "cap11_n04",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
           }
+        },
+        {
+          "texto": "Esperar al gato antes de correr",
+          "destino": "cap11_r04",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "confianza_gato": 1
+            },
+            "agregar_objetos": [
+              "bola_de_cristal"
+            ]
+          }
+        }
+      ]
+    },
+    "cap11_e02": {
+      "texto": "Revisión automática (no se muestra): si Coraline corrió a los niños fantasma en el cap. 7, tardan en ayudarla.",
+      "canonico": false,
+      "opciones": [],
+      "revision": {
+        "recuerdo": "rechazo_a_los_ninos",
+        "si_cumple": "cap11_r19",
+        "si_no": "cap11_n05"
+      }
+    },
+    "cap11_r19": {
+      "texto": "Coraline les pide ayuda a los fantasmas, pero las manos heladas tardan en llegar: los niños se acuerdan de cuando ella los corrió. Al final la ayudan, pero ya es tarde. La puerta se cierra de golpe y algo blanco, con demasiados dedos, alcanza a colarse por la rendija.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "manos_fantasma",
+      "titulo_escena": "Tardaron en llegar",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Echar llave y guardarla",
+          "destino": "cap12_n01",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1
+            }
+          }
+        },
+        {
+          "texto": "Buscar lo que se coló por la rendija",
+          "destino": "cap12_n01",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": -2
+            }
+          },
+          "puente": "No encuentra nada. Al final se queda dormida en el sillón, vigilando."
         }
       ]
     }

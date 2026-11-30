@@ -1,10 +1,4 @@
-"""PARTES DEL SALON DE LA PUERTA PEQUENA PARA LAS RAMAS DEL CAPITULO 3.
-
-Las ramas de cap03_r03, r15, r17 y r18 pasan en el salon de salon_puerta.py,
-cuando Coraline ya tiene la llave y esta sola en casa. crear_salon() arma el
-salon (con la llave fuera de su clavo) y, si se pide, la penumbra de la
-tarde.
-"""
+"""PARTES DEL SALON DE LA PUERTA PEQUENA PARA LAS RAMAS DEL CAPITULO 3."""
 
 import pygame
 

@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "¿MAS TE, SENORITA MUNECA?". ALGO SE ACERCA DE PUNTITAS.
-
-La fiesta de te encima del pozo (te_pozo.py). Coraline, sentada, levanta un
-pastelito de juguete y habla con su voz mas alegre, casi gritando (ondas
-grandes): "¿MAS TE?". Mientras, entre el pasto alto de la izquierda, algo se
-mueve muy despacio: el pasto se abre en una fila que avanza hacia el
-mantel, como si alguien se acercara de puntitas. Se usa en cap13_r10.
-
-Lo que se mueve: la fila de pasto que se sacude y avanza, las ondas de la
-voz, el pastelito, el vapor de la tetera y las munecas.
-"""
+"""FONDO DIBUJADO CON CODIGO: "¿MAS TE, SENORITA MUNECA?". ALGO SE ACERCA DE PUNTITAS."""
 
 import math
 

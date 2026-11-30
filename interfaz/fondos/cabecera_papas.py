@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: A MEDIANOCHE, ENTRE SUS PAPAS... DEDOS EN LA CABECERA.
-
-La recamara de los papas a medianoche (recamara_papas.py, cap. 1). Coraline
-duerme en medio de sus papas, con la cobija hasta la nariz, pero tiene los
-ojos muy abiertos: muy cerca, sobre la cabecera de madera, unos dedos
-blancos de unas rojas tamborilean ("TAC TAC"). La mano no les tiene miedo.
-Los papas siguen dormidos. Se usa en cap12_r17.
-
-Lo que se mueve: los dedos que tamborilean en la cabecera, los "TAC", las
-"z" de la mama, la cobija que respira y los ojos de Coraline que tiemblan.
-"""
+"""FONDO DIBUJADO CON CODIGO: A MEDIANOCHE, ENTRE SUS PAPAS... DEDOS EN LA CABECERA."""
 
 import math
 

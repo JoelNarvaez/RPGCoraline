@@ -1,16 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: DONDE SE ACABA EL JARDIN DE LA OTRA CASA.
-
-Es de noche. Junto al camino hay flores con ojitos que voltean a ver a
-Coraline. Al fondo, el jardin se vuelve borroso, como un dibujo sin terminar:
-primero se desenfoca, luego quedan solo rayas de lapiz y al final una niebla
-lila. El gato espera sentado justo en la orilla. Se usa en cap04_r07.
-
-mano_nada.py (cap04_r09) usa crear_escena() con Coraline en la orilla y le
-hace un acercamiento.
-
-Lo que se mueve: los ojitos de las flores siguen a Coraline, la niebla se
-mece y el gato parpadea.
-"""
+"""FONDO DIBUJADO CON CODIGO: DONDE SE ACABA EL JARDIN DE LA OTRA CASA."""
 
 import math
 
@@ -35,9 +23,7 @@ FLORES = [(418, 60, (236, 120, 160)), (462, 74, (250, 210, 90)), (500, 56, (180,
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTE FIJA
-# --------------------------------------------------
 
 def dibujar_jardin(lienzo: pygame.Surface) -> None:
 
@@ -133,9 +119,7 @@ def crear_escena(x_coraline: int, inicio: int = INICIO_BORROSO) -> pygame.Surfac
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_ojitos(lienzo: pygame.Surface, tiempo: float, x_coraline: int) -> None:
 

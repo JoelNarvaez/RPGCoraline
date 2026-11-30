@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: NADIE SE VA DE VIAJE SIN SU BOLSA.
-
-El pasillo de la casa de verdad (el de espejo_pasillo.py, sin el espejo)
-al anochecer, con la puerta del armario abierta. En el perchero sigue
-colgado el abrigo cafe del papa y, en una silla, la bolsa roja de la mama.
-Coraline los mira con un signo de pregunta: busco en cada cuarto y esto es
-lo unico que encontro. Se usa en cap05_r17.
-
-Lo que se mueve: el abrigo se mece un poquito, un brillo pasa por el broche
-de la bolsa y el "?" de Coraline aparece y desaparece.
-"""
+"""FONDO DIBUJADO CON CODIGO: NADIE SE VA DE VIAJE SIN SU BOLSA."""
 
 import math
 

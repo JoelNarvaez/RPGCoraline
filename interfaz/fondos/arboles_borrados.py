@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EN LA NIEBLA, LOS ARBOLES APARECEN Y DESAPARECEN.
-
-El jardin con niebla de regreso_niebla.py, pero mas blanco: Coraline siguio
-de largo sin contestarle a la vecina y la niebla esta tan espesa que el
-jardin parece no tener fin. Los arboles se dibujan y se borran solos, como
-si alguien los fuera borrando. Atras se oyen todavia los ladridos ("GUAU")
-de los perros. Se usa en cap02_r01.
-
-Lo que se mueve: tres arboles que aparecen y se borran a destiempo, la
-niebla que corre (la de niebla_spink.py) y los ladridos que se alejan.
-"""
+"""FONDO DIBUJADO CON CODIGO: EN LA NIEBLA, LOS ARBOLES APARECEN Y DESAPARECEN."""
 
 import math
 

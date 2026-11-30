@@ -1,27 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: UN BESO FANTASMA Y "MIRA A TRAVES DE LA PIEDRA".
-
-Un acercamiento al piso del hueco detras del espejo (hueco_espejo.py). Coraline
-duerme acostada de lado, hecha casi bolita porque no cabe, con la cabeza sobre
-su sueter doblado y la piedra con agujero (piedra.py) entre las manos, junto
-al pecho. La unica luz es la fria y azul que entra por el vidrio y la tibia de
-la piedra. El fantasma mas pequeno baja hasta su mejilla, le da un beso y le
-susurra al oido: el susurro son hilitos de aire que llegan a su oreja. Los
-otros dos fantasmas apenas se adivinan en lo oscuro. Se usa en cap07_n05 y en
-su rama cap07_r05 (volteada con "espejo", para que quede a la izquierda).
-
-Como es un acercamiento, todo se dibuja al doble de tamaño: las medidas de
-abajo estan "a tamano normal" y las funciones p(), r() y g() las agrandan
-(AUMENTO) hacia la esquina de abajo a la derecha. Asi Coraline ocupa todo lo
-ancho de abajo, que es lo que los paneles de texto dejan libre.
-
-Coraline acostada esta dibujada aqui mismo (no es el sprite de pie girado):
-pelo azul con el pasador, cara con los ojos cerrados, pecas y chapitas,
-impermeable amarillo, medias a rayas y botas.
-
-Lo que se mueve: Coraline respira (el pecho sube y baja), la piedra late
-tibia, el fantasma baja a besarla (destellito en la mejilla), los hilitos del
-susurro, las caras lejanas que aparecen y se borran, y polvo en la luz.
-"""
+"""FONDO DIBUJADO CON CODIGO: UN BESO FANTASMA Y "MIRA A TRAVES DE LA PIEDRA"."""
 
 import math
 
@@ -56,9 +33,7 @@ PIEL_SOMBRA = personajes.PIEL_SOMBRA
 CAPAS = {}
 
 
-# --------------------------------------------------
 # DE MEDIDAS "NORMALES" A LA PANTALLA (AGRANDADO)
-# --------------------------------------------------
 
 def p(x: float, y: float) -> tuple:
 
@@ -83,9 +58,7 @@ def g(grueso: float) -> int:
     return max(1, int(grueso * AUMENTO))
 
 
-# --------------------------------------------------
 # PARTE FIJA
-# --------------------------------------------------
 
 def dibujar_hueco(lienzo: pygame.Surface) -> None:
 
@@ -172,7 +145,7 @@ def dibujar_cuerpo(capa: pygame.Surface) -> None:
 
 def dibujar_brazo_y_manos(capa: pygame.Surface) -> None:
 
-    """EL BRAZO DOBLADO HACIA EL PECHO Y LAS MANOS (GUANTES AZULES SIN DEDOS) JUNTITAS, CON LA PIEDRA ENTRE ELLAS."""
+    """EL BRAZO DOBLADO Y LAS MANOS CON LA PIEDRA."""
 
     pygame.draw.line(capa, personajes.AMARILLO, p(474, 266), p(490, 282), g(9))
     pygame.draw.line(capa, personajes.AMARILLO_SOMBRA, p(477, 273), p(489, 285), g(2))
@@ -195,7 +168,7 @@ def dibujar_cabeza(capa: pygame.Surface) -> None:
     for dx in [-30, -24, -18]:
         pygame.draw.polygon(capa, PELO_SOMBRA, [p(cx + dx + 6, cy + 4), p(cx + dx, cy + 16), p(cx + dx + 8, cy + 14), p(cx + dx + 12, cy + 6)])
 
-    # CARA (DE TRES CUARTOS, MIRANDO UN POCO HACIA ARRIBA), MEJILLA APLASTADA EN LA ALMOHADA Y OREJA
+    # CARA, MEJILLA EN LA ALMOHADA Y OREJA
     pygame.draw.ellipse(capa, PIEL, r(cx - 10, cy - 12, 26, 26))
     pygame.draw.ellipse(capa, PIEL_SOMBRA, r(cx - 6, cy + 10, 16, 4))
     pygame.draw.ellipse(capa, PIEL, r(cx - 14, cy - 2, 6, 8))
@@ -258,9 +231,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_respiracion(lienzo: pygame.Surface, tiempo: float) -> None:
 
@@ -313,7 +284,7 @@ def bajada_del_fantasma(tiempo: float) -> float:
 
 def dibujar_fantasma(lienzo: pygame.Surface, tiempo: float) -> None:
 
-    """EL FANTASMA PEQUENO: CABECITA PALIDA QUE SE INCLINA SOBRE ELLA Y UNA COLA DE NIEBLA QUE SE DESHACE HACIA ARRIBA."""
+    """EL FANTASMA PEQUENO QUE SE INCLINA SOBRE ELLA."""
 
     baja = bajada_del_fantasma(tiempo)
     cabeza = p(MEJILLA[0] + 7, 230 + baja * 26)

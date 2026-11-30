@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "USALA, CORALINE". LA VOCECITA SE APAGA.
-
-El hueco de hueco_espejo.py visto de cerca (al doble). Coraline sentada, con
-los parpados muy pesados, aprieta la piedra entre las manos y le sale una
-lucecita tibia. La nina de la cofia le dice "USALA, CORALINE" y se va
-apagando con los otros dos. Se usa en cap07_r18.
-
-Lo que se mueve: la nina y su globo se desvanecen y vuelven (ciclo de 8 s),
-la luz de la piedra late y salen las "z" del sueno.
-"""
+"""FONDO DIBUJADO CON CODIGO: "USALA, CORALINE". LA VOCECITA SE APAGA."""
 
 import math
 

@@ -1,18 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL GATO LE ARANA LA CARA Y CORALINE HUYE POR EL PASILLO.
-
-El pasillo que une los dos departamentos, visto de lado: bajo, frio y azul,
-con las paredes como costillas de madera vieja y escarcha en las orillas. Al
-fondo a la derecha esta la puerta pequena abierta, con la luz calida del
-salon de la otra madre: ahi esta ella, con el gato negro pegado a la cara
-aranandola (rayones rojos); manotea con los brazos abiertos y su grito sale
-en zigzag. Coraline corre hacia la izquierda, hacia su casa, con la bola de
-nieve apretada contra el pecho; su aliento hace vaho por el frio. Se usa en cap11_n04 y
-en su rama cap11_r04.
-
-Lo que se mueve: Coraline corriendo (sube y baja), las rayitas de velocidad,
-el vaho, el gato que se sacude sobre la otra madre, los rayones, el grito y
-la escarcha que brilla.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL GATO LE ARANA LA CARA Y CORALINE HUYE POR EL PASILLO."""
 
 import math
 
@@ -106,9 +92,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_gato_en_la_cara(lienzo: pygame.Surface, tiempo: float) -> None:
 

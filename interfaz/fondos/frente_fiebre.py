@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: NADIE LE VA A CREER... Y NO IMPORTA: ESTAN AQUI.
-
-El salon de tarde con el sillon de la abuela (despertar_sillon.py). La mama
-se inclina y le pone la mano en la frente a Coraline para ver si tiene
-fiebre (un termometro en su globo). El papa, con un gorro de chef en su
-nube y una olla con corazoncitos, promete cocinar lo que ella quiera.
-Coraline sonrie: un corazon grande late sobre ella. Se usa en cap12_r07.
-
-Lo que se mueve: el corazon de Coraline que late, el mercurio del
-termometro que sube, el vapor de la olla con corazoncitos y las motitas.
-"""
+"""FONDO DIBUJADO CON CODIGO: NADIE LE VA A CREER... Y NO IMPORTA: ESTAN AQUI."""
 
 import math
 

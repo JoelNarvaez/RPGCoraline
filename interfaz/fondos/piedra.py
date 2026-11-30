@@ -1,15 +1,4 @@
-"""LA PIEDRA CON AGUJERO DE CORALINE (LA QUE LE REGALA LA SENORITA SPINK).
-
-Segun la imagen de referencia de Joel: un triangulo de esquinas muy
-redondeadas, verde azulado con vetas oscuras que dan vuelta alrededor del
-agujero (como malaquita), brillante como si estuviera pulida, con un agujero
-redondo en medio y un cordon negro que pasa por el agujero.
-
-No es un fondo: la usan piedra_spink (cap. 2), beso_fantasma (cap. 7),
-caja_juguetes y vista_piedra (cap. 8) y el minijuego canicas_piedra, cada
-uno de su tamano.
-El agujero queda transparente, asi que por ahi se ve lo que haya detras.
-"""
+"""LA PIEDRA CON AGUJERO DE CORALINE (LA QUE LE REGALA LA SENORITA SPINK)."""
 
 import math
 
@@ -22,8 +11,7 @@ from interfaz.fondos import personajes
 VETAS = [(8, 58, 52), (16, 98, 86), (30, 140, 122), (64, 186, 160), (120, 222, 196)]
 COLOR_CORDON = (20, 18, 22)
 
-# HACIA DONDE APUNTAN LAS TRES ESQUINAS (EN GRADOS): ARRIBA A LA IZQUIERDA,
-# A LA DERECHA Y ABAJO, COMO EN LA FOTO
+# HACIA DONDE APUNTAN LAS TRES ESQUINAS (EN GRADOS)
 ESQUINAS = [-150, -20, 100]
 
 SPRITES = {}
@@ -43,11 +31,7 @@ def distancia_a_linea(punto: tuple, a: tuple, b: tuple) -> float:
 
 def forma(tamano: int, radio_agujero: int, borde: int) -> pygame.Surface:
 
-    """LA SILUETA DEL TRIANGULO REDONDEADO, EN BLANCO SOBRE TRANSPARENTE. EL CENTRO ES EL DEL AGUJERO.
-
-    Es un triangulo mas chico "inflado" parejo hacia afuera: un pixel es de la
-    piedra si esta dentro de ese triangulo o a menos de "redondeo" de sus lados.
-    """
+    """LA SILUETA DEL TRIANGULO REDONDEADO, EN BLANCO SOBRE TRANSPARENTE. EL CENTRO ES EL DEL AGUJERO."""
 
     silueta = pygame.Surface((tamano, tamano), pygame.SRCALPHA)
     centro = tamano // 2
@@ -76,11 +60,7 @@ def forma(tamano: int, radio_agujero: int, borde: int) -> pygame.Surface:
 
 def sprite_piedra(radio_agujero: int, borde: int) -> pygame.Surface:
 
-    """ARMA (UNA VEZ POR TAMANO) LA PIEDRA CON SUS VETAS, SU BRILLO, EL AGUJERO Y EL CONTORNO.
-
-    radio_agujero: el tamano del agujero. borde: cuanta piedra hay entre el
-    agujero y la orilla de cada lado. El sprite queda centrado en el agujero.
-    """
+    """ARMA (UNA VEZ POR TAMANO) LA PIEDRA CON SUS VETAS, SU BRILLO, EL AGUJERO Y EL CONTORNO."""
 
     clave = (radio_agujero, borde)
 

@@ -1,16 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL ESPEJO TAPADO CON UNA SABANA.
-
-El pasillo del espejo (espejo_pasillo.py). Coraline cubrio el espejo con una
-sabana blanca que cuelga hasta el piso. Detras se oye un golpecito en el
-vidrio, muy suave, y luego otro ("toc"), y la tela se mueve un poquito. El
-gato ni se inmuta: sigue sentado frente al espejo, esperando. Se usa en
-cap05_r15.
-
-sabana_jalon.py (cap05_r24) usa dibujar_sabana() con la sabana cayendose.
-
-Lo que se mueve: los "toc" (cada 2 segundos, uno y luego otro) con una onda
-en la tela, y el gato que parpadea.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL ESPEJO TAPADO CON UNA SABANA."""
 
 import math
 

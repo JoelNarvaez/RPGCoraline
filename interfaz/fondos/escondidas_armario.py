@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EN CUANTO CIERRA EL ARMARIO, LA PUERTA SE ABRE.
-
-Adentro de un armario oscuro, entre abrigos colgados. La puerta del armario
-se abre y entra la luz: ahi esta la otra madre, sonriendo, que la mira desde
-arriba con sus botones. "¿JUGAMOS A LAS ESCONDIDAS? DESPUES DE COMER". A
-Coraline le da un escalofrio. Se usa en
-cap03_r21 (escena volteada: las letras van al reves).
-
-Lo que se mueve: la luz de la puerta que se abre (ciclo de 7 s), los abrigos
-que se mecen, los botones y el escalofrio.
-"""
+"""FONDO DIBUJADO CON CODIGO: EN CUANTO CIERRA EL ARMARIO, LA PUERTA SE ABRE."""
 
 import math
 

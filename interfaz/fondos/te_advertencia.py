@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "YA SE LO HABIAMOS ADVERTIDO".
-
-El te con las vecinas (como te_actrices.py), pero la lampara titubea y la
-sala se pone oscura. La señorita Spink, con los brazos cruzados, recuerda el
-gran peligro (globo con un "!" rojo). La señorita Forcible ya le esta
-sirviendo mas te a Coraline, para cambiar de tema: el chorrito cae de la
-tetera a la taza. Coraline se preocupa (gotita). Se usa en cap05_r11.
-
-Lo que se mueve: la luz de la lampara parpadea, el chorrito de te, el globo
-de Spink que late y los ojos de las vecinas.
-"""
+"""FONDO DIBUJADO CON CODIGO: "YA SE LO HABIAMOS ADVERTIDO"."""
 
 import math
 

@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "¿QUE NINAS?" Y LE SIRVE MAS JUGO.
-
-La cocina del desayuno (cocina_ramas.py). Coraline pregunto por las otras
-ninas. La otra madre se queda quieta un segundo de mas: todo se congela, el
-vapor se detiene y los botones se quedan fijos en Coraline. Luego sonrie y le
-sirve mas jugo de una jarra. Se usa en cap08_r06.
-
-Lo que se mueve (ciclo de 7 s): primero el silencio (tinte frio, nada se
-mueve, un "..." sobre ella); luego sale el globo "¿QUE NINAS?"; al final la
-jarra se inclina y el jugo cae al vaso, que se llena.
-"""
+"""FONDO DIBUJADO CON CODIGO: "¿QUE NINAS?" Y LE SIRVE MAS JUGO."""
 
 import pygame
 

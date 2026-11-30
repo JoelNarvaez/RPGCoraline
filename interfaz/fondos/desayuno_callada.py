@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE COME CALLADA Y LA OTRA MADRE HABLA SOLA.
-
-La cocina del desayuno (cocina_ramas.py). Coraline come sin decir nada. La
-otra madre habla y habla: en su globo pasan, uno tras otro, un sol (el clima
-perfecto), un sueter (la ropa nueva) y una cuerda de saltar (los juegos que
-jugaban las ninas antes). Esa ultima se queda flotando mas tiempo y tiembla.
-Se usa en cap08_r01.
-
-Lo que se mueve: el globo cambia de dibujo (ciclo de 8 s), el tenedor de
-Coraline sube y baja, el vapor del chocolate y los botones.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE COME CALLADA Y LA OTRA MADRE HABLA SOLA."""
 
 import math
 

@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: UNA SONRISA QUE SE ESTIRA MAS DE LO QUE DEBERIA.
-
-La entrada del otro departamento (despedida_otros.py), muy de cerca (al
-doble) en la cara de la otra madre. Su sonrisa roja se estira y se estira,
-mas de lo que una sonrisa deberia poder, casi hasta las orejas, mientras
-dice "PIENSALO". Tenemos todo el tiempo del mundo. Se usa en cap03_r27.
-
-Lo que se mueve (ciclo de 6 s): la sonrisa que se estira y regresa, los
-botones que brillan y el globo.
-"""
+"""FONDO DIBUJADO CON CODIGO: UNA SONRISA QUE SE ESTIRA MAS DE LO QUE DEBERIA."""
 
 import math
 

@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL SALON MIENTRAS CORALINE APUNTA CON EL GATO.
-
-Es el fondo del minijuego cap11_m01: el salon de la otra madre (salon_otro.py)
-con la puerta pequena abierta al pasillo. La otra madre y el gato los dibuja
-el minijuego encima (ella va de un lado a otro y el jugador arrastra al gato),
-asi que aqui solo esta el cuarto. Todo esta tenso: la luz de la chimenea
-tiembla y la bola de nieve brilla en la repisa.
-
-Lo que se mueve: el fuego, la bola de nieve, la luz que tiembla y el aire
-frio que sale del pasillo.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL SALON MIENTRAS CORALINE APUNTA CON EL GATO."""
 
 import math
 

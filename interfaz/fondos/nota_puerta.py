@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "SALIMOS AL CENTRO. VOLVEMOS A LAS SEIS".
-
-El pasillo con la puerta de las vecinas (puerta_vecinas.py), de cerca (al
-doble). Coraline toco, pero nadie abre: solo ladran los perros del otro lado
-("GUAU" apagados). En la puerta hay una nota con letra elegante que dice
-"SALIMOS AL CENTRO" y "VOLVEMOS A LAS 6.", sujeta con una tachuela. Se usa en
-cap03_r12.
-
-Lo que se mueve: la nota que se mece con el aire del pasillo, los ladridos
-detras de la puerta y la nariz del perro en la rendija.
-"""
+"""FONDO DIBUJADO CON CODIGO: "SALIMOS AL CENTRO. VOLVEMOS A LAS SEIS"."""
 
 import math
 

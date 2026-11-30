@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: UN JALON A LA LINTERNA Y UN ROCE FRIO Y PEGAJOSO.
-
-El teatro abandonado (teatro_partes.py). Coraline ya tiene la linterna en la
-mano; la criatura la rozo, fria y pegajosa, pero no la atrapo: le quedan
-hilos de baba en la manga. Las dos voces gritan
-algo que no se entiende (un globo con garabatos) y las canicas le chocan en
-el bolsillo. Se usa en cap08_r17.
-
-Lo que se mueve: la luz de la linterna que se bambolea en su mano, la baba
-que gotea, el globo que tiembla y el
-"clin" de las canicas.
-"""
+"""FONDO DIBUJADO CON CODIGO: UN JALON A LA LINTERNA Y UN ROCE FRIO Y PEGAJOSO."""
 
 import math
 

@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "LO MAS PELIGROSO DE ESTA CASA ES CUANDO TU PAPA COCINA".
-
-La sala de la tele con la mama (tele_ramas.py). Coraline le hablo de
-peligro; la mama hace un chiste: en su globo, una olla echando humo negro y
-una flama. Se rie sola ("JA"), pero Coraline no. Luego la mama le manda un
-corazoncito: no hay nada de que preocuparse. Se usa en
-cap02_r25.
-
-Lo que se mueve (ciclo de 7 s): el humo de la olla, la risa, y despues el
-corazoncito que va de la mama a Coraline.
-"""
+"""FONDO DIBUJADO CON CODIGO: "LO MAS PELIGROSO DE ESTA CASA ES CUANDO TU PAPA COCINA"."""
 
 import math
 

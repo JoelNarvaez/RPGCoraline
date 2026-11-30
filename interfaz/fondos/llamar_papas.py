@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "¡MAMA! ¡PAPA!" Y ALGO SE MUEVE EN EL SOTANO.
-
-El pasillo de pasillo_sotano.py. Coraline grita llamando a sus papas: su
-globo sale grande, pero las ondas de su voz se encogen y se las traga la
-casa. Luego, desde la puerta del sotano, se oye un ruido: la puerta se
-sacude, cae polvo del marco y salen rayitas de algo grande que se mueve
-debajo de unas telas. Se usa en cap09_r10.
-
-Lo que se mueve (ciclo de 6 s): el grito con sus ondas que se apagan; luego
-el temblor de la puerta del sotano, el polvo y la luz que falla.
-"""
+"""FONDO DIBUJADO CON CODIGO: "¡MAMA! ¡PAPA!" Y ALGO SE MUEVE EN EL SOTANO."""
 
 import math
 

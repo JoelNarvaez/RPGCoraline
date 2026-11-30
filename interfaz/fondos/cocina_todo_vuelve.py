@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "AQUI TODO VUELVE A DONDE DEBE ESTAR. TU TAMBIEN".
-
-La cocina de cocina_propuesta.py se pone roja y oscura. La otra madre sigue
-detras de la mesa, sin moverse, pero su sombra crece enorme en la pared, con
-los dedos largos. En su globo dice TU TAMBIEN. Coraline no espera a oir mas:
-corre hacia la izquierda, hacia el pasillo. Se usa en cap04_r23.
-
-Lo que se mueve: Coraline corriendo, la sombra que respira en la pared, la
-flama de la vela y los botones de la otra madre.
-"""
+"""FONDO DIBUJADO CON CODIGO: "AQUI TODO VUELVE A DONDE DEBE ESTAR. TU TAMBIEN"."""
 
 import math
 

@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA LINTERNA, JUNTO A UN BRAZO PALIDO.
-
-El teatro abandonado (teatro_partes.py). Coraline regreso hacia el escenario
-por algo que dejo: su linterna esta tirada en la orilla de la tarima,
-todavia prendida... justo junto a una de las manos palidas de la
-criatura. Los perros del publico voltean a verla, todos a la vez: sus ojos
-se ponen rojos y les salen signos de alarma. Se usa en cap08_r05.
-
-Lo que se mueve: la luz de la linterna en el piso, la criatura que respira y el giro de los perros
-(cada 5 s voltean de golpe).
-"""
+"""FONDO DIBUJADO CON CODIGO: LA LINTERNA, JUNTO A UN BRAZO PALIDO."""
 
 import math
 

@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LOS PERROS APLAUDEN Y LAS ACTRICES TOMAN A CORALINE DE LAS MANOS.
-
-El mismo escenario de escenario_coraline.py, pero ya con luz calida: las dos
-actrices jovenes se pegaron a Coraline y le tienen tomadas las manos para
-que siga en la obra. Sus manos son blancas y frias, como de porcelana (les
-brilla un destello helado). Abajo, todos los perros aplauden a la vez.
-Se usa en cap04_r12.
-
-Lo que se mueve: los aplausos de los perros, el destello frio de las manos
-y los focos del arco.
-"""
+"""FONDO DIBUJADO CON CODIGO: LOS PERROS APLAUDEN Y LAS ACTRICES TOMAN A CORALINE DE LAS MANOS."""
 
 import math
 

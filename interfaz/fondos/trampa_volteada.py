@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA TRAMPA VOLTEADA, MUY BIEN ACOMODADA. UNA BURLA.
-
-El salon de manana, con luz clara (algo_bajo_muebles.py), con el sofa de
-siempre. Frente al sofa, la ratonera amanecio boca abajo, derechita
-y con el pedazo de queso puesto encima como adorno, igual que un regalo:
-una burla. Coraline, en pijama, la mira con una venita de coraje. Se usa en
-cap12_r15.
-
-Lo que se mueve: el destellito sobre la trampa, la venita de Coraline, el
-polvo en la luz de la manana.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA TRAMPA VOLTEADA, MUY BIEN ACOMODADA. UNA BURLA."""
 
 import math
 

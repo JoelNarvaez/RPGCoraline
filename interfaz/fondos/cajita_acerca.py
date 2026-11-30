@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "¿DOLER? NI UN POQUITO".
-
-Acercamiento a la otra madre en la cocina (cocina_propuesta.py), desde los
-ojos de Coraline: su cara palida, la sonrisa y los botones enormes que
-brillan. Pregunta "¿doler?" como si nunca hubiera oido la palabra y acerca
-la cajita de los botones hasta casi tocar la pantalla. Se usa en cap04_r18.
-
-Lo que se mueve: la cajita se acerca y se aleja un poquito (como si la
-empujara hacia Coraline), los botones brillan y la vela parpadea.
-"""
+"""FONDO DIBUJADO CON CODIGO: "¿DOLER? NI UN POQUITO"."""
 
 import math
 

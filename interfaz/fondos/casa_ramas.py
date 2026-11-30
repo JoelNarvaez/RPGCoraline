@@ -1,21 +1,4 @@
-"""PARTES COMPARTIDAS POR LOS FONDOS DE LAS RAMAS DEL CAPITULO 12.
-
-Ya es el mundo de verdad: casi todo se arma con cuartos que ya existen
-(despertar_sillon.py, algo_bajo_muebles.py, valentia_gato.py,
-recamara_papas.py, cocina_sola.py). Aqui solo esta lo que hacia falta:
-
-- El papa de verdad de cuerpo entero (en los otros capitulos solo salia de
-  espaldas, en el espejo o en la cama): sueter verde, pelo cafe y lentes,
-  con los colores de espejo_padres.py. Poses: "normal", "brazos_cruzados"
-  (se hace el ofendido) y "levanta" (levanta algo a la luz). Tambien
-  agachado con la linterna.
-- salon_tarde(), salon_noche() y cuarto_noche(): los cuartos ya pintados,
-  sin personajes, para reacomodarlos en cada rama.
-- trampa(): una ratonera de madera (armada, cerrada o volteada).
-- coraline_en_sillon(): Coraline sentada en el sillon de la abuela, despierta.
-
-Lo que ya existia no cambio.
-"""
+"""PARTES COMPARTIDAS POR LOS FONDOS DE LAS RAMAS DEL CAPITULO 12."""
 
 import math
 
@@ -49,9 +32,7 @@ SPRITES = {}
 CAPAS = {}
 
 
-# --------------------------------------------------
 # EL PAPA DE VERDAD
-# --------------------------------------------------
 
 def armar_papa(pose: str) -> pygame.Surface:
 
@@ -185,16 +166,11 @@ def dibujar_papa_agachado(lienzo: pygame.Surface, x: int, y_piso: int, mira_dere
     return (x + d * 40, y_piso - 12)
 
 
-# --------------------------------------------------
 # LOS CUARTOS YA PINTADOS
-# --------------------------------------------------
 
 def salon_tarde() -> dict:
 
-    """EL SALON DE TARDE CON EL SILLON DE LA ABUELA (despertar_sillon.py), SIN CORALINE NI LA MAMA.
-
-    Regresa las capas: "atras" (cuarto y respaldo), "frente" (asiento), "rayo" y "orillas".
-    """
+    """EL SALON DE TARDE CON EL SILLON DE LA ABUELA (despertar_sillon.py), SIN CORALINE NI LA MAMA."""
 
     if not despertar_sillon.CAPAS:
         despertar_sillon.crear_fijo()
@@ -276,9 +252,7 @@ def cuarto_noche(oscuro: bool = True) -> pygame.Surface:
     return CAPAS[clave].copy()
 
 
-# --------------------------------------------------
 # COSITAS
-# --------------------------------------------------
 
 def trampa(lienzo: pygame.Surface, x: int, y_piso: int, como: str, tamano: int = 1, queso: bool = True) -> None:
 
@@ -334,16 +308,11 @@ def golpe_risa(lienzo: pygame.Surface, x: int, y: int, tiempo: float, desfase: f
         lienzo.blit(capa, (x + int(math.sin(fase * 6 + i) * 3) + i * 12, y - int(fase * 22)))
 
 
-# --------------------------------------------------
 # EL PRADO DEL SUENO
-# --------------------------------------------------
 
 def prado(atardecer: bool = False) -> pygame.Surface:
 
-    """EL PRADO DEL PICNIC (picnic_prado.py) SIN CORALINE: PAISAJE, MANTEL Y LA BRUMA CLARA DEL SUENO.
-
-    Con atardecer = True el cielo y el pasto se pintan de naranja y morado.
-    """
+    """EL PRADO DEL PICNIC (picnic_prado.py) SIN CORALINE: PAISAJE, MANTEL Y LA BRUMA CLARA DEL SUENO."""
 
     from interfaz.fondos import picnic_prado
 

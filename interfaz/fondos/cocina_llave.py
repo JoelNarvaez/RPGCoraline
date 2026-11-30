@@ -1,12 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE YA TIENE LA LLAVE NEGRA.
-
-La misma cocina de cocina_sola.py, pero ahora la silla esta trepada encima
-de la mesa, chueca, y en el marco de la puerta solo queda el clavo. Coraline
-ya bajo y aprieta la llave en la mano: esta helada. Se usa en cap01_r19.
-
-Lo que se mueve: el segundero del reloj, el brillo de la llave, un vaho frio
-que sale de ella y el polvo en la luz de la ventana.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE YA TIENE LA LLAVE NEGRA."""
 
 import math
 
@@ -77,9 +69,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_frio(lienzo: pygame.Surface, tiempo: float) -> None:
 

@@ -1,9 +1,4 @@
-"""DISENO LIBRETA: LA HOJA DE CUADERNO DONDE CORALINE ANOTA EL RETO DE SU PAPA.
-
-La narracion va sobre renglones azules con margen rojo y espiral arriba, y
-las opciones se marcan como con resaltador. Se usa cuando Coraline cuenta
-puertas y anota lo azul (cap01_n03 y cap01_m01).
-"""
+"""DISENO LIBRETA: LA HOJA DE CUADERNO DONDE CORALINE ANOTA EL RETO DE SU PAPA."""
 
 import pygame
 

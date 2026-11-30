@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: NADIE TIENE TIEMPO HOY.
-
-La sala de la tele (tele_ramas.py). La mama ya se da la vuelta hacia su
-escritorio con su taza de cafe, mientras le promete ir a comprar ropa para
-la escuela. Coraline se queda sola junto al sofa: en su nube, una bolsa de
-tienda con camisas grises... tachada. Ella no quiere ropa nueva: quiere que
-alguien le haga caso hoy. Se usa en cap01_r10.
-
-Lo que se mueve: la mama que se aleja y regresa (ciclo de 7 s), el vapor del
-cafe, la nube con la X que late y el suspiro de Coraline.
-"""
+"""FONDO DIBUJADO CON CODIGO: NADIE TIENE TIEMPO HOY."""
 
 import pygame
 

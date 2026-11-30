@@ -1,18 +1,4 @@
-"""PARTES COMPARTIDAS: LAS RAMAS DEL FIN DEL MUNDO (CAPITULO 6).
-
-Todas son la misma tarde gris de fin_del_mundo.py (cielo, pasto, arboles que
-se borran y la blancura) y la casa rosa vista desde atras, pero con otras
-composiciones. Los nodos que las usan tienen "espejo": true y el diseño
-exploracion_derecha, igual que cap06_n02: aqui se dibuja la accion a la
-derecha y en el juego queda a la izquierda. Por eso estas escenas no llevan
-letras (saldrian al reves).
-
-- dibujar_fondo(): cielo y pasto de punta a punta.
-- dibujar_casa(): la casa rosa completa y chiquita, vista desde atras.
-- blancura(): la nada blanca que tapa el mundo desde una orilla.
-
-Lo de fin_del_mundo.py no cambio.
-"""
+"""PARTES COMPARTIDAS: LAS RAMAS DEL FIN DEL MUNDO (CAPITULO 6)."""
 
 import math
 

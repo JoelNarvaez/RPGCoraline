@@ -1,17 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE DIBUJA LA CASA DESDE EL JARDIN.
-
-Muy de cerca, sobre el escritorio del cuarto de la mama (mama_papeles.py):
-una hoja blanca y la mano de Coraline con un lapiz. El dibujo se va haciendo
-solo, trazo por trazo: el techo, las chimeneas, las ventanas, el pozo... y
-al final, junto a la casa, un signo de pregunta: no tiene idea de cuantas
-puertas hay por dentro. La lluvia corre por la ventana del fondo. Se usa en
-cap01_r18.
-
-La escena se dibuja a la mitad (320 x 180) y se agranda al doble.
-
-Lo que se mueve (ciclo de 10 s): los trazos que aparecen uno por uno, el lapiz
-que los sigue, el signo de pregunta al final y la lluvia.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE DIBUJA LA CASA DESDE EL JARDIN."""
 
 import pygame
 

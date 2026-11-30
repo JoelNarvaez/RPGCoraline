@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "ESAS SON MIAS". LOS BOTONES SE CLAVAN EN LA CANICA.
-
-El salon de la otra madre (salon_otro.py), de cerca y con la luz enrojecida.
-Coraline, con el gato en un brazo, levanta con la otra mano una de las
-canicas (un alma) que brilla; el gato le bufa a la otra madre. La otra madre estira los
-brazos sin darse cuenta y sus botones se clavan en la canica, hambrientos:
-dos rayas punteadas van de sus ojos a la canica. Dice despacio "ESAS SON
-MIAS". Se usa en cap11_r07.
-
-Lo que se mueve: el brillo de la canica, las rayas punteadas que avanzan,
-los botones, el gato que bufa, el fuego y el globo que tiembla.
-"""
+"""FONDO DIBUJADO CON CODIGO: "ESAS SON MIAS". LOS BOTONES SE CLAVAN EN LA CANICA."""
 
 import math
 

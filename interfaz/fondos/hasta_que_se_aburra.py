@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "TIENES HASTA QUE YO ME ABURRA". SE RIE.
-
-La cocina del desayuno (cocina_ramas.py). En la pared aparece un reloj
-redondo cuyas manecillas giran sin control: aqui el tiempo no vale nada. La
-otra madre se rie como si fuera un chiste ("JA JA") y a Coraline no le hace
-gracia: tiene una nubecita gris encima. Se usa en cap08_r10.
-
-Lo que se mueve: las manecillas que dan vueltas a distinta velocidad, el
-"JA JA" que brinca, la nubecita de Coraline y los botones.
-"""
+"""FONDO DIBUJADO CON CODIGO: "TIENES HASTA QUE YO ME ABURRA". SE RIE."""
 
 import math
 

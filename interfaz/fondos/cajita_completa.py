@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA AGUJA VUELVE SOLA A LA CAJITA.
-
-El mismo acercamiento de aguja_cerca.py (el mantel y la cocina desenfocada),
-pero la mano de Coraline ya no tiene nada: salio vacia del bolsillo del
-impermeable. Sobre la mesa, la cajita vuelve a estar completa, con la aguja
-en su lugar y un destello, como si nunca se hubiera movido. Se usa en
-cap04_r19.
-
-Lo que se mueve: los destellos de la cajita, el "?" sobre la mano vacia y
-un hilito que se mece colgado de la aguja.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA AGUJA VUELVE SOLA A LA CAJITA."""
 
 import math
 

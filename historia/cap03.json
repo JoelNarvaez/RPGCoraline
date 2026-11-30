@@ -23,11 +23,15 @@
           "efectos": {
             "estadisticas": {
               "cordura": -1
-            }
+            },
+            "recordar": [
+              "pidio_guantes"
+            ]
           }
         }
       ],
-      "imagen": "casa.jpg"
+      "imagen": "casa.jpg",
+      "musica": "aburrido"
     },
     "cap03_r01": {
       "texto": "Su mamá dice que no sin voltear a verla: los guantes son carísimos y, además, nadie en la escuela usa guantes verdes. Coraline contesta que justo por eso los quiere. Su mamá ya está formada en la caja.",
@@ -53,7 +57,8 @@
           "destino": "cap03_r09",
           "canonica": false
         }
-      ]
+      ],
+      "musica": "aburrido"
     },
     "cap03_r08": {
       "texto": "Coraline le propone un trato: si le compra los guantes, no se queja de la escuela en todo el año. Su mamá sonríe por primera vez en el día, pero niega con la cabeza: «Esos guantes son para payasos».",
@@ -71,30 +76,17 @@
         },
         {
           "texto": "Decirle que a ella le gustan los payasos",
-          "destino": "cap03_r10",
-          "canonica": false
-        }
-      ]
-    },
-    "cap03_r10": {
-      "texto": "Su mamá suelta una carcajada que hace voltear a la cajera. No le compra los guantes, pero de regreso se detienen a tomar un chocolate caliente. Por un rato, Coraline se olvida de la ropa gris.",
-      "canonico": false,
-      "diseno": "exploracion",
-      "fondo": "chocolate_caliente",
-      "imagen": "casa.jpg",
-      "titulo_escena": "Chocolate caliente",
-      "opciones": [
-        {
-          "texto": "Continuar",
           "destino": "cap03_n02",
-          "canonica": true,
+          "canonica": false,
           "efectos": {
             "estadisticas": {
               "cordura": 1
             }
-          }
+          },
+          "puente": "Su mamá suelta una carcajada y, de regreso, toman chocolate caliente."
         }
-      ]
+      ],
+      "musica": "aburrido"
     },
     "cap03_r09": {
       "texto": "Coraline mete los guantes debajo de las camisas grises. En la caja, la señora los encuentra y los levanta para que todos los vean. Su mamá la mira con las cejas muy arriba.",
@@ -112,30 +104,17 @@
         },
         {
           "texto": "Decir que no sabe cómo llegaron ahí",
-          "destino": "cap03_r11",
+          "destino": "cap03_n02",
           "canonica": false,
           "efectos": {
             "estadisticas": {
               "cordura": -1
             }
-          }
+          },
+          "puente": "Nadie le cree, y su mamá no le habla en todo el camino."
         }
-      ]
-    },
-    "cap03_r11": {
-      "texto": "Nadie le cree, claro. Su mamá paga las camisas grises sin decir nada y no le habla en todo el camino de regreso. Coraline mira por la ventana del camión, sintiéndose más gris que su ropa nueva.",
-      "canonico": false,
-      "diseno": "exploracion",
-      "fondo": "camion_gris",
-      "imagen": "casa.jpg",
-      "titulo_escena": "Nadie le cree",
-      "opciones": [
-        {
-          "texto": "Continuar",
-          "destino": "cap03_n02",
-          "canonica": true
-        }
-      ]
+      ],
+      "musica": "aburrido"
     },
     "cap03_n02": {
       "texto": "En casa, su mamá sale otra vez a hacer compras y la deja sola. El departamento está en silencio. Coraline recuerda la puerta del salón y la llave negra en lo alto de la cocina.",
@@ -169,7 +148,8 @@
           }
         }
       ],
-      "imagen": "cocina.jpg"
+      "imagen": "cocina.jpg",
+      "musica": "misterio"
     },
     "cap03_r02": {
       "texto": "Coraline prende la tele y cambia de canal hasta que se le cansa el dedo. Pasa una hora y su mamá no regresa. La casa está tan callada que se oye el reloj de la cocina. La llave negra no se le quita de la cabeza.",
@@ -203,7 +183,8 @@
           "destino": "cap03_r13",
           "canonica": false
         }
-      ]
+      ],
+      "musica": "misterio"
     },
     "cap03_r12": {
       "texto": "Toca la puerta de las vecinas, pero nadie abre: solo ladran los perros. En la puerta hay una nota con letra muy elegante: «Salimos al centro. Volvemos a las seis».",
@@ -229,33 +210,20 @@
         },
         {
           "texto": "Subir a buscar al anciano",
-          "destino": "cap03_r14",
-          "canonica": false
-        }
-      ]
-    },
-    "cap03_r14": {
-      "texto": "La puerta del ático está cerrada. Del otro lado, el anciano cuenta muy serio: «Uno, dos, tres... no, no, otra vez». Los ratones ensayan y no quiere que lo interrumpan. Coraline regresa a casa y se sube a una silla para tomar la llave.",
-      "canonico": false,
-      "diseno": "exploracion",
-      "fondo": "ensayo_conteo",
-      "imagen": "atico.jpg",
-      "titulo_escena": "Ensayo",
-      "opciones": [
-        {
-          "texto": "Continuar",
           "destino": "cap03_m01",
-          "canonica": true,
+          "canonica": false,
           "efectos": {
-            "estadisticas": {
-              "valentia": 1
-            },
             "agregar_objetos": [
               "llave_negra"
-            ]
-          }
+            ],
+            "estadisticas": {
+              "valentia": 1
+            }
+          },
+          "puente": "El anciano no abre: los ratones están ensayando. Coraline regresa por la llave."
         }
-      ]
+      ],
+      "musica": "misterio"
     },
     "cap03_r13": {
       "texto": "Pasa otra hora. En la tele dan un programa de jardinería que nadie en el mundo vería. Afuera empieza a oscurecer y su mamá sigue sin volver. Desde el salón le llega una corriente de aire frío.",
@@ -284,7 +252,8 @@
           "destino": "cap03_r15",
           "canonica": false
         }
-      ]
+      ],
+      "musica": "misterio"
     },
     "cap03_r15": {
       "texto": "En la penumbra, la puerta tallada parece más grande que de día. Coraline pega la oreja a la madera. Del otro lado, donde solo debería haber ladrillos, se oye algo muy bajito: como una cuchara contra una olla.",
@@ -310,38 +279,21 @@
         },
         {
           "texto": "Mirar por el ojo de la cerradura",
-          "destino": "cap03_r16",
+          "destino": "cap03_m01",
           "canonica": false,
           "efectos": {
             "estadisticas": {
-              "cordura": -1
-            }
-          }
-        }
-      ]
-    },
-    "cap03_r16": {
-      "texto": "Por el hueco de la cerradura no se ven ladrillos: todo está negro. Pero de pronto, muy lejos, cruza una lucecita pálida, como alguien que camina con una vela. Coraline se aparta de un brinco y corre por la llave.",
-      "canonico": false,
-      "diseno": "exploracion",
-      "fondo": "ojo_cerradura",
-      "imagen": "salon.jpg",
-      "titulo_escena": "El ojo de la cerradura",
-      "opciones": [
-        {
-          "texto": "Continuar",
-          "destino": "cap03_m01",
-          "canonica": true,
-          "efectos": {
-            "estadisticas": {
+              "cordura": -1,
               "valentia": 1
             },
             "agregar_objetos": [
               "llave_negra"
             ]
-          }
+          },
+          "puente": "Por la cerradura no se ven ladrillos: todo está negro. Coraline va por la llave."
         }
-      ]
+      ],
+      "musica": "misterio"
     },
     "cap03_m01": {
       "texto": "La llave negra está helada y pesa más de lo que parece. La cerradura de la puerta del salón está al otro lado del cuarto.",
@@ -367,7 +319,8 @@
             }
           }
         }
-      }
+      },
+      "musica": "misterio"
     },
     "cap03_n03": {
       "texto": "Abre la puerta del salón. Esta vez no hay ladrillos: hay un pasillo oscuro y frío que huele a humedad, como un sótano viejo. Al fondo se ve una luz débil.",
@@ -415,7 +368,8 @@
           }
         }
       ],
-      "imagen": "pasillo.jpg"
+      "imagen": "pasillo.jpg",
+      "musica": "suspenso"
     },
     "cap03_r03": {
       "texto": "Coraline cierra la puerta con el corazón golpeándole el pecho y se sienta en el sillón. Le da vueltas a la llave helada entre los dedos. El salón está muy callado. Del otro lado de la puerta no se oye nada... todavía.",
@@ -442,7 +396,8 @@
           "destino": "cap03_r17",
           "canonica": false
         }
-      ]
+      ],
+      "musica": "suspenso"
     },
     "cap03_r17": {
       "texto": "Pasa media hora. Nadie llega. Por debajo de la puerta empieza a salir un olor a pollo asado y pan recién horneado, igual al de aquella vez que se asomó entre los ladrillos. A Coraline le gruñe el estómago.",
@@ -466,31 +421,18 @@
         },
         {
           "texto": "Comerse un pan de la cocina",
-          "destino": "cap03_r18",
-          "canonica": false
-        }
-      ]
-    },
-    "cap03_r18": {
-      "texto": "El pan de su cocina está duro y sabe a cartón comparado con ese olor. Coraline se lo termina de todos modos, abre la puerta otra vez y entra al pasillo.",
-      "canonico": false,
-      "diseno": "exploracion",
-      "fondo": "pan_carton",
-      "imagen": "salon.jpg",
-      "titulo_escena": "Pan de cartón",
-      "opciones": [
-        {
-          "texto": "Continuar",
           "destino": "cap03_n04",
-          "canonica": true,
+          "canonica": false,
           "efectos": {
             "estadisticas": {
               "valentia": 1,
               "cordura": -1
             }
-          }
+          },
+          "puente": "El pan de su cocina sabe a cartón. Se lo termina y cruza el pasillo."
         }
-      ]
+      ],
+      "musica": "suspenso"
     },
     "cap03_r04": {
       "texto": "Por el agujero de la piedra, las paredes del pasillo se inflan y se desinflan como si respiraran. Y al fondo, donde se ve la lucecita, no hay luz: solo un hueco gris. Coraline traga saliva.",
@@ -514,31 +456,18 @@
         },
         {
           "texto": "Guardar la piedra y cruzar con los ojos cerrados",
-          "destino": "cap03_r19",
-          "canonica": false
-        }
-      ]
-    },
-    "cap03_r19": {
-      "texto": "Coraline guarda la piedra y camina contando los pasos. A los treinta, el piso frío de piedra se vuelve suave, como una alfombra, y huele a comida. Abre los ojos: está en una cocina que conoce muy bien.",
-      "canonico": false,
-      "diseno": "exploracion",
-      "fondo": "treinta_pasos",
-      "imagen": "pasillo.jpg",
-      "titulo_escena": "Con los ojos cerrados",
-      "opciones": [
-        {
-          "texto": "Continuar",
           "destino": "cap03_n04",
-          "canonica": true,
+          "canonica": false,
           "efectos": {
             "estadisticas": {
               "valentia": 1,
               "cordura": -1
             }
-          }
+          },
+          "puente": "Cruza con los ojos cerrados, contando treinta pasos."
         }
-      ]
+      ],
+      "musica": "suspenso"
     },
     "cap03_n04": {
       "texto": "Al final del pasillo hay un departamento idéntico al suyo, pero más bonito. En la cocina, una mujer igual a su mamá cocina pollo asado. Solo que es más alta, más pálida, y en lugar de ojos tiene dos botones negros. Le dice que es su otra madre.",
@@ -551,7 +480,12 @@
         {
           "texto": "Sentarse a comer con ella",
           "destino": "cap03_n05",
-          "canonica": true
+          "canonica": true,
+          "efectos": {
+            "recordar": [
+              "probo_su_comida"
+            ]
+          }
         },
         {
           "texto": "Salir corriendo de regreso",
@@ -560,7 +494,10 @@
           "efectos": {
             "estadisticas": {
               "cordura": -1
-            }
+            },
+            "recordar": [
+              "huyo_de_la_cena"
+            ]
           }
         }
       ],
@@ -610,29 +547,14 @@
         },
         {
           "texto": "Esconderse en un armario del pasillo",
-          "destino": "cap03_r21",
+          "destino": "cap03_n05",
           "canonica": false,
           "efectos": {
             "estadisticas": {
               "cordura": -1
             }
-          }
-        }
-      ]
-    },
-    "cap03_r21": {
-      "texto": "En cuanto cierra el armario, la puerta se abre. La otra madre la mira desde arriba, sonriendo. «¿Quieres jugar a las escondidas? Después de comer», le dice, y le toma la mano. Sus dedos están fríos y son demasiado largos.",
-      "canonico": false,
-      "diseno": "exploracion_derecha",
-      "fondo": "escondidas_armario",
-      "espejo": true,
-      "imagen": "pasillo.jpg",
-      "titulo_escena": "A las escondidas",
-      "opciones": [
-        {
-          "texto": "Continuar",
-          "destino": "cap03_n05",
-          "canonica": true
+          },
+          "puente": "La otra madre la encuentra en el armario y, sonriendo, la lleva de la mano a la mesa."
         }
       ]
     },
@@ -680,7 +602,8 @@
               "valentia": 1,
               "cordura": -1
             }
-          }
+          },
+          "puente": "La otra madre solo sonríe y le sirve más."
         }
       ]
     },
@@ -747,28 +670,14 @@
         },
         {
           "texto": "Ofrecerle un pedazo de postre",
-          "destino": "cap03_r25",
+          "destino": "cap03_n06",
           "canonica": false,
           "efectos": {
             "estadisticas": {
               "cordura": -1
             }
-          }
-        }
-      ]
-    },
-    "cap03_r25": {
-      "texto": "La rata le arrebata el postre de los dedos con los dientes y se lo lleva debajo de la cama. Desde ahí, sigue cantando. Coraline se mira el dedo: no la mordió, pero casi. Sale del cuarto.",
-      "canonico": false,
-      "diseno": "exploracion",
-      "fondo": "rata_postre",
-      "imagen": "cuarto.jpg",
-      "titulo_escena": "Una mordidita",
-      "opciones": [
-        {
-          "texto": "Continuar",
-          "destino": "cap03_n06",
-          "canonica": true
+          },
+          "puente": "La rata se lleva el postre debajo de la cama, y Coraline vuelve con los otros padres."
         }
       ]
     },
@@ -850,28 +759,14 @@
         },
         {
           "texto": "Decir que lo va a pensar",
-          "destino": "cap03_r27",
-          "canonica": false
-        }
-      ]
-    },
-    "cap03_r27": {
-      "texto": "La sonrisa de la otra madre se estira más de lo que una sonrisa debería poder estirarse. «Piénsalo», le dice. «Tenemos todo el tiempo del mundo». Coraline sale por la puerta casi corriendo.",
-      "canonico": false,
-      "diseno": "exploracion",
-      "fondo": "sonrisa_estirada",
-      "imagen": "casa.jpg",
-      "titulo_escena": "Todo el tiempo del mundo",
-      "opciones": [
-        {
-          "texto": "Continuar",
           "destino": "cap04_n01",
-          "canonica": true,
+          "canonica": false,
           "efectos": {
             "estadisticas": {
               "valentia": 1
             }
-          }
+          },
+          "puente": "«Tenemos todo el tiempo del mundo», le dice la otra madre. Coraline sale casi corriendo."
         }
       ]
     }

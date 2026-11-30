@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL MAS PEQUENO SE ASOMA, TIMIDO.
-
-El hueco de hueco_espejo.py visto de cerca (al doble). Pasa mucho tiempo (o
-nada); Coraline esta sentada, callada. El fantasma mas pequeno se asoma desde
-lo oscuro y le pregunta, muy bajito, "¿YA NO ESTAS ENOJADA?". Los otros dos
-esperan lejos. Se usa en cap07_r10.
-
-Lo que se mueve: el pequeno se asoma y se vuelve a esconder (ciclo de 6 s),
-su globo sale cuando ya se asomo; los otros dos flotan apenas visibles.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL MAS PEQUENO SE ASOMA, TIMIDO."""
 
 import math
 

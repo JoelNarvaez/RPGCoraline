@@ -1,16 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: UNA MANO HELADA TOMA LA DE CORALINE.
-
-Muy de cerca, en lo oscuro del hueco detras del espejo: la mano de Coraline
-(manga amarilla, guante azul sin dedos) y una mano palida de nino,
-transparente, que sale de la oscuridad y la aprieta con mucho cuidado. Se usa
-en cap07_r07.
-
-La escena se dibuja a la mitad (320 x 180) y se agranda al doble, para que
-los pixeles midan lo mismo que en las otras escenas de cerca del capitulo 7.
-
-Lo que se mueve: la mano palida llega, aprieta un momento y se suelta (ciclo
-de 7 s); su luz fria late, y salen chispitas de escarcha donde se tocan.
-"""
+"""FONDO DIBUJADO CON CODIGO: UNA MANO HELADA TOMA LA DE CORALINE."""
 
 import math
 

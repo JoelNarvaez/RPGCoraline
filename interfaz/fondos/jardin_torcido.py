@@ -1,14 +1,4 @@
-"""PARTES DEL JARDIN TORCIDO PARA LAS RAMAS DEL CAPITULO 9.
-
-Las ramas de cap09_n01 (r01, r06, r07 y r08) pasan afuera de la casa
-torcida de casa_torcida.py. Aqui esta lo que se repite:
-
-- casa_ondulada(): la casa medio gris que ondula (la de casa_torcida.py).
-- flores_de_papel(): un macizo de flores recortadas en papel que se doblan
-  tiesas, como hojas, y enseñan la orilla blanca.
-- figuras(): la otra madre (en la pose que se pida) y Coraline, con su
-  contorno, en una capa aparte que no ondula.
-"""
+"""PARTES DEL JARDIN TORCIDO PARA LAS RAMAS DEL CAPITULO 9."""
 
 import math
 

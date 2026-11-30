@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA OTRA CASA, COMO UNA IMITACION TORCIDA DE SI MISMA.
-
-Es la casa rosa de exterior_gato.py (cap. 4, de Wendy), pero se le esta
-acabando el truco: los colores estan medio apagados y toda la casa ondula
-como si fuera un dibujo en el agua. La otra madre espera en el pasto con los
-brazos cruzados y le ofrece "una pequena pista" con voz melosa: de su burbuja
-salen corazoncitos y una flechita. Coraline la mira desde el camino. Se usa
-en cap09_n01 y en su rama cap09_r01.
-
-Lo que se mueve: la casa que ondula, los corazoncitos que suben y se
-deshacen, la burbuja de la pista y los botones de la otra madre.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA OTRA CASA, COMO UNA IMITACION TORCIDA DE SI MISMA."""
 
 import math
 
@@ -28,9 +17,7 @@ BURBUJA = pygame.Rect(588, 92, 40, 28)
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTE FIJA
-# --------------------------------------------------
 
 def crear_capas() -> None:
 
@@ -62,9 +49,7 @@ def crear_capas() -> None:
     CAPAS["figuras"] = figuras
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_casa_ondulada(lienzo: pygame.Surface, tiempo: float) -> None:
 

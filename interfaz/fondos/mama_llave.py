@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA MAMA DE CORALINE CON LA LLAVE (CUERPO COMPLETO).
-
-La mama acaba de abrir la puerta pequena: detras solo hay ladrillos. Ella
-aparece grande junto al hueco, ensenando la llave negra, y Coraline esta al
-frente, cortada por la orilla de abajo (es la imagen del menu,
-coraline_menu.jpg, sin su fondo oscuro). La mama es el sprite de
-personajes.py agrandado 2 veces, para que se vea del tamano de esa imagen.
-Se usa en cap01_n05.
-
-La mama queda a la derecha porque a la izquierda va el panel de texto.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA MAMA DE CORALINE CON LA LLAVE (CUERPO COMPLETO)."""
 
 import os
 
@@ -42,9 +32,7 @@ COLOR_LLAVE = (16, 14, 18)
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTE FIJA: FONDO
-# --------------------------------------------------
 
 def dibujar_fondo(lienzo: pygame.Surface) -> None:
 
@@ -116,12 +104,7 @@ def es_fondo_imagen(color: pygame.Color) -> bool:
 
 def cargar_coraline() -> pygame.Surface:
 
-    """RECORTA A CORALINE DE LA IMAGEN, LA ACHICA Y LE QUITA EL FONDO OSCURO.
-
-    El fondo se borra pintando desde las orillas de arriba, izquierda y derecha
-    hacia adentro (como la cubeta de pintura), asi los oscuros de adentro
-    (contorno, guantes) no se borran.
-    """
+    """RECORTA A CORALINE DE LA IMAGEN, LA ACHICA Y LE QUITA EL FONDO OSCURO."""
 
     imagen = pygame.image.load(os.path.join(config.RUTA_IMAGENES, IMAGEN_CORALINE))
     imagen = imagen.subsurface(RECORTE_CORALINE)
@@ -223,9 +206,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_destello_llave(lienzo: pygame.Surface, tiempo: float) -> None:
 

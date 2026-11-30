@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: UN GATO NEGRO CRUZA LA NIEBLA SIN HACER RUIDO.
-
-El jardin con niebla de regreso_niebla.py, casi todo blanco: Coraline ya no
-sabe donde quedo la casa. Un gato negro grande cruza frente a ella de lado a
-lado, sin hacer ruido; a medio camino se detiene, la mira de reojo (le
-brillan los ojos) y sigue, como si supiera adonde va. Se usa en cap02_r07.
-
-Lo que se mueve (ciclo de 8 s): el gato que camina, se para a mirarla y
-sigue; la niebla que corre y Coraline que lo sigue con la mirada (signo de
-pregunta).
-"""
+"""FONDO DIBUJADO CON CODIGO: UN GATO NEGRO CRUZA LA NIEBLA SIN HACER RUIDO."""
 
 import math
 

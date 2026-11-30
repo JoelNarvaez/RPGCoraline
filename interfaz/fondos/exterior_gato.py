@@ -1,8 +1,4 @@
-"""FONDO DEL EXTERIOR DE LA OTRA CASA.
-
-CASA ROSA INSPIRADA EN EL PINK PALACE,
-CON JARDIN, CAMINO DE PIEDRA Y EL GATO NEGRO.
-"""
+"""FONDO DEL EXTERIOR DE LA OTRA CASA."""
 
 import math
 import pygame
@@ -17,9 +13,7 @@ from interfaz.fondos import personajes
 CAPAS = {}
 
 
-# --------------------------------------------------
 # CIELO Y JARDIN
-# --------------------------------------------------
 
 def dibujar_cielo(lienzo):
 
@@ -213,9 +207,7 @@ def dibujar_terreno(lienzo):
         )
 
 
-# --------------------------------------------------
 # CASA ROSA
-# --------------------------------------------------
 
 def dibujar_casa(lienzo):
 
@@ -504,9 +496,7 @@ def dibujar_casa(lienzo):
     )
 
 
-# --------------------------------------------------
 # DEPARTAMENTO DE LAS VECINAS
-# --------------------------------------------------
 
 def dibujar_marquesina(lienzo):
 
@@ -582,9 +572,7 @@ def dibujar_luces(lienzo, tiempo):
         )
 
 
-# --------------------------------------------------
 # MURO
-# --------------------------------------------------
 
 def dibujar_muro(lienzo):
 
@@ -636,9 +624,7 @@ def dibujar_muro(lienzo):
             )
 
 
-# --------------------------------------------------
 # ESCENARIO COMPLETO
-# --------------------------------------------------
 
 def crear_fijo():
 

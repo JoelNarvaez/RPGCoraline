@@ -1,20 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE ENCERRADA DETRAS DEL ESPEJO.
-
-Un hueco diminuto, apenas mas alto que Coraline, en medio de la oscuridad.
-La pared derecha es el vidrio frio del espejo: del otro lado se adivina,
-muy oscuro, el pasillo lila de espejo_otra_madre.py. No hay puerta ni manija.
-Desde la pared de la izquierda sale una mano palida y helada que le roza la
-mano. Se usa en cap07_n01 y en su rama cap07_r01.
-
-Tambien son las partes del resto del capitulo 7 (ninos_fantasma,
-almas_perdidas, advertencia_fantasmas y beso_fantasma): el hueco
-(dibujar_hueco) y los tres ninos fantasma (dibujar_fantasma), que son: el
-nino de capa y peluca blanca, la nina de cofia y el mas pequeno, que ya casi
-no tiene forma.
-
-Lo que se mueve: la mano palida que se acerca y se retira, la sombra de la
-otra madre que pasa del otro lado del vidrio y motitas de polvo en la luz.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE ENCERRADA DETRAS DEL ESPEJO."""
 
 import math
 
@@ -42,22 +26,15 @@ CAPAS = {}
 SPRITES_FANTASMA = {}
 
 
-# --------------------------------------------------
 # EL HUECO (TAMBIEN LO USAN LAS DEMAS ESCENAS DEL CAPITULO 7)
-# --------------------------------------------------
 
 def dibujar_hueco(lienzo: pygame.Surface, paredes: float) -> None:
 
-    """TODO NEGRO, EL HUECO CON PAREDES DE TABLAS Y EL VIDRIO A LA DERECHA.
-
-    paredes: que tanto se ven las tablas (1 = como en cap07_n01; menos cuando
-    los fantasmas llenan la oscuridad y el hueco parece no tener orillas).
-    """
+    """TODO NEGRO, EL HUECO CON PAREDES DE TABLAS Y EL VIDRIO A LA DERECHA."""
 
     lienzo.fill(COLOR_NEGRO)
 
-    # DEL OTRO LADO DEL VIDRIO, EL PASILLO LILA APENAS SE ADIVINA (CON MENOS paredes, CASI NADA,
-    # PARA QUE LOS FANTASMAS FLOTEN EN LA OSCURIDAD Y NO PAREZCA QUE ESTAN EN EL PASILLO)
+    # DEL OTRO LADO DEL VIDRIO, EL PASILLO APENAS SE VE
     lila = mezclar(COLOR_NEGRO, (54, 38, 60), paredes ** 2)
 
     for x in range(PASILLO.x, PASILLO.right):
@@ -99,9 +76,7 @@ def luz_del_vidrio(lienzo: pygame.Surface) -> None:
     brillo(lienzo, (VIDRIO.x, VIDRIO.centery), 70, (110, 130, 180), 40)
 
 
-# --------------------------------------------------
 # LOS TRES NINOS FANTASMA
-# --------------------------------------------------
 
 def desvanecer_abajo(sprite: pygame.Surface, desde: float) -> None:
 
@@ -194,9 +169,7 @@ def dibujar_fantasma(lienzo: pygame.Surface, quien: str, x: int, y: int, tiempo:
     lienzo.blit(sprite, (x - sprite.get_width() // 2, y + flota))
 
 
-# --------------------------------------------------
 # ESTA ESCENA (cap07_n01)
-# --------------------------------------------------
 
 def crear_fijo() -> pygame.Surface:
 

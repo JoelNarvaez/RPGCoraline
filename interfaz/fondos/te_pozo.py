@@ -1,16 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA FIESTA DE TE ENCIMA DEL POZO.
-
-El claro del prado detras de la casa (jardin_pozo.py) en una tarde dorada.
-Coraline extendio el mantel viejo de cuadros justo encima de la boca del
-pozo y lo sostiene con las tacitas de juguete en las orillas. Se sento a un
-lado con dos munecas, como si nada pasara, y "sirve el te" cantando con su
-voz mas alegre (le salen notitas). Pero el pasto alto de la izquierda se
-mueve raro y, a veces, entre las hojas brilla una una roja. Se usa en
-cap13_n02 y en su rama cap13_r02.
-
-Lo que se mueve: las notitas que suben, el pasto que se mece, el vapor de
-la tetera, el pasto que se agita solo y la una roja que se asoma.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA FIESTA DE TE ENCIMA DEL POZO."""
 
 import math
 

@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL OTRO PADRE SE TAPA LA CARA.
-
-El estudio del otro padre (estudio_ramas.py). Quiso contestar, pero no le
-salio la voz: mira asustado hacia la puerta y se tapa la cara con las manos.
-Entre los dedos, sus botones brillan como si lloraran, y unas gotitas de luz
-le resbalan por la cara. Coraline lo mira, preocupada. Se usa en cap06_r03
-("espejo": true, como cap06_n03).
-
-Lo que se mueve: los destellos de los botones entre los dedos, las gotitas
-que caen, la lampara que titila y el polvo del estudio.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL OTRO PADRE SE TAPA LA CARA."""
 
 import math
 

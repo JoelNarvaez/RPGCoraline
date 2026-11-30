@@ -1,20 +1,4 @@
-"""PARTES COMPARTIDAS POR LOS FONDOS DE LAS RAMAS DEL CAPITULO 13.
-
-Todo se arma con lo que ya existe (jardin_pozo.py, te_pozo.py,
-pozo_tablas.py, cocina_sola.py, invitacion_circo.py, personajes.py); aqui
-solo esta lo que se repite en las ramas del pozo:
-
-- prado(): el prado de la tarde ya pintado (cielo, lomas y casa a lo lejos).
-- atardecer(): el claro con el pozo tapado de pozo_tablas.py, sin Coraline,
-  con la hora que se pida ("atardecer", "anochecer" o "noche").
-- llave(): la llave negra colgando de su cordel.
-- coraline_brazo(): Coraline chica con un brazo levantado sosteniendo algo.
-- nina(): una companera de la escuela (el sprite de Coraline chica con
-  otro pelo y otro impermeable).
-- piedra_grande(): una piedra de rio para tapar el pozo.
-
-Lo que ya existia no cambio.
-"""
+"""PARTES COMPARTIDAS POR LOS FONDOS DE LAS RAMAS DEL CAPITULO 13."""
 
 import math
 

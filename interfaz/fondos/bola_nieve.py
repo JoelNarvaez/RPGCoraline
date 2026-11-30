@@ -1,16 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA BOLA DE NIEVE SOBRE LA CHIMENEA.
-
-Mas de cerca que en salon_reclamo: la chimenea del salon de la otra madre
-(salon_otro.py) se ve grande y, en la repisa, la bola de nieve con dos
-figuritas adentro que agitan las manos: son los papas de Coraline. Coraline
-le da la espalda a proposito y mira la puerta pequena, que en este mundo da a
-una pared de ladrillos. Desde la bola salen unos destellos que la llaman,
-pero ella no voltea. Se usa con "espejo" (la chimenea queda a la izquierda)
-en cap11_n02 y en su rama cap11_r02.
-
-Lo que se mueve: la nieve dentro de la bola, los papas que agitan las manos,
-los destellos, las llamas y una gota de sudor nervioso en Coraline.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA BOLA DE NIEVE SOBRE LA CHIMENEA."""
 
 import math
 

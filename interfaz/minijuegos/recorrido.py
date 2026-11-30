@@ -1,19 +1,4 @@
-"""Minijuego de recorrer la casa: Coraline cuenta puertas y ventanas cuarto por cuarto.
-
-Todo se dibuja en pixel art sobre un lienzo chico (320x180) que luego se
-agranda 4 veces, así los pixeles se ven grandes y nítidos como en un RPG.
-
-Cómo se juega:
-- En cada cuarto hay que tocar (clic) todas sus puertas y ventanas.
-- Coraline camina hasta lo que se toca.
-- Al completar un cuarto aparece una flecha para pasar al siguiente.
-- En el último cuarto está la puerta tallada: al tocarla se termina el recorrido.
-
-Datos del JSON:
-  "tiempo": segundos para todo el recorrido
-
-Responsable: Persona A
-"""
+"""Minijuego de recorrer la casa: Coraline cuenta puertas y ventanas cuarto por cuarto."""
 
 import math
 
@@ -35,8 +20,7 @@ COLOR_TABLA: tuple = (52, 36, 28)
 COLOR_MARCA: tuple = (255, 226, 120)
 COLOR_LAPIZ: tuple = (40, 40, 60)
 
-# Cada cuarto: nombre, colores, objetos que hay que encontrar y muebles de adorno.
-# Los objetos son rectángulos del lienzo: (x, y, ancho, alto).
+# Cada cuarto: nombre, colores, objetos por encontrar (x, y, ancho, alto) y muebles.
 CUARTOS: list = [
     {
         "nombre": "La cocina",
@@ -80,7 +64,7 @@ CUARTOS: list = [
 ]
 
 
-# ------------------------------------------------------------ Datos del juego
+# DATOS DEL JUEGO
 
 def contar(tipos: list) -> int:
     """Cuántos objetos de esos tipos hay en toda la casa."""
@@ -139,7 +123,7 @@ def rect_flecha() -> pygame.Rect:
     return pygame.Rect(ANCHO_LIENZO - 30, Y_PISO + 8, 24, 22)
 
 
-# ------------------------------------------------------------ Eventos
+# EVENTOS
 
 def tocar_objeto(juego: dict, indice: int) -> None:
     """Marca un objeto como encontrado y manda a Coraline hacia él."""
@@ -251,7 +235,7 @@ def actualizar(juego: dict, dt: float) -> None:
         juego["resultado"] = "fallo"
 
 
-# ------------------------------------------------------------ Dibujo del cuarto
+# DIBUJO DEL CUARTO
 
 def mezclar(color: tuple, otro: tuple, cuanto: float) -> tuple:
     """Color intermedio entre dos colores (cuanto = 0 es el primero, 1 el segundo)."""
@@ -454,10 +438,9 @@ def dibujar_mueble(lienzo: pygame.Surface, nombre: str, x: int, reloj: float) ->
         pygame.draw.circle(lienzo, (200, 170, 80), (x + 11 + pendulo, piso - 22), 3)
 
 
-# ------------------------------------------------------------ Coraline (sprite pixel por pixel)
+# CORALINE (SPRITE PIXEL POR PIXEL)
 
-# Cada letra es un color; "." es transparente. Coraline mira a la derecha y
-# carga la libreta con la mano de enfrente.
+# Cada letra es un color; "." es transparente.
 COLORES_SPRITE: dict = {
     "O": (24, 20, 30),      # contorno
     "H": (30, 48, 150),     # pelo oscuro

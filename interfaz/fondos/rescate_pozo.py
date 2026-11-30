@@ -1,16 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL ANCIANO DE ARRIBA SACA A CORALINE DEL POZO.
-
-El mismo prado nublado de pozo_borde.py. Coraline ya esta sentada en el
-pasto, a salvo, y el anciano de los ratones (el de atico_ratones.py) esta
-parado junto al pozo con las manos en la cintura, recuperando el aire. Se usa
-en cap01_r12.
-
-El anciano se dibuja con las partes de atico_ratones.py en una capa aparte y
-se baja al piso del prado, porque esas partes tienen la altura del atico.
-
-Lo que se mueve: el anciano jadea (le salen bocanadas de aire y se le
-mueve el bigote), parpadea, y la hierba se mece.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL ANCIANO DE ARRIBA SACA A CORALINE DEL POZO."""
 
 import math
 
@@ -87,9 +75,7 @@ def crear_fijo() -> pygame.Surface:
     return lienzo
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def dibujar_bocanadas(lienzo: pygame.Surface, tiempo: float) -> None:
 

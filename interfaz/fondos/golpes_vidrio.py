@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE GOLPEA EL VIDRIO Y NADIE LA OYE.
-
-El hueco de hueco_espejo.py visto de cerca (al doble). Coraline de pie,
-pegada al vidrio, golpeandolo. Del otro lado, el pasillo lila
-borroso y vacio. Detras de ella, el fantasma mas pequeno le susurra "NO TE
-OYE". Se usa en cap07_r06.
-
-Lo que se mueve: en cada golpe el vidrio destella y
-salen ondas hacia el pasillo, que nadie escucha. El globo del susurro
-aparece y se va.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE GOLPEA EL VIDRIO Y NADIE LA OYE."""
 
 import math
 

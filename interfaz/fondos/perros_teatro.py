@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: TODOS SUS PERROS FUERON PERROS DE TEATRO.
-
-El jardin con niebla con la senorita Spink (niebla_spink.py). Ella cuenta que
-sus perros sabian sentarse justo cuando caia el telon: en su nube, un telon
-rojo que baja y un perrito que se sienta al mismo tiempo. Al perrito mas
-cercano a Coraline le salen corazoncitos. Se usa en cap02_r11.
-
-Lo que se mueve (ciclo de 4 s): el telon que baja y sube en la nube, el
-perrito de la nube que se sienta, los corazoncitos, la
-niebla y los ojos de Spink.
-"""
+"""FONDO DIBUJADO CON CODIGO: TODOS SUS PERROS FUERON PERROS DE TEATRO."""
 
 import pygame
 

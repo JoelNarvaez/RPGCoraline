@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL SOL BAJA Y LOS NINOS SE VUELVEN TRANSPARENTES.
-
-El prado del sueno (picnic_prado.py) al atardecer: el cielo naranja y
-morado, el sol grande y bajo, las sombras largas. Los tres ninos se van
-haciendo transparentes mientras flotan hacia arriba y se despiden: "TEN
-CUIDADO". Coraline, junto al mantel, les dice adios con la mano. Se usa en
-cap12_r13.
-
-Lo que se mueve (ciclo de 8 s): los ninos que suben y se borran poco a
-poco, la mano de Coraline que se agita, el sol que late y los petalos.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL SOL BAJA Y LOS NINOS SE VUELVEN TRANSPARENTES."""
 
 import math
 

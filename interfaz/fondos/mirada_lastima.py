@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LAS VECINAS SE CALLAN Y LA MIRAN CON LASTIMA.
-
-La sala de las actrices con la mesita del te (sala_ramas.py), pero la luz
-baja y todo se enfria. Las dos vecinas se quedan calladas (globos con tres
-puntitos) y le ponen cejas tristes a Coraline, como a alguien que esta a
-punto de perderse en el bosque. A Coraline se le borra la sonrisa: le sale
-una nubecita gris encima. Se usa en cap02_r04.
-
-Lo que se mueve: el silencio (los globos de puntitos que salen por turnos),
-el vapor del te que se va apagando, la nubecita gris y los parpadeos.
-"""
+"""FONDO DIBUJADO CON CODIGO: LAS VECINAS SE CALLAN Y LA MIRAN CON LASTIMA."""
 
 import math
 

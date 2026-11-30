@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "ALGUIEN QUE VIVIO AQUI HACE MUCHO, MUCHO TIEMPO".
-
-El salon con la puerta abierta a los ladrillos (ladrillos_partes.py). La
-mama cuenta lo que oyo a las vecinas: en su nube, como foto vieja (en
-sepia), la casa de antes con una silueta alta y delgada en la ventana,
-de dedos muy largos. Luego cambia de tema: la nube se vuelve una olla del
-papa echando humo (hoy cocina el). Se usa en cap01_r23.
-
-Lo que se mueve (ciclo de 8 s): la nube sepia que tiembla como foto vieja, la
-silueta que aparece y se borra en la ventana, despues la olla con humo.
-"""
+"""FONDO DIBUJADO CON CODIGO: "ALGUIEN QUE VIVIO AQUI HACE MUCHO, MUCHO TIEMPO"."""
 
 import math
 

@@ -1,20 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: METER LA MANO EN LA TELARANA POR LA SEGUNDA CANICA.
-
-De cerca, en el escenario oscuro del teatro abandonado (teatro_abandonado.py):
-una telarana enorme con la segunda canica envuelta en hilos en el centro. La
-mano de Coraline (manga amarilla, guante azul) entra desde abajo y se acerca
-despacio, dudando. En la oscuridad detras de la telarana se van asomando las
-dos caras palidas de la criatura y, por la orilla, entra un brazo largo de
-dedos flacos que tambien va hacia la canica. Se usa en cap08_n04.
-
-Todo va en un ciclo de DURACION segundos:
-- la mano avanza, se detiene, se echa un poco para atras y vuelve a avanzar,
-- la criatura se asoma poco a poco y su brazo se arrastra por la telarana,
-- la telarana tiembla mas entre mas cerca esta la mano,
-- las orillas se oscurecen con un latido que se va acelerando,
-- al final se abren los ojos de la criatura, la telarana se sacude y todo
-  se va a negro antes de volver a empezar.
-"""
+"""FONDO DIBUJADO CON CODIGO: METER LA MANO EN LA TELARANA POR LA SEGUNDA CANICA."""
 
 import math
 
@@ -49,9 +33,7 @@ COLOR_PALIDO = teatro_abandonado.COLOR_PALIDO
 CAPAS = {}
 
 
-# --------------------------------------------------
 # PARTE FIJA
-# --------------------------------------------------
 
 def crear_fondo() -> pygame.Surface:
 
@@ -93,10 +75,7 @@ def crear_sombra() -> pygame.Surface:
 
 def crear_mano() -> pygame.Surface:
 
-    """LA MANO DE CORALINE APUNTANDO A LA DERECHA (DESPUES SE GIRA): MANGA LARGA, GUANTE Y DEDOS ESTIRADOS.
-
-    La manga es tan larga que siempre se sale por la orilla de abajo de la pantalla.
-    """
+    """LA MANO DE CORALINE APUNTANDO A LA DERECHA (DESPUES SE GIRA): MANGA LARGA, GUANTE Y DEDOS ESTIRADOS."""
 
     m = LARGO_MANGA
     mano = pygame.Surface((m + 70, 44), pygame.SRCALPHA)
@@ -128,9 +107,7 @@ def crear_capas() -> None:
     CAPAS["mano"] = crear_mano()
 
 
-# --------------------------------------------------
 # EL TIEMPO DE LA ESCENA
-# --------------------------------------------------
 
 def suave(avance: float) -> float:
 
@@ -162,17 +139,11 @@ def cercania(fase: float) -> float:
     return max(0.0, min(1.0, fase / SUSTO))
 
 
-# --------------------------------------------------
 # LO QUE SE MUEVE
-# --------------------------------------------------
 
 def crear_criatura(ojos_prendidos: bool) -> pygame.Surface:
 
-    """LAS DOS CABEZAS DE LA CRIATURA SALIENDO DE UN SOLO CUERPO QUE SE PIERDE EN LO OSCURO.
-
-    Caras alargadas, ladeadas una hacia la otra, con cuencas hundidas y la boca
-    cosida. Con ojos_prendidos, cada cuenca tiene un puntito blanco (el susto).
-    """
+    """LAS DOS CABEZAS DE LA CRIATURA SALIENDO DE UN SOLO CUERPO QUE SE PIERDE EN LO OSCURO."""
 
     criatura = pygame.Surface((ANCHO_CRIATURA, 190), pygame.SRCALPHA)
     centro = ANCHO_CRIATURA // 2
@@ -325,7 +296,7 @@ def dibujar_mano(lienzo: pygame.Surface, fase: float) -> None:
     punta = (INICIO_MANO[0] + (FIN_MANO[0] - INICIO_MANO[0]) * avance,
              INICIO_MANO[1] + (FIN_MANO[1] - INICIO_MANO[1]) * avance)
 
-    # DEL CENTRO DEL SPRITE A LA PUNTA HAY (PUNTA_MANO - MITAD DEL ANCHO), EN LA DIRECCION EN QUE APUNTA
+    # DISTANCIA DEL CENTRO DEL SPRITE A LA PUNTA DE LA MANO
     angulo = math.radians(ANGULO_MANO)
     distancia = PUNTA_MANO - (LARGO_MANGA + 70) / 2
     centro = (punta[0] - math.cos(angulo) * distancia, punta[1] + math.sin(angulo) * distancia)
@@ -371,8 +342,7 @@ def dibujar(ventana: pygame.Surface) -> None:
     if "fondo" not in CAPAS:
         crear_capas()
 
-    # EL CICLO EMPIEZA DESDE CERO CADA VEZ QUE SE ENTRA A LA ESCENA (SI NO SE HABIA DIBUJADO
-    # EN EL ULTIMO MEDIO SEGUNDO, ES QUE EL JUGADOR ACABA DE LLEGAR)
+    # EL CICLO EMPIEZA DESDE CERO CADA VEZ QUE SE ENTRA A LA ESCENA
     ahora = pygame.time.get_ticks() / 1000
     if ahora - CAPAS.get("ultimo", -10.0) > 0.5:
         CAPAS["inicio"] = ahora

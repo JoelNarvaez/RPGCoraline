@@ -1,17 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LOS FANTASMAS LE PRESTAN SU FUERZA Y LA PUERTA SE CIERRA.
-
-El salon de verdad (salon_puerta.py, cap. 1), de noche. Coraline empuja la
-puerta pequena con todo el cuerpo, pero del otro lado empuja la otra madre:
-por la rendija se asoman sus dedos palidos de unas rojas. Coraline les pide
-ayuda a los fantasmas y los tres ninos (los de hueco_espejo.py, cap. 7)
-aparecen encima de ella: sus manos heladas la atraviesan y se apoyan en la
-puerta, brillando. La puerta se cierra de golpe: tiembla todo, salta polvo y
-los fantasmas se desvanecen. Se usa en cap11_n05 y en su rama cap11_r05.
-
-Lo que se mueve (ciclo de 6 segundos): la rendija que se abre con los dedos,
-los fantasmas que aparecen y brillan, el portazo con su temblor y su polvo,
-y la calma despues.
-"""
+"""FONDO DIBUJADO CON CODIGO: LOS FANTASMAS LE PRESTAN SU FUERZA Y LA PUERTA SE CIERRA."""
 
 import math
 

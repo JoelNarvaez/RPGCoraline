@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: UNA PATADA CON LA BOTA. TODO CAE AL POZO.
-
-El pozo de cerca (mano_cae.py), con la boca abierta. Coraline quedo tirada
-en el pasto, boca arriba, jadeando (nubecitas de aliento y gotitas), con
-una bota todavia en alto despues de la patada. Arriba de la boca negra,
-todo se va cayendo y haciendo chiquito: la mano que soltó el cordel, la
-llave, el cordel y las tacitas, dando vueltas. Se usa en cap13_r14.
-
-Lo que se mueve (ciclo de 4 s): la estrellita del golpe al principio, las
-cosas que caen girando y se encogen en lo oscuro, y el jadeo de Coraline.
-"""
+"""FONDO DIBUJADO CON CODIGO: UNA PATADA CON LA BOTA. TODO CAE AL POZO."""
 
 import math
 

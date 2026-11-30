@@ -1,16 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL GATO PASA COMO UN RAYO JUNTO A CORALINE.
-
-El pasillo frio de aranazo_huida.py, pero ahora el gato ya no esta en la
-cara de la otra madre: no necesita ayuda. Pasa corriendo por delante, muy
-cerca de la pantalla, como una mancha negra con rayas de velocidad, rumbo a
-la casa. Coraline corre detras apretando la bola de nieve y la llave negra
-(que brilla en su mano). Al fondo, en la puerta, la otra madre grita con
-una voz que ya no suena dulce: los zigzags del grito son mas grandes y
-oscuros. Se usa en cap11_r04.
-
-Lo que se mueve (el gato cruza cada 1.6 s): el gato y su estela, Coraline
-corriendo con su vaho, la llave que destella, el grito y la escarcha.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL GATO PASA COMO UN RAYO JUNTO A CORALINE."""
 
 import math
 

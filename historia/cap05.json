@@ -87,28 +87,14 @@
         },
         {
           "texto": "Gritar sus nombres al pozo",
-          "destino": "cap05_r22",
-          "canonica": false
-        }
-      ]
-    },
-    "cap05_r22": {
-      "texto": "Su voz baja y baja por el pozo y no regresa ningún eco. Es como si el pozo se hubiera tragado los nombres de sus papás. Coraline corre a casa y cierra con llave.",
-      "canonico": false,
-      "diseno": "exploracion",
-      "fondo": "pozo_sin_eco",
-      "imagen": "noche.jpg",
-      "titulo_escena": "Sin eco",
-      "opciones": [
-        {
-          "texto": "Continuar",
           "destino": "cap05_n02",
-          "canonica": true,
+          "canonica": false,
           "efectos": {
             "estadisticas": {
               "cordura": -2
             }
-          }
+          },
+          "puente": "El pozo se traga los nombres sin devolver ningún eco. Coraline corre a casa."
         }
       ]
     },
@@ -159,28 +145,14 @@
         },
         {
           "texto": "Preguntarle si puede dormir con ellas",
-          "destino": "cap05_r23",
-          "canonica": false
-        }
-      ]
-    },
-    "cap05_r23": {
-      "texto": "La señorita Spink duda, mira a los perros y le dice que mejor no: los perros son muy celosos. Le regala una galleta dura y cierra la puerta. Coraline sube a su casa vacía.",
-      "canonico": false,
-      "diseno": "exploracion",
-      "fondo": "galleta_escalera",
-      "imagen": "salon.jpg",
-      "titulo_escena": "Perros celosos",
-      "opciones": [
-        {
-          "texto": "Continuar",
           "destino": "cap05_n02",
-          "canonica": true,
+          "canonica": false,
           "efectos": {
             "estadisticas": {
               "cordura": -1
             }
-          }
+          },
+          "puente": "La señorita Spink le dice que mejor no: los perros son muy celosos. Coraline duerme sola."
         }
       ]
     },
@@ -201,9 +173,29 @@
           "texto": "Pedirles que la dejen quedarse con ellas",
           "destino": "cap05_r02",
           "canonica": false
+        },
+        {
+          "texto": "(Fuiste paciente con ella) Pedirle un consejo a la señorita Spink",
+          "destino": "cap05_r27",
+          "canonica": false,
+          "requiere": {
+            "recuerdos": [
+              "fue_paciente_con_spink"
+            ]
+          }
         }
       ],
-      "imagen": "salon.jpg"
+      "imagen": "salon.jpg",
+      "variantes": [
+        {
+          "recuerdo": "ignoro_a_spink",
+          "texto": "En la mañana sigue sola. Baja con las vecinas y les cuenta que sus padres desaparecieron. La señorita Spink ni la mira: sigue sentida porque el otro día Coraline la dejó hablando sola en la niebla. Las dos se ponen a hablar de unos recortes de periódico de su época de teatro."
+        },
+        {
+          "recuerdo": "fue_paciente_con_spink",
+          "texto": "En la mañana sigue sola. Baja con las vecinas y les cuenta que sus padres desaparecieron. Ellas apenas la escuchan, ocupadas con unos recortes de su época de teatro. Pero la señorita Spink, que no olvida lo paciente que fue Coraline con ella, le aprieta la mano: «Las hojas del té no mentían, querida»."
+        }
+      ]
     },
     "cap05_r02": {
       "texto": "Las vecinas le sirven té y le aseguran que sus papás seguro se fueron de viaje, como hacía la gente elegante en sus tiempos. La señorita Forcible le pide que les lea en voz alta un recorte.",
@@ -247,23 +239,9 @@
         },
         {
           "texto": "Quedarse a otra taza de té",
-          "destino": "cap05_r12",
-          "canonica": false
-        }
-      ]
-    },
-    "cap05_r12": {
-      "texto": "La segunda taza sabe igual que la primera y nadie le pregunta nada. Coraline se da cuenta de que se está escondiendo, deja la taza y sube.",
-      "canonico": false,
-      "diseno": "exploracion",
-      "fondo": "segunda_taza",
-      "imagen": "salon.jpg",
-      "titulo_escena": "Otra taza",
-      "opciones": [
-        {
-          "texto": "Continuar",
           "destino": "cap05_n03",
-          "canonica": true
+          "canonica": false,
+          "puente": "La segunda taza sabe igual que la primera. Coraline la deja y sale al jardín."
         }
       ]
     },
@@ -283,28 +261,14 @@
         },
         {
           "texto": "Pedirles que lean las hojas otra vez",
-          "destino": "cap05_r13",
+          "destino": "cap05_n03",
           "canonica": false,
           "efectos": {
             "estadisticas": {
               "cordura": -1
             }
-          }
-        }
-      ]
-    },
-    "cap05_r13": {
-      "texto": "La señorita Forcible mira la taza y se pone pálida. No dice nada: solo voltea la taza boca abajo y le da unas palmaditas en la mano. Coraline sube con el estómago revuelto.",
-      "canonico": false,
-      "diseno": "exploracion",
-      "fondo": "taza_volteada",
-      "imagen": "salon.jpg",
-      "titulo_escena": "La taza boca abajo",
-      "opciones": [
-        {
-          "texto": "Continuar",
-          "destino": "cap05_n03",
-          "canonica": true
+          },
+          "puente": "La señorita Forcible mira la taza y la voltea boca abajo sin decir nada."
         }
       ]
     },
@@ -413,29 +377,15 @@
         },
         {
           "texto": "Pegar la oreja a la sábana",
-          "destino": "cap05_r24",
-          "canonica": false
-        }
-      ]
-    },
-    "cap05_r24": {
-      "texto": "Del otro lado del vidrio se oye, muy lejos, la voz de su papá diciendo su nombre. Coraline arranca la sábana de un jalón.",
-      "canonico": false,
-      "diseno": "exploracion",
-      "fondo": "sabana_jalon",
-      "imagen": "espejo.jpg",
-      "titulo_escena": "Una voz lejana",
-      "opciones": [
-        {
-          "texto": "Continuar",
           "destino": "cap05_n04",
-          "canonica": true,
+          "canonica": false,
           "efectos": {
             "estadisticas": {
               "cordura": -1,
               "confianza_gato": 1
             }
-          }
+          },
+          "puente": "Del otro lado se oye, muy lejos, la voz de su papá. Coraline arranca la sábana."
         }
       ]
     },
@@ -512,29 +462,15 @@
         },
         {
           "texto": "Esperar una respuesta",
-          "destino": "cap05_r25",
-          "canonica": false
-        }
-      ]
-    },
-    "cap05_r25": {
-      "texto": "En el vaho que queda aparece, muy débil, un corazoncito dibujado con un dedo. Luego se borra también. Coraline se seca los ojos y va al teléfono.",
-      "canonico": false,
-      "diseno": "exploracion",
-      "fondo": "corazon_vaho",
-      "imagen": "espejo.jpg",
-      "titulo_escena": "Un corazoncito",
-      "opciones": [
-        {
-          "texto": "Continuar",
           "destino": "cap05_n05",
-          "canonica": true,
+          "canonica": false,
           "efectos": {
             "estadisticas": {
               "valentia": 1,
               "cordura": 1
             }
-          }
+          },
+          "puente": "En el vaho aparece un corazoncito dibujado con un dedo. Luego Coraline llama a la policía."
         }
       ]
     },
@@ -610,7 +546,7 @@
         },
         {
           "texto": "Rendirse y esperar a que alguien más los rescate",
-          "destino": "final_padres_perdidos",
+          "destino": "cap05_e01",
           "canonica": false
         }
       ],
@@ -646,7 +582,8 @@
           }
         }
       ],
-      "imagen": "pasillo.jpg"
+      "imagen": "pasillo.jpg",
+      "musica": "misterio"
     },
     "cap05_r05": {
       "texto": "La otra madre se ríe bajito, como de un berrinche de niña chiquita. Le dice que sus padres de verdad se cansaron de ella y se fueron. «Pero yo nunca me voy a cansar de ti».",
@@ -677,7 +614,8 @@
           "destino": "cap05_r20",
           "canonica": false
         }
-      ]
+      ],
+      "musica": "misterio"
     },
     "cap05_r19": {
       "texto": "«¿Mentira?», dice la otra madre, y por un segundo la sonrisa se le apaga. Luego vuelve, más grande. «Ve a dormir. Mañana estarás de mejor humor». La puerta del otro cuarto se abre sola.",
@@ -700,31 +638,18 @@
         },
         {
           "texto": "Decir que no va a dormir en esta casa",
-          "destino": "cap05_r21",
-          "canonica": false
-        }
-      ]
-    },
-    "cap05_r21": {
-      "texto": "La otra madre suspira, la carga como si no pesara nada y la deja en la otra cama. Al cerrar la puerta, se oye la llave. Coraline se tapa con la cobija y piensa.",
-      "canonico": false,
-      "diseno": "exploracion",
-      "fondo": "encerrada_cuarto",
-      "imagen": "pasillo.jpg",
-      "titulo_escena": "Bajo llave",
-      "opciones": [
-        {
-          "texto": "Continuar",
           "destino": "cap06_n01",
-          "canonica": true,
+          "canonica": false,
           "efectos": {
             "estadisticas": {
               "cordura": -1,
               "confianza_gato": 1
             }
-          }
+          },
+          "puente": "La otra madre la carga como si no pesara nada y la encierra en el otro cuarto."
         }
-      ]
+      ],
+      "musica": "misterio"
     },
     "cap05_r20": {
       "texto": "El gato está en lo alto de un mueble, casi invisible en la sombra. Cuando sus ojos se cruzan, el gato mueve la cabeza: no, así no. Desafíala, le dijo. Con juegos, no con gritos.",
@@ -749,6 +674,80 @@
           "texto": "Seguir gritando",
           "destino": "cap05_r19",
           "canonica": false
+        }
+      ],
+      "musica": "misterio"
+    },
+    "cap05_e01": {
+      "texto": "Revisión automática (no se muestra): decide la ruta según la valentia acumulada.",
+      "canonico": false,
+      "opciones": [],
+      "revision": {
+        "estadistica": "valentia",
+        "minimo": 6,
+        "si_cumple": "cap05_r26",
+        "si_no": "final_padres_perdidos"
+      }
+    },
+    "cap05_r26": {
+      "texto": "Coraline se mete en la cama decidida a esperar. Pero cada vez que cierra los ojos ve a su papá quieto entre las avispas, aguantando por ella. Todo lo valiente que ha sido estos días no la deja en paz. Desde la ventana, el gato la mira como si ya supiera lo que va a hacer.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "valentia_gato",
+      "titulo_escena": "No puede quedarse quieta",
+      "pregunta": "¿QUÉ DECIDES?",
+      "opciones": [
+        {
+          "texto": "Levantarse e ir por sus padres",
+          "destino": "cap05_n06",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 2
+            }
+          }
+        },
+        {
+          "texto": "Taparse hasta la cabeza y esperar",
+          "destino": "final_padres_perdidos",
+          "canonica": false
+        }
+      ]
+    },
+    "cap05_r27": {
+      "texto": "La señorita Spink baja la voz para que la señorita Forcible no la oiga: «Cuando yo actuaba, había gente que te sonreía demasiado. Nunca les creas a los que sonríen demasiado, querida». Le da unas palmaditas en la mano y vuelve a sus recortes.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "recortes_vecinas",
+      "titulo_escena": "Un consejo de teatro",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Guardarse el consejo y volver a casa",
+          "destino": "cap05_n03",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 1
+            },
+            "recordar": [
+              "consejo_de_spink"
+            ]
+          }
+        },
+        {
+          "texto": "Preguntarle quién le sonreía así",
+          "destino": "cap05_n03",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            },
+            "recordar": [
+              "consejo_de_spink"
+            ]
+          },
+          "puente": "«Alguien que nunca hacía preguntas», contesta la señorita Spink."
         }
       ]
     }

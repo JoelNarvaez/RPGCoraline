@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA MANO SE AFERRA AL CORDEL Y CASI ARRASTRA A CORALINE.
-
-El pozo de cerca (mano_cae.py), con la boca negra abierta: el mantel y las
-tacitas ya se cayeron. La mano de la otra madre cuelga sobre el agujero,
-aferrada al cordel con todos sus dedos, junto a la llave. Coraline jala
-del otro lado, echada para atras, con los talones clavados en el pasto que
-se arranca; las unas rojas le dejaron rayitas en la mano y el cordel se le
-resbala. Se usa en cap13_r03.
-
-Lo que se mueve: la mano que se sacude colgando, el cordel tenso que
-vibra, Coraline que forcejea, los pedacitos de pasto y las gotitas.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA MANO SE AFERRA AL CORDEL Y CASI ARRASTRA A CORALINE."""
 
 import math
 

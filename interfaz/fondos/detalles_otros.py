@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "MANANA HABLAREMOS DE LOS DETALLES".
-
-La entrada del otro departamento (despedida_otros.py). La otra madre, muy
-pegada a Coraline, le dice que manana hablaran de los
-"DETALLES": la palabra sale en su globo y tiembla. A Coraline le da un
-escalofrio (rayitas azules). El otro padre asiente, sonriendo igual que
-ella. Se usa en cap03_r07.
-
-Lo que se mueve: el globo con la palabra que tiembla, el escalofrio, el
-padre que asiente (rayitas de "si") y los botones.
-"""
+"""FONDO DIBUJADO CON CODIGO: "MANANA HABLAREMOS DE LOS DETALLES"."""
 
 import math
 

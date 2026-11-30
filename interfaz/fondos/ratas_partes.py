@@ -1,16 +1,4 @@
-"""PARTES DEL ATICO DE LAS RATAS PARA LAS RAMAS DEL CAPITULO 10.
-
-Las ramas de cap10_n02 y del minijuego (r02, r09, r10, r11, r16 y r17) pasan
-en el atico de atico_otro.py con el hombre hecho de ratas de
-hombre_ratas.py. Aqui esta lo que se repite:
-
-- crear_base(): el atico con la puerta entreabierta, la luz morada detras
-  del hombre de ratas y Coraline (sin la piedra en el ojo).
-- dibujar_rata_canica(): la rata mas grande, la favorita de ella, con la
-  tercera canica entre las garras brillando como estrella.
-- hombre_entero(): el hombre de ratas sin desarmarse (para las escenas donde
-  solo habla).
-"""
+"""PARTES DEL ATICO DE LAS RATAS PARA LAS RAMAS DEL CAPITULO 10."""
 
 import math
 

@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LOS RATONES SABEN COSAS (COMO CUANDO VA A LLOVER).
-
-El atico del anciano (atico_partes.py). El anciano se rasca el bigote
-(rayitas junto a su cara) y explica: en su nube, un raton mirando una nube
-de lluvia (los ratones saben cuando va a llover), y despues la puerta
-tachada (y le dijeron que no la cruce). Luego se queda mirandola, esperando
-que entienda. Se usa en cap02_r12.
-
-Lo que se mueve (ciclo de 7 s): la lluvia de la nubecita, el cambio a la
-puerta tachada, el rascado y los ojos del anciano.
-"""
+"""FONDO DIBUJADO CON CODIGO: LOS RATONES SABEN COSAS (COMO CUANDO VA A LLOVER)."""
 
 import math
 

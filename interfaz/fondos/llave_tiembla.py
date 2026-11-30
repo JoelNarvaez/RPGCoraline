@@ -1,16 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LAS MANOS LE TIEMBLAN Y NO ATINA CON LA LLAVE.
-
-Muy de cerca, del lado del pasillo: la madera gris de la puerta pequena con
-su cerradura de metal. La mano de Coraline (guante azul) tiembla con la llave
-negra y no atina al agujero. Sobre la madera crece una sombra alta, de dedos
-larguisimos: alguien se acerca sin prisa (pasos "TAP... TAP"). Y el estomago
-le gruñe. Se usa en cap03_r20 (escena volteada: las letras van al reves).
-
-La escena se dibuja a la mitad (320 x 180) y se agranda al doble.
-
-Lo que se mueve: la llave que tiembla y se pasa del agujero, la sombra que
-crece y se encoge, los pasos y el "GRR".
-"""
+"""FONDO DIBUJADO CON CODIGO: LAS MANOS LE TIEMBLAN Y NO ATINA CON LA LLAVE."""
 
 import math
 

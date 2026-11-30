@@ -1,15 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: LA TRAMPA DE LA COCINA, CERRADA... Y VACIA.
-
-La cocina de verdad (cocina_sola.py) de noche, muy de cerca, a ras del
-piso junto a la barra. La ratonera esta cerrada, pero no atrapo nada: solo
-queda la madera rayada por unas (rayas que se marcan una por una) y el
-queso intacto a un lado. Arriba, pegada en la barra, la notita de la mama:
-"FUMIGADOR - MANANA". La luz de una linterna (la de Coraline) tiembla
-sobre la trampa. Se usa en cap12_r14.
-
-Lo que se mueve: la luz de la linterna que tiembla, las rayas de unas que
-brillan una por una y el reloj de la cocina.
-"""
+"""FONDO DIBUJADO CON CODIGO: LA TRAMPA DE LA COCINA, CERRADA... Y VACIA."""
 
 import math
 

@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: EL CIRCO DE RATONES TODAVIA NO ESTA LISTO.
-
-El atico del anciano (atico_partes.py). Sobre la caja del circo ensayan los
-ratones, y se nota que no estan listos: uno toca una trompetita y le salen
-notas chuecas (de colores y en zigzag), y otros dos se jalan un pedazo de
-queso, cada uno para su lado. Se usa en cap01_r03.
-
-Lo que se mueve: las notas chuecas que suben temblando, el jaloneo del
-queso (van y vienen), el foco y los ojos del anciano.
-"""
+"""FONDO DIBUJADO CON CODIGO: EL CIRCO DE RATONES TODAVIA NO ESTA LISTO."""
 
 import math
 

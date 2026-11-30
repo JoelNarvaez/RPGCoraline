@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: CORALINE LLORA EN SILENCIO Y LOS FANTASMAS SE QUEDAN CERCA.
-
-El hueco de hueco_espejo.py visto de cerca (al doble). Coraline sentada,
-abrazando las rodillas, con los ojos cerrados; le caen lagrimas. Los tres
-fantasmas no dicen nada: se quedan junto a ella, como una luz muy debil que
-la acompana. Se usa en cap07_r04.
-
-Lo que se mueve: Coraline solloza (los hombros suben y bajan un pixel), le
-caen lagrimas de los dos lados, y la luz de los fantasmas late como velas.
-"""
+"""FONDO DIBUJADO CON CODIGO: CORALINE LLORA EN SILENCIO Y LOS FANTASMAS SE QUEDAN CERCA."""
 
 import math
 
@@ -50,7 +41,7 @@ def dibujar(ventana: pygame.Surface) -> None:
 
     lienzo = CAPAS["fijo"].copy()
 
-    # LA LUZ DEBIL DE LOS FANTASMAS, QUE LATE COMO VELAS (SE DIBUJA ANTES QUE ELLA: LA ALUMBRA POR DETRAS)
+    # LA LUZ DEBIL DE LOS FANTASMAS, QUE LATE COMO VELAS
     for i in range(len(FANTASMAS)):
         quien, x, y = FANTASMAS[i]
         fuerza = 20 + int((math.sin(tiempo * 1.6 + i * 2) + 1) * 12)

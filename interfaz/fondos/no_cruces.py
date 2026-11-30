@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "NO CRUCES LA PUERTA".
-
-El atico del anciano (atico_partes.py). El circo no esta listo y los ratones
-se ponen nerviosos con extranos: se esconden en la caja y solo asoman la
-nariz. El anciano repite el mensaje muy despacio: en su globo, una puerta
-pequena con una X roja enorme. Se usa en cap02_r02.
-
-Lo que se mueve: los ratones que se asoman y se esconden por turnos, la X
-que late en el globo, el foco y los ojos del anciano.
-"""
+"""FONDO DIBUJADO CON CODIGO: "NO CRUCES LA PUERTA"."""
 
 import math
 

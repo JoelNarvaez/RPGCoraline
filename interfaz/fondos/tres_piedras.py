@@ -1,13 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: TRES PIEDRAS SOBRE LAS TABLAS. QUE NADA SALGA. NUNCA.
-
-El claro con el pozo tapado de tablas (pozo_tablas.py), al atardecer. Ya
-hay dos piedras grandes encima de las tablas; Coraline trae la tercera
-cargada sobre la cabeza, con los brazos temblando y gotitas de esfuerzo.
-Se usa en cap13_r15.
-
-Lo que se mueve: Coraline que se tambalea con la piedra, las gotitas de
-esfuerzo, las luciernagas y el polvito que suelta la piedra.
-"""
+"""FONDO DIBUJADO CON CODIGO: TRES PIEDRAS SOBRE LAS TABLAS. QUE NADA SALGA. NUNCA."""
 
 import math
 

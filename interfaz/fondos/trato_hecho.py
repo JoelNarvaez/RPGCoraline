@@ -1,14 +1,4 @@
-"""FONDO DIBUJADO CON CODIGO: "TRATO HECHO": UNA LIBRETA PARA CONTAR PUERTAS.
-
-La sala del estudio lluvioso (estudio_partes.py). Coraline le escondio el
-raton de la computadora al papa: lo tiene en las manos y se aguanta la risa
-("JI JI"). El papa busca por todo el escritorio (signos de pregunta) y, en
-lugar de enojarse, le ofrece un trato: en su globo una libreta con un lapiz
-y una puerta (ella cuenta puertas mientras el termina). Se usa en cap01_r17.
-
-Lo que se mueve (ciclo de 7 s): las risitas y los signos de pregunta, luego el
-globo de la libreta; la lluvia y el monitor.
-"""
+"""FONDO DIBUJADO CON CODIGO: "TRATO HECHO": UNA LIBRETA PARA CONTAR PUERTAS."""
 
 import math
 
