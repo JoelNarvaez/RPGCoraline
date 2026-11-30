@@ -5,6 +5,10 @@
   "nodos": {
     "cap10_n01": {
       "texto": "Sube al último piso. El ático huele a especias podridas. Una voz que susurra la llama desde el fondo y le promete mundos nuevos todos los días si se queda con la otra madre.",
+      "diseno": "exploracion",
+      "fondo": "atico_voz",
+      "titulo_escena": "Una voz en el ático",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -22,25 +26,112 @@
             }
           }
         }
-      ],
-      "imagen": "atico.jpg"
+      ]
     },
     "cap10_r01": {
-      "texto": "[ESQUELETO DE RAMA] La voz le describe mundos hechos solo para ella. Por un momento suena bonito... hasta que Coraline recuerda los botones. Saca la piedra.",
+      "texto": "La voz le describe mundos hechos solo para ella: uno nuevo cada mañana, con todo lo que quiera. Suena bonito... demasiado. Hasta que Coraline recuerda la cajita con los botones.",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "mundos_nuevos",
+      "titulo_escena": "Mundos nuevos",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Sacar la piedra y buscar",
           "destino": "cap10_m01",
           "canonica": true
+        },
+        {
+          "texto": "Preguntarle a la voz quién es",
+          "destino": "cap10_r06",
+          "canonica": false
+        },
+        {
+          "texto": "Taparse las orejas",
+          "destino": "cap10_r07",
+          "canonica": false
         }
-      ],
-      "imagen": "atico.jpg"
+      ]
+    },
+    "cap10_r06": {
+      "texto": "«Soy el que entrena a los ratones», dice la voz. Pero aquí no hay ratones: solo ratas. Y la voz se oye como si muchas bocas pequeñitas hablaran a la vez.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "muchas_bocas",
+      "titulo_escena": "Muchas bocas",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Buscar con la piedra",
+          "destino": "cap10_m01",
+          "canonica": true
+        },
+        {
+          "texto": "Decirle que no le cree",
+          "destino": "cap10_r08",
+          "canonica": false
+        }
+      ]
+    },
+    "cap10_r08": {
+      "texto": "La voz se ríe con cien risitas chillonas. «No importa lo que creas», dice. «Importa lo que encuentres. Y no vas a encontrar nada».",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "cien_risitas",
+      "titulo_escena": "Cien risitas",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Buscar con la piedra",
+          "destino": "cap10_m01",
+          "canonica": true
+        },
+        {
+          "texto": "Decirle que sí va a encontrar todo",
+          "destino": "cap10_m01",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          },
+          "puente": "Las risitas se callan de golpe."
+        }
+      ]
+    },
+    "cap10_r07": {
+      "texto": "Con las orejas tapadas, la voz se oye igual, como si estuviera dentro de su cabeza. Coraline canta lo primero que se le ocurre para no oírla.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "cancion_orejas",
+      "titulo_escena": "Una canción",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Seguir cantando y buscar con la piedra",
+          "destino": "cap10_m01",
+          "canonica": true
+        },
+        {
+          "texto": "Gritarle que se calle",
+          "destino": "cap10_m01",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1
+            }
+          },
+          "puente": "Su grito rebota por todo el ático y la voz, por fin, se calla."
+        }
+      ]
     },
     "cap10_m01": {
       "texto": "Las ratas corren por todo el ático. Una de ellas lleva algo entre las garras... algo que solo la piedra puede mostrar.",
+      "diseno": "exploracion",
+      "fondo": "atico_ratas",
+      "titulo_escena": "Las ratas del ático",
+      "pregunta": "¿TE ANIMAS?",
       "canonico": true,
-      "imagen": "atico.jpg",
       "opciones": [],
       "minijuego": {
         "tipo": "buscar",
@@ -63,6 +154,10 @@
     },
     "cap10_n02": {
       "texto": "El otro anciano es en realidad un montón de ratas con forma de hombre, que se desarma al hablar. Por la piedra, Coraline ve algo que brilla como estrella junto a la puerta: la tercera canica, en las garras de la rata más grande.",
+      "diseno": "exploracion",
+      "fondo": "hombre_ratas",
+      "titulo_escena": "Un hombre hecho de ratas",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -80,15 +175,18 @@
           "destino": "cap10_r02",
           "canonica": false
         }
-      ],
-      "imagen": "atico.jpg"
+      ]
     },
     "cap10_r02": {
-      "texto": "[ESQUELETO DE RAMA] La rata ni voltea. Se escurre por la puerta con la canica. Coraline sale corriendo tras ella.",
+      "texto": "Coraline le ofrece a la rata más grande un pedazo de pan. La rata ni voltea: aprieta la canica entre las garras y se escurre por la puerta del ático.",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "pan_rata",
+      "titulo_escena": "Pan para una rata",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Perseguirla",
           "destino": "cap10_n03",
           "canonica": true,
           "efectos": {
@@ -96,12 +194,163 @@
               "valentia": 1
             }
           }
+        },
+        {
+          "texto": "Pedirle ayuda al hombre de ratas",
+          "destino": "cap10_r09",
+          "canonica": false
+        },
+        {
+          "texto": "Seguir a la rata con la piedra",
+          "destino": "cap10_r16",
+          "canonica": false
         }
-      ],
-      "imagen": "atico.jpg"
+      ]
+    },
+    "cap10_r09": {
+      "texto": "El hombre de ratas se ríe y se desarma un poco: se le caen dos ratas del hombro. «¿Ayudarte? Trabajamos para ella», dice con muchas voces. «Somos sus ojos».",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "somos_sus_ojos",
+      "titulo_escena": "Sus ojos",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Perseguir a la rata",
+          "destino": "cap10_n03",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Preguntarle qué más ven",
+          "destino": "cap10_r10",
+          "canonica": false
+        }
+      ]
+    },
+    "cap10_r10": {
+      "texto": "«Vemos que tu gato no está», dice el hombre de ratas. «Vemos que estás sola. Vemos que vas a perder».",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "vas_a_perder",
+      "titulo_escena": "Vas a perder",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Salir corriendo tras la rata",
+          "destino": "cap10_n03",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Contestarle que no está sola",
+          "destino": "cap10_r11",
+          "canonica": false
+        }
+      ]
+    },
+    "cap10_r11": {
+      "texto": "Coraline aprieta las dos canicas en el bolsillo. «Tengo amigos», dice. El hombre de ratas se desarma en una carcajada, y la rata de la canica aprovecha para huir.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "tengo_amigos",
+      "titulo_escena": "Tengo amigos",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Correr tras ella",
+          "destino": "cap10_n03",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Gritarles que se cuiden del gato",
+          "destino": "cap10_n03",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 2
+            }
+          },
+          "puente": "Las ratas se ríen de ella."
+        }
+      ]
+    },
+    "cap10_r16": {
+      "texto": "Por la piedra, la rata más grande brilla en las garras como si cargara una estrella. Las demás ratas son grises y se ven viejas, flacas, cansadas.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "estrella_garras",
+      "titulo_escena": "Una estrella en las garras",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Perseguirla",
+          "destino": "cap10_n03",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Esperar a que se descuide",
+          "destino": "cap10_r17",
+          "canonica": false
+        }
+      ]
+    },
+    "cap10_r17": {
+      "texto": "La rata nunca se descuida: es la favorita de ella. Se escurre por la puerta del ático.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "la_favorita",
+      "titulo_escena": "La favorita",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Correr tras ella",
+          "destino": "cap10_n03",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Cerrarle la puerta para atraparla",
+          "destino": "cap10_n03",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": -1
+            }
+          },
+          "puente": "La rata se escurre por debajo de la puerta antes de que la cierre."
+        }
+      ]
     },
     "cap10_n03": {
       "texto": "La rata baja la escalera más rápido de lo que Coraline puede correr y desaparece. Coraline siente que les falló a todos: a los niños, a sus padres, a ella misma. Cierra los ojos deseando que se la trague la tierra. Entonces oye una tos.",
+      "diseno": "exploracion",
+      "fondo": "escalera_otra",
+      "titulo_escena": "Más rápida que Coraline",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -119,23 +368,91 @@
             }
           }
         }
-      ],
-      "imagen": "pasillo.jpg"
+      ]
     },
     "cap10_r03": {
-      "texto": "[ESQUELETO DE RAMA] La tos se repite, impaciente. Alguien muy orgulloso espera que lo miren. Coraline abre los ojos.",
+      "texto": "La tos se repite, impaciente: alguien muy orgulloso espera que lo miren. Coraline aprieta los ojos todavía más. No quiere ver otra rata ni otra trampa.",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "tos_impaciente",
+      "titulo_escena": "Una tos impaciente",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Abrir los ojos",
           "destino": "cap10_n04",
           "canonica": true
+        },
+        {
+          "texto": "Preguntar quién es sin abrirlos",
+          "destino": "cap10_r12",
+          "canonica": false
+        },
+        {
+          "texto": "Desear desaparecer",
+          "destino": "cap10_r18",
+          "canonica": false
         }
-      ],
-      "imagen": "pasillo.jpg"
+      ]
+    },
+    "cap10_r12": {
+      "texto": "«Alguien que te trae algo», dice una voz que conoce bien, un poco ofendida. «Pero si no quieres verlo, me lo como». Se oye algo pequeño que cae en el escalón.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "me_lo_como",
+      "titulo_escena": "Me lo como",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Abrir los ojos",
+          "destino": "cap10_n04",
+          "canonica": true
+        },
+        {
+          "texto": "Gritar que no se lo coma",
+          "destino": "cap10_n04",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "confianza_gato": 1
+            }
+          },
+          "puente": "«Está bien», dice el gato. «Solo porque me caes bien»."
+        }
+      ]
+    },
+    "cap10_r18": {
+      "texto": "Coraline desea con todas sus fuerzas que se la trague la tierra. La tierra no se la traga: aquí ni la tierra le hace caso. La tos se oye de nuevo, más cerca.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "ni_la_tierra",
+      "titulo_escena": "Ni la tierra",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Abrir los ojos",
+          "destino": "cap10_n04",
+          "canonica": true
+        },
+        {
+          "texto": "Taparse la cara",
+          "destino": "cap10_r12",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1
+            }
+          }
+        }
+      ]
     },
     "cap10_n04": {
       "texto": "Es el gato. Trae una rata entre los dientes y deja caer a sus pies la tercera canica. Parece muy satisfecho consigo mismo. Coraline le da las gracias de corazón.",
+      "diseno": "exploracion_derecha",
+      "fondo": "gato_canica",
+      "espejo": true,
+      "titulo_escena": "La tercera canica",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -162,14 +479,25 @@
           }
         }
       ],
-      "imagen": "pasillo.jpg"
+      "variantes": [
+        {
+          "recuerdo": "nombro_al_gato",
+          "texto": "Es el gato. Trae una rata entre los dientes y deja caer a sus pies la tercera canica. «¿Ves? Para esto no hace falta tener nombre», dice, muy satisfecho consigo mismo. Coraline le da las gracias de corazón."
+        }
+      ],
+      "musica": "misterio"
     },
     "cap10_r04": {
-      "texto": "[ESQUELETO DE RAMA] El gato la sigue de todos modos, ofendido. Antes de entrar a la casa, Coraline lo carga.",
+      "texto": "El gato la sigue de todos modos, con la cola muy parada y cara de ofendido. Coraline le da las gracias otra vez. El gato hace como que no oye.",
       "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "gato_ofendido",
+      "espejo": true,
+      "titulo_escena": "Ofendido",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Cargarlo antes de entrar",
           "destino": "cap10_n05",
           "canonica": true,
           "efectos": {
@@ -180,12 +508,134 @@
               "canica_del_desvan"
             ]
           }
+        },
+        {
+          "texto": "Dejar que camine solo",
+          "destino": "cap10_r13",
+          "canonica": false
+        },
+        {
+          "texto": "Pedirle perdón",
+          "destino": "cap10_r14",
+          "canonica": false
         }
       ],
-      "imagen": "pasillo.jpg"
+      "musica": "misterio"
+    },
+    "cap10_r13": {
+      "texto": "El gato camina a su lado sin mirarla. En la puerta de la casa se detiene y espera, muy digno. Algo le dice a Coraline que no va a entrar si no lo invitan bien.",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "invitacion_gato",
+      "espejo": true,
+      "titulo_escena": "Una invitación",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Cargarlo",
+          "destino": "cap10_n05",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "confianza_gato": 2
+            },
+            "agregar_objetos": [
+              "canica_del_desvan"
+            ]
+          }
+        },
+        {
+          "texto": "Entrar sin él",
+          "destino": "cap10_r15",
+          "canonica": false
+        }
+      ],
+      "musica": "misterio"
+    },
+    "cap10_r15": {
+      "texto": "Coraline da dos pasos hacia la puerta y se arrepiente: sin el gato no tiene plan. Regresa y lo mira.",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "sin_plan",
+      "espejo": true,
+      "titulo_escena": "Sin plan",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Cargarlo y entrar",
+          "destino": "cap10_n05",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "confianza_gato": 1
+            },
+            "agregar_objetos": [
+              "canica_del_desvan"
+            ]
+          }
+        },
+        {
+          "texto": "Decirle que sin él no puede",
+          "destino": "cap10_n05",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "confianza_gato": 2
+            },
+            "agregar_objetos": [
+              "canica_del_desvan"
+            ]
+          },
+          "puente": "«Ya sé», dice el gato, y se deja cargar."
+        }
+      ],
+      "musica": "misterio"
+    },
+    "cap10_r14": {
+      "texto": "«Los gatos no aceptamos disculpas», dice él. «Aceptamos que nos carguen. A veces».",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "a_veces",
+      "espejo": true,
+      "titulo_escena": "A veces",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Cargarlo",
+          "destino": "cap10_n05",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "confianza_gato": 2
+            },
+            "agregar_objetos": [
+              "canica_del_desvan"
+            ]
+          }
+        },
+        {
+          "texto": "Rascarle detrás de la oreja",
+          "destino": "cap10_n05",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "confianza_gato": 3
+            },
+            "agregar_objetos": [
+              "canica_del_desvan"
+            ]
+          },
+          "puente": "El gato ronronea como un motorcito y se deja cargar."
+        }
+      ],
+      "musica": "misterio"
     },
     "cap10_n05": {
       "texto": "La casa se aplasta cada vez más: ya no parece una foto, sino un garabato de carboncillo. Con el gato en brazos y las tres canicas en el bolsillo, Coraline empuja la puerta, que también es un dibujo.",
+      "diseno": "exploracion",
+      "fondo": "casa_carboncillo",
+      "titulo_escena": "Un garabato de carboncillo",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -200,11 +650,54 @@
         },
         {
           "texto": "Buscar el pasillo de regreso sin sus padres",
-          "destino": "final_padres_perdidos",
+          "destino": "cap10_e01",
           "canonica": false
         }
       ],
-      "imagen": "casa.jpg"
+      "musica": "peligro"
+    },
+    "cap10_e01": {
+      "texto": "Revisión automática (no se muestra): decide la ruta según la confianza_gato acumulada.",
+      "canonico": false,
+      "opciones": [],
+      "revision": {
+        "estadistica": "confianza_gato",
+        "minimo": 7,
+        "si_cumple": "cap10_r19",
+        "si_no": "final_padres_perdidos"
+      }
+    },
+    "cap10_r19": {
+      "texto": "Coraline da media vuelta hacia el pasillo, pero el gato salta de sus brazos y se le planta enfrente con el lomo erizado. Le bufa, no con odio: como un amigo que no la va a dejar cometer una tontería. Luego camina hacia la puerta dibujada y voltea a verla, esperando.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "casa_carboncillo",
+      "titulo_escena": "El gato no la deja",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Hacerle caso y entrar con él",
+          "destino": "cap11_n01",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "confianza_gato": 1
+            }
+          }
+        },
+        {
+          "texto": "Pasar por encima del gato e irse",
+          "destino": "final_padres_perdidos",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "confianza_gato": -3
+            }
+          }
+        }
+      ],
+      "musica": "peligro"
     }
   }
 }

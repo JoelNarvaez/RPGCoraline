@@ -1,10 +1,4 @@
-"""Figuras dibujadas con código para los minijuegos (llave, gato, mano, etc.).
-
-Todas reciben la ventana y el centro (x, y). Se dibujan con formas simples de
-pygame para que combinen entre sí sin depender de imágenes externas.
-
-Responsable: Persona B
-"""
+"""Figuras dibujadas con código para los minijuegos (llave, gato, mano, etc.)."""
 
 import math
 

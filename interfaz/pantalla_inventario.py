@@ -1,9 +1,4 @@
-"""Panel de inventario y estadísticas. Se dibuja encima de la pantalla de juego.
-
-Se abre y se cierra con la tecla I (Esc también lo cierra).
-
-Responsable: Persona B
-"""
+"""Panel de inventario y estadísticas. Se dibuja encima de la pantalla de juego."""
 
 import pygame
 

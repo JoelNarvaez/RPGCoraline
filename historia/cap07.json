@@ -5,6 +5,11 @@
   "nodos": {
     "cap07_n01": {
       "texto": "Está encerrada en un espacio diminuto: apenas puede sentarse. Una de las paredes es de vidrio frío. No hay puerta ni manija. En la oscuridad, algo helado le roza la mano.",
+      "diseno": "exploracion_derecha",
+      "fondo": "hueco_espejo",
+      "espejo": true,
+      "titulo_escena": "Detrás del vidrio",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -30,11 +35,16 @@
       ]
     },
     "cap07_r01": {
-      "texto": "[ESQUELETO DE RAMA] Coraline se queda quieta mucho rato. El roce se repite, suave, casi cariñoso. Al final pregunta quién está ahí.",
+      "texto": "Coraline se queda quieta mucho rato, con las rodillas contra el pecho. El roce se repite, suave, casi cariñoso, como una mano de niño que busca la suya en la oscuridad.",
       "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "hueco_bolita",
+      "espejo": true,
+      "titulo_escena": "Hecha bolita",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Preguntar quién está ahí",
           "destino": "cap07_n02",
           "canonica": true,
           "efectos": {
@@ -42,11 +52,147 @@
               "valentia": 1
             }
           }
+        },
+        {
+          "texto": "Golpear el vidrio para que la saquen",
+          "destino": "cap07_r06",
+          "canonica": false
+        },
+        {
+          "texto": "Tomar la mano que la roza",
+          "destino": "cap07_r07",
+          "canonica": false
+        }
+      ]
+    },
+    "cap07_r06": {
+      "texto": "Coraline golpea el vidrio hasta que le duelen las manos. Del otro lado se ve el pasillo, borroso, pero nadie viene. Una vocecita detrás de ella susurra: «No te oye. Nunca nos oye».",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "golpes_vidrio",
+      "espejo": true,
+      "titulo_escena": "No te oye",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Voltear y preguntar quién habló",
+          "destino": "cap07_n02",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Seguir golpeando",
+          "destino": "cap07_r08",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1
+            }
+          }
+        }
+      ]
+    },
+    "cap07_r08": {
+      "texto": "Golpea hasta que ya no puede más y se deja caer. La vocecita espera, paciente, a que termine. «¿Ya?», pregunta. Coraline asiente en la oscuridad.",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "cansada_vidrio",
+      "espejo": true,
+      "titulo_escena": "¿Ya?",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Preguntar quién es",
+          "destino": "cap07_n02",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Pedir perdón por el escándalo",
+          "destino": "cap07_n02",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": 1
+            }
+          },
+          "puente": "«No pasa nada», dice la vocecita. «Todos golpeamos al principio»."
+        }
+      ]
+    },
+    "cap07_r07": {
+      "texto": "La mano es helada y tan ligera que casi no está ahí. Aprieta la de Coraline un momento, con mucha suavidad, y se suelta. «Hace tanto que nadie nos tocaba», dice una voz.",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "mano_helada",
+      "espejo": true,
+      "titulo_escena": "Una mano helada",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Preguntar quiénes son",
+          "destino": "cap07_n02",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Decirle que no tenga miedo",
+          "destino": "cap07_r09",
+          "canonica": false
+        }
+      ]
+    },
+    "cap07_r09": {
+      "texto": "La voz se ríe muy bajito, como un suspiro. «Tú eres la que debería tener miedo», le dice, sin maldad.",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "risa_fantasma",
+      "espejo": true,
+      "titulo_escena": "La que debería tener miedo",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Preguntar por qué",
+          "destino": "cap07_n02",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Decir que sí tiene, pero no se va a rendir",
+          "destino": "cap07_n02",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 2
+            }
+          }
         }
       ]
     },
     "cap07_n02": {
       "texto": "Son tres niños fantasma, pálidos como nubes. Llevan muchísimo tiempo ahí. La otra madre los atrapó, a cada uno en su época: les dio todo lo que pedían y luego les quitó el alma y los dejó olvidados detrás del espejo.",
+      "diseno": "exploracion_derecha",
+      "fondo": "ninos_fantasma",
+      "espejo": true,
+      "titulo_escena": "Los niños fantasma",
+      "pregunta": "¿QUÉ LES DICES?",
       "canonico": true,
       "opciones": [
         {
@@ -61,24 +207,89 @@
           "efectos": {
             "estadisticas": {
               "cordura": -1
-            }
+            },
+            "recordar": [
+              "rechazo_a_los_ninos"
+            ]
           }
         }
       ]
     },
     "cap07_r02": {
-      "texto": "[ESQUELETO DE RAMA] Los fantasmas se callan. El silencio es peor que sus voces. Coraline se arrepiente y les pide que le cuenten.",
+      "texto": "Los fantasmas se callan. El silencio que dejan es peor que sus voces: frío y enorme. Coraline siente que acaba de cerrarle la puerta a los únicos que la entienden.",
       "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "silencio_fantasmas",
+      "espejo": true,
+      "titulo_escena": "Silencio",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Pedirles perdón y que le cuenten",
           "destino": "cap07_n03",
           "canonica": true
+        },
+        {
+          "texto": "Quedarse callada",
+          "destino": "cap07_r10",
+          "canonica": false
+        }
+      ]
+    },
+    "cap07_r10": {
+      "texto": "Pasa mucho tiempo, o tal vez nada: detrás del espejo no hay relojes. Al final, la vocecita más pequeña pregunta, muy tímida: «¿Ya no estás enojada?».",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "pequeno_timido",
+      "espejo": true,
+      "titulo_escena": "¿Ya no estás enojada?",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Decir que no y pedirles su historia",
+          "destino": "cap07_n03",
+          "canonica": true
+        },
+        {
+          "texto": "Preguntarles cuánto tiempo llevan ahí",
+          "destino": "cap07_r11",
+          "canonica": false
+        }
+      ]
+    },
+    "cap07_r11": {
+      "texto": "«Mucho», dice uno. «Más», dice otra. El más pequeño no contesta: ya no se acuerda. Coraline siente un nudo en la garganta.",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "cuanto_tiempo",
+      "espejo": true,
+      "titulo_escena": "Mucho",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Pedirles que le cuenten todo",
+          "destino": "cap07_n03",
+          "canonica": true
+        },
+        {
+          "texto": "Decirle al pequeño que ella se acordará por él",
+          "destino": "cap07_n03",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 1
+            }
+          }
         }
       ]
     },
     "cap07_n03": {
       "texto": "Uno usaba capa y peluca blanca; otra, una cofia antigua; el niño más pequeño ya ni recuerda su nombre. La otra madre les guardó el alma en algún lugar. Si alguien la encontrara, podrían irse por fin a donde van los demás.",
+      "diseno": "exploracion_derecha",
+      "fondo": "almas_perdidas",
+      "espejo": true,
+      "titulo_escena": "Las almas perdidas",
+      "pregunta": "¿QUÉ LES DICES?",
       "canonico": true,
       "opciones": [
         {
@@ -88,7 +299,10 @@
           "efectos": {
             "estadisticas": {
               "valentia": 1
-            }
+            },
+            "recordar": [
+              "prometio_a_los_ninos"
+            ]
           }
         },
         {
@@ -104,16 +318,133 @@
       ]
     },
     "cap07_r03": {
-      "texto": "[ESQUELETO DE RAMA] Los fantasmas le dicen que nadie ha escapado nunca. Coraline siente vergüenza de haber pensado solo en ella. Les promete buscar sus almas.",
+      "texto": "Los fantasmas le dicen que nadie ha escapado nunca. La niña de la cofia agrega, sin enojo: «Todos preguntamos lo mismo al principio». Coraline siente vergüenza.",
       "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "nadie_escapa",
+      "espejo": true,
+      "titulo_escena": "Nadie ha escapado",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Prometerles que buscará sus almas",
           "destino": "cap07_n04",
           "canonica": true,
           "efectos": {
             "estadisticas": {
               "valentia": 1
+            },
+            "recordar": [
+              "prometio_a_los_ninos"
+            ]
+          }
+        },
+        {
+          "texto": "Preguntar cómo eran sus casas",
+          "destino": "cap07_r12",
+          "canonica": false
+        },
+        {
+          "texto": "Preguntar qué pasa si nadie las encuentra",
+          "destino": "cap07_r13",
+          "canonica": false
+        }
+      ]
+    },
+    "cap07_r12": {
+      "texto": "El niño de la capa recuerda una calle con caballos; la niña, una casa con velas en lugar de focos. El más pequeño solo recuerda que su mamá cantaba. Ninguno recuerda su cara.",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "casas_antiguas",
+      "espejo": true,
+      "titulo_escena": "Casas de otros tiempos",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Prometerles que buscará sus almas",
+          "destino": "cap07_n04",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            },
+            "recordar": [
+              "prometio_a_los_ninos"
+            ]
+          }
+        },
+        {
+          "texto": "Contarles de su casa",
+          "destino": "cap07_r14",
+          "canonica": false
+        }
+      ]
+    },
+    "cap07_r14": {
+      "texto": "Coraline les habla de su cuarto, del pozo, de las vecinas y sus perros. Los fantasmas la escuchan como si fuera el cuento más bonito del mundo.",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "cuento_casa",
+      "espejo": true,
+      "titulo_escena": "El mejor cuento",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Prometer que los va a ayudar",
+          "destino": "cap07_n04",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": 1
+            },
+            "recordar": [
+              "prometio_a_los_ninos"
+            ]
+          }
+        },
+        {
+          "texto": "Prometer que volverá a contarles cómo termina su historia",
+          "destino": "cap07_n04",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 2
+            }
+          }
+        }
+      ]
+    },
+    "cap07_r13": {
+      "texto": "«Nos quedamos aquí para siempre», dice la niña. «Y nos vamos borrando. Primero el nombre, luego la cara, luego todo». El más pequeño ya casi no se ve.",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "borrandose",
+      "espejo": true,
+      "titulo_escena": "Borrándose",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Prometer encontrarlas",
+          "destino": "cap07_n04",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            },
+            "recordar": [
+              "prometio_a_los_ninos"
+            ]
+          }
+        },
+        {
+          "texto": "Abrazar al más pequeño",
+          "destino": "cap07_n04",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": 1
             }
           }
         }
@@ -121,6 +452,11 @@
     },
     "cap07_n04": {
       "texto": "Los fantasmas le advierten que la otra madre siempre gana, y que ella terminará igual que ellos. A Coraline se le encoge el estómago, pero se acuerda de su papá y las avispas.",
+      "diseno": "exploracion_derecha",
+      "fondo": "advertencia_fantasmas",
+      "espejo": true,
+      "titulo_escena": "Ella siempre gana",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -146,11 +482,16 @@
       ]
     },
     "cap07_r04": {
-      "texto": "[ESQUELETO DE RAMA] Coraline llora en silencio. Después se siente un poco más ligera, y decide que no se va a rendir.",
+      "texto": "Coraline llora en silencio, con la cara entre las rodillas. Los fantasmas no dicen nada: solo se quedan cerca, como una luz muy débil. Después se siente un poco más ligera.",
       "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "llanto_rodillas",
+      "espejo": true,
+      "titulo_escena": "Llorar",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Respirar hondo y no rendirse",
           "destino": "cap07_n05",
           "canonica": true,
           "efectos": {
@@ -158,11 +499,80 @@
               "valentia": 1
             }
           }
+        },
+        {
+          "texto": "Preguntarles si ellos lloraron",
+          "destino": "cap07_r15",
+          "canonica": false
+        }
+      ]
+    },
+    "cap07_r15": {
+      "texto": "«Al principio, mucho», dice la niña de la cofia. «Luego se nos olvidó cómo». El niño de la capa agrega que llorar está bien: «Lo que no está bien es quedarse llorando».",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "consuelo_fantasmas",
+      "espejo": true,
+      "titulo_escena": "Quedarse llorando",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Secarse la cara y prepararse",
+          "destino": "cap07_n05",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Pedirles un consejo",
+          "destino": "cap07_r16",
+          "canonica": false
+        }
+      ]
+    },
+    "cap07_r16": {
+      "texto": "Los tres hablan a la vez: que no coma nada que ella le dé, que no le crea cuando sonríe y que ella siempre, siempre juega para ganar. Coraline se lo graba en la memoria.",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "tres_consejos",
+      "espejo": true,
+      "titulo_escena": "Tres consejos",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Repetir los consejos en voz baja",
+          "destino": "cap07_n05",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Preguntar si ella hace trampa",
+          "destino": "cap07_n05",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": -1
+            }
+          },
+          "puente": "«Siempre», dice la niña de la cofia."
         }
       ]
     },
     "cap07_n05": {
       "texto": "Coraline se acomoda para dormir sobre su suéter doblado. Medio dormida, siente un beso ligero en la mejilla, y una vocecita muy lejana le dice al oído que mire a través de la piedra.",
+      "diseno": "exploracion_derecha",
+      "fondo": "beso_fantasma",
+      "espejo": true,
+      "titulo_escena": "Un beso en la oscuridad",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -188,13 +598,76 @@
       ]
     },
     "cap07_r05": {
-      "texto": "[ESQUELETO DE RAMA] No ve nada todavía. Pero la piedra está tibia, como si estuviera viva. Coraline se duerme con ella en la mano.",
+      "texto": "No ve nada todavía: solo oscuridad. Pero la piedra está tibia, como si estuviera viva, y por un instante el agujero parece brillar, igual que una estrella muy lejos.",
       "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "piedra_tibia",
+      "espejo": true,
+      "titulo_escena": "Tibia",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Dormirse con la piedra en la mano",
           "destino": "cap08_n01",
           "canonica": true
+        },
+        {
+          "texto": "Apuntar la piedra hacia los fantasmas",
+          "destino": "cap07_r17",
+          "canonica": false
+        }
+      ]
+    },
+    "cap07_r17": {
+      "texto": "Por el agujero, los tres fantasmas no se ven pálidos: se ven como niños de verdad, con mejillas rosadas, mirándola con esperanza. Cuando baja la piedra, vuelven a ser casi nada.",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "ninos_de_verdad",
+      "espejo": true,
+      "titulo_escena": "Como eran",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Prometerles otra vez que los va a salvar",
+          "destino": "cap08_n01",
+          "canonica": true,
+          "efectos": {
+            "recordar": [
+              "prometio_a_los_ninos"
+            ]
+          }
+        },
+        {
+          "texto": "Preguntar por qué se ven así",
+          "destino": "cap07_r18",
+          "canonica": false
+        }
+      ]
+    },
+    "cap07_r18": {
+      "texto": "«Porque así éramos», dice la niña. «La piedra ve lo que es de verdad. Úsala, Coraline». La vocecita se apaga y Coraline siente los párpados muy pesados.",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "buenas_noches_fantasmas",
+      "espejo": true,
+      "titulo_escena": "Lo que es de verdad",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Dormirse apretando la piedra",
+          "destino": "cap08_n01",
+          "canonica": true
+        },
+        {
+          "texto": "Darles las buenas noches",
+          "destino": "cap08_n01",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 1
+            }
+          },
+          "puente": "«Buenas noches», contestan tres vocecitas, y Coraline se queda dormida."
         }
       ]
     }

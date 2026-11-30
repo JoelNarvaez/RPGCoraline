@@ -5,6 +5,10 @@
   "nodos": {
     "cap06_n01": {
       "texto": "Despierta en el otro cuarto con el sol en la cara y, por un momento, no sabe quién es. En el armario hay ropa maravillosa: pantalones de terciopelo negro, un suéter gris lleno de estrellitas y unas botas naranjas brillantes.",
+      "diseno": "exploracion",
+      "fondo": "cuarto_manana",
+      "titulo_escena": "Ropa maravillosa",
+      "pregunta": "¿QUÉ TE PONES?",
       "canonico": true,
       "opciones": [
         {
@@ -21,24 +25,174 @@
               "cordura": 1
             }
           }
+        },
+        {
+          "texto": "(Los guantes) Dejar los guantes en el armario: no se deja comprar",
+          "destino": "cap06_n02",
+          "canonica": false,
+          "requiere": {
+            "recuerdos": [
+              "pidio_guantes"
+            ]
+          },
+          "efectos": {
+            "estadisticas": {
+              "cordura": 2
+            },
+            "recordar": [
+              "dejo_los_guantes"
+            ]
+          }
         }
       ],
-      "imagen": "cuarto.jpg"
+      "variantes": [
+        {
+          "recuerdo": "pidio_guantes",
+          "texto": "Despierta en el otro cuarto con el sol en la cara y, por un momento, no sabe quién es. En el armario hay ropa maravillosa: pantalones de terciopelo, un suéter lleno de estrellitas, botas naranjas... y unos guantes verdes fosforescentes, justo los que su mamá no le quiso comprar."
+        }
+      ]
     },
     "cap06_r01": {
-      "texto": "[ESQUELETO DE RAMA] Con su bata vieja, Coraline se siente más ella misma. Se guarda la piedra en el bolsillo y sale.",
+      "texto": "Con su bata vieja, Coraline se siente más ella misma. En el bolsillo encuentra la piedra con agujero. La ropa nueva sigue en el armario, brillando, como esperando.",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "bata_piedra",
+      "titulo_escena": "Su bata de siempre",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Salir a explorar",
           "destino": "cap06_n02",
           "canonica": true
+        },
+        {
+          "texto": "Mirar la ropa nueva por la piedra",
+          "destino": "cap06_r06",
+          "canonica": false,
+          "requiere": {
+            "objetos": [
+              "piedra_con_agujero"
+            ]
+          }
+        },
+        {
+          "texto": "Buscar algo de comer",
+          "destino": "cap06_r07",
+          "canonica": false
         }
-      ],
-      "imagen": "cuarto.jpg"
+      ]
+    },
+    "cap06_r06": {
+      "texto": "Por el agujero, la ropa maravillosa se ve gris y vieja, como trapos que alguien usó hace mucho tiempo. Coraline cierra el armario despacio.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "armario_piedra",
+      "titulo_escena": "Trapos viejos",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Salir a explorar con su bata",
+          "destino": "cap06_n02",
+          "canonica": true
+        },
+        {
+          "texto": "Revisar el resto del cuarto por la piedra",
+          "destino": "cap06_r08",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1
+            }
+          }
+        }
+      ]
+    },
+    "cap06_r08": {
+      "texto": "Por la piedra, los juguetes están quietos y polvosos. Solo una cajita, en el fondo del baúl, parece mirarla. Está cerrada con un candadito diminuto.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "cajita_baul",
+      "titulo_escena": "Una cajita",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Dejarla y salir",
+          "destino": "cap06_n02",
+          "canonica": true
+        },
+        {
+          "texto": "Prometerse que va a volver por ella",
+          "destino": "cap06_n02",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          },
+          "puente": "Le hace una marca a la cajita con la uña y sale de la casa."
+        }
+      ]
+    },
+    "cap06_r07": {
+      "texto": "En la cocina hay un desayuno servido para una sola persona: su favorito. No hay nadie. El jugo todavía está frío, como si alguien supiera exactamente a qué hora iba a despertar.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "desayuno_una",
+      "imagen": "cocina.jpg",
+      "titulo_escena": "Desayuno para una",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "No tocar nada y salir",
+          "destino": "cap06_n02",
+          "canonica": true
+        },
+        {
+          "texto": "Comerse el desayuno",
+          "destino": "cap06_r09",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1
+            }
+          }
+        }
+      ]
+    },
+    "cap06_r09": {
+      "texto": "Está delicioso, demasiado. Cuando termina, el plato se ve limpio, como si nadie hubiera comido. Coraline siente un sabor raro en la boca.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "plato_limpio",
+      "imagen": "cocina.jpg",
+      "titulo_escena": "Un plato limpio",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Salir al jardín",
+          "destino": "cap06_n02",
+          "canonica": true
+        },
+        {
+          "texto": "Lavar el plato como en su casa",
+          "destino": "cap06_n02",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 1
+            }
+          },
+          "puente": "Lava el plato aunque ya está limpio y sale al jardín."
+        }
+      ]
     },
     "cap06_n02": {
       "texto": "Detrás de la casa el mundo se acaba: más allá solo hay una blancura sin forma, sin olor y sin sonido. El gato le explica que la otra madre solo hizo lo que alcanza a ver desde la casa.",
+      "diseno": "exploracion_derecha",
+      "fondo": "fin_del_mundo",
+      "espejo": true,
+      "titulo_escena": "Donde se acaba el mundo",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -56,16 +210,31 @@
           "texto": "Quedarse en el jardín",
           "destino": "cap06_r02",
           "canonica": false
+        },
+        {
+          "texto": "Adentrarse sola en la blancura, sin esperar al gato",
+          "destino": "cap06_e01",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": -1
+            }
+          }
         }
-      ],
-      "imagen": "niebla.jpg"
+      ]
     },
     "cap06_r02": {
-      "texto": "[ESQUELETO DE RAMA] Coraline no se atreve. El gato se encoge de hombros, a su manera, y camina solo hacia la nada. Al rato vuelve por el otro lado de la casa.",
+      "texto": "Coraline no se atreve a caminar hacia la nada. El gato se encoge de hombros, a su manera, y se aleja solo hacia la blancura hasta desaparecer.",
       "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "gato_se_borra",
+      "espejo": true,
+      "titulo_escena": "No se atreve",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Seguirlo al final",
           "destino": "cap06_n03",
           "canonica": true,
           "efectos": {
@@ -74,12 +243,80 @@
               "confianza_gato": 1
             }
           }
+        },
+        {
+          "texto": "Esperar a que vuelva",
+          "destino": "cap06_r10",
+          "canonica": false
         }
-      ],
-      "imagen": "niebla.jpg"
+      ]
+    },
+    "cap06_r10": {
+      "texto": "Al rato, el gato aparece por el otro lado de la casa, como si hubiera dado la vuelta al mundo en cinco minutos. «Aquí todo termina donde ella deja de mirar», dice.",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "gato_vuelta",
+      "espejo": true,
+      "titulo_escena": "La vuelta al mundo",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Pedirle que le enseñe",
+          "destino": "cap06_n03",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1,
+              "confianza_gato": 1
+            }
+          }
+        },
+        {
+          "texto": "Preguntarle si se puede salir de aquí",
+          "destino": "cap06_r11",
+          "canonica": false
+        }
+      ]
+    },
+    "cap06_r11": {
+      "texto": "«Por la puerta por la que entraste», dice el gato. «Si ella te deja. Y no te va a dejar». Se sienta a lamerse una pata como si no hubiera dicho nada importante.",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "gato_lamiendo",
+      "espejo": true,
+      "titulo_escena": "Si ella te deja",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Volver a la casa con él",
+          "destino": "cap06_n03",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "confianza_gato": 1
+            }
+          }
+        },
+        {
+          "texto": "Preguntarle por qué él sí puede ir y venir",
+          "destino": "cap06_n03",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "confianza_gato": 1
+            }
+          },
+          "puente": "«Porque soy un gato», dice, como si eso lo explicara todo."
+        }
+      ]
     },
     "cap06_n03": {
       "texto": "Caminan en línea recta... y vuelven a la casa por el otro lado. Adentro, el otro padre está sentado en su estudio sin hacer nada. Le susurra que no debe platicar con ella cuando la otra madre no está, y que ella está tapando todas las entradas.",
+      "diseno": "exploracion_derecha",
+      "fondo": "estudio_otro_padre",
+      "espejo": true,
+      "titulo_escena": "El estudio vacío",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -102,15 +339,19 @@
             }
           }
         }
-      ],
-      "imagen": "casa.jpg"
+      ]
     },
     "cap06_r03": {
-      "texto": "[ESQUELETO DE RAMA] El otro padre abre la boca, pero de ella no sale nada. Se tapa la cara con las manos. Coraline va a buscar al gato.",
+      "texto": "El otro padre abre la boca, pero no sale nada. Mira hacia la puerta, asustado, y se tapa la cara con las manos. Entre los dedos, sus botones brillan como si lloraran.",
       "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "padre_llora",
+      "espejo": true,
+      "titulo_escena": "Sin voz",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Ir a buscar al gato",
           "destino": "cap06_n04",
           "canonica": true,
           "efectos": {
@@ -118,12 +359,90 @@
               "confianza_gato": 1
             }
           }
+        },
+        {
+          "texto": "Insistir en voz baja",
+          "destino": "cap06_r12",
+          "canonica": false
+        },
+        {
+          "texto": "Ofrecerle ayuda",
+          "destino": "cap06_r13",
+          "canonica": false
         }
-      ],
-      "imagen": "casa.jpg"
+      ]
+    },
+    "cap06_r12": {
+      "texto": "«No puedo», susurra el otro padre. «Ella me oye. Siempre oye». Su voz suena como un disco rayado. Luego dice, muy rápido: «Mira donde ella no mira». Y se calla.",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "padre_disco",
+      "espejo": true,
+      "titulo_escena": "Donde ella no mira",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Ir a contárselo al gato",
+          "destino": "cap06_n04",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "confianza_gato": 1
+            }
+          }
+        },
+        {
+          "texto": "Preguntarle qué significa",
+          "destino": "cap06_n04",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "confianza_gato": 1
+            }
+          },
+          "puente": "El otro padre ya no contesta: se queda quieto, como un juguete sin cuerda."
+        }
+      ]
+    },
+    "cap06_r13": {
+      "texto": "El otro padre la mira por primera vez como si fuera alguien de verdad. «Nadie me puede ayudar», dice. «No soy más que algo que ella hizo». Coraline siente lástima, aunque no quiere.",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "padre_hecho",
+      "espejo": true,
+      "titulo_escena": "Algo que ella hizo",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Salir a buscar al gato",
+          "destino": "cap06_n04",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "confianza_gato": 1
+            }
+          }
+        },
+        {
+          "texto": "Decirle que lo siente",
+          "destino": "cap06_n04",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 1,
+              "confianza_gato": 1
+            }
+          },
+          "puente": "Al otro padre se le escapa una sonrisa chiquita, de verdad."
+        }
+      ]
     },
     "cap06_n04": {
       "texto": "La otra madre la encuentra frente al espejo del pasillo. Le propone jugar a lo que ella quiera: avión, rompecabezas, lo que sea. Coraline le contesta que quiere ir a casa con sus verdaderos padres.",
+      "diseno": "exploracion",
+      "fondo": "espejo_otra_madre",
+      "titulo_escena": "Frente al espejo",
+      "pregunta": "¿QUÉ LE CONTESTAS?",
       "canonico": true,
       "opciones": [
         {
@@ -147,14 +466,18 @@
           }
         }
       ],
-      "imagen": "espejo.jpg"
+      "musica": "otro_mundo"
     },
     "cap06_r04": {
-      "texto": "[ESQUELETO DE RAMA] Coraline juega sin ganas. La otra madre se da cuenta del engaño y sus botones se oscurecen todavía más.",
+      "texto": "Coraline dice que sí, que jueguen a las escondidas. La otra madre cuenta hasta diez con voz muy dulce. Coraline se esconde... y a la cuenta de diez, la otra madre ya está detrás de ella.",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "escondidas",
+      "titulo_escena": "Escondidas",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Decirle que no la quiere y que se va",
           "destino": "cap06_n05",
           "canonica": true,
           "efectos": {
@@ -162,12 +485,92 @@
               "valentia": 1
             }
           }
+        },
+        {
+          "texto": "Proponer otro juego",
+          "destino": "cap06_r15",
+          "canonica": false
+        },
+        {
+          "texto": "Escaparse mientras cuenta",
+          "destino": "cap06_n05",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": -1
+            }
+          },
+          "puente": "La otra madre la encuentra antes de que llegue a la puerta."
         }
       ],
-      "imagen": "espejo.jpg"
+      "musica": "otro_mundo"
+    },
+    "cap06_r15": {
+      "texto": "«¿Otro?», dice la otra madre, encantada. «Tú escoge». Sus botones brillan. Coraline se da cuenta de que la otra madre adora los juegos... y de que nunca pierde.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "madre_juegos",
+      "titulo_escena": "Nunca pierde",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Decirle que no quiere jugar con ella",
+          "destino": "cap06_n05",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Pedirle un juego de adivinanzas",
+          "destino": "cap06_r16",
+          "canonica": false
+        }
+      ],
+      "musica": "otro_mundo"
+    },
+    "cap06_r16": {
+      "texto": "La otra madre adivina todo antes de que Coraline termine de hablar, y se ríe. Coraline pierde la paciencia: está harta de que le ganen en su propio juego.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "adivinanzas",
+      "titulo_escena": "Adivinanzas",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Decirle que quiere a sus padres de verdad",
+          "destino": "cap06_n05",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Seguir jugando un rato más",
+          "destino": "cap06_n05",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": -1
+            }
+          },
+          "puente": "Coraline pierde una y otra vez, hasta que le dice que se quiere ir a su casa."
+        }
+      ],
+      "musica": "otro_mundo"
     },
     "cap06_n05": {
       "texto": "La otra madre se enfurece. Saca un escarabajo de una bolsita de papel y se lo come. Luego toma a Coraline del brazo y la empuja a un hueco oscuro detrás del espejo, hasta que aprenda a ser una hija cariñosa.",
+      "diseno": "exploracion",
+      "fondo": "escarabajo_espejo",
+      "titulo_escena": "Detrás del espejo",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -192,14 +595,18 @@
           }
         }
       ],
-      "imagen": "espejo.jpg"
+      "musica": "suspenso"
     },
     "cap06_r05": {
-      "texto": "[ESQUELETO DE RAMA] La otra madre no la escucha y cierra el espejo de todos modos. La disculpa solo le dejó a Coraline un sabor amargo.",
+      "texto": "La otra madre no la escucha. Se limpia una patita de escarabajo de la comisura de la boca y la toma del brazo con fuerza. Sus dedos son demasiado largos.",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "dedos_largos",
+      "titulo_escena": "Una patita",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Aguantar en silencio",
           "destino": "cap07_n01",
           "canonica": true,
           "efectos": {
@@ -208,9 +615,157 @@
               "cordura": -1
             }
           }
+        },
+        {
+          "texto": "Morderle la mano",
+          "destino": "cap06_r18",
+          "canonica": false
+        },
+        {
+          "texto": "Llamar al gato",
+          "destino": "cap06_r19",
+          "canonica": false
         }
       ],
-      "imagen": "espejo.jpg"
+      "musica": "suspenso"
+    },
+    "cap06_r18": {
+      "texto": "Coraline le muerde la mano con todas sus fuerzas. La otra madre ni se inmuta: su piel sabe a polvo y a cera. «Eso no fue muy cariñoso», dice. «Vas a tener tiempo de pensarlo».",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "mordida_cera",
+      "titulo_escena": "Sabe a cera",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Dejarse llevar sin llorar",
+          "destino": "cap07_n01",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": -1
+            }
+          }
+        },
+        {
+          "texto": "Patalear hasta el final",
+          "destino": "cap07_n01",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 2,
+              "cordura": -2
+            }
+          },
+          "puente": "Patalea hasta quedarse sin fuerzas, pero la otra madre la mete al espejo de todos modos."
+        }
+      ],
+      "musica": "suspenso"
+    },
+    "cap06_r19": {
+      "texto": "Coraline llama al gato a gritos, pero no aparece. La otra madre sonríe: «Los gatos no vienen cuando los llamas. Ni siquiera aquí».",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "llamar_gato",
+      "titulo_escena": "Los gatos no vienen",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Aguantar en silencio",
+          "destino": "cap07_n01",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": -1
+            }
+          }
+        },
+        {
+          "texto": "Seguir llamándolo",
+          "destino": "cap06_r20",
+          "canonica": false
+        }
+      ],
+      "musica": "suspenso"
+    },
+    "cap06_r20": {
+      "texto": "El último grito se le atora cuando la otra madre abre el espejo como si fuera una puerta. Adentro está oscuro y huele a humedad. Coraline siente la mano en la espalda.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "espejo_puerta",
+      "titulo_escena": "El espejo se abre",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Entrar sin llorar",
+          "destino": "cap07_n01",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": -1
+            }
+          }
+        },
+        {
+          "texto": "Agarrarse del marco",
+          "destino": "cap07_n01",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": -2
+            }
+          },
+          "puente": "Se agarra del marco hasta que le duelen los dedos, pero al final se suelta."
+        }
+      ],
+      "musica": "suspenso"
+    },
+    "cap06_e01": {
+      "texto": "Revisión automática (no se muestra): si el gato confía en Coraline, la sigue a la blancura y la trae de regreso.",
+      "canonico": false,
+      "opciones": [],
+      "revision": {
+        "estadistica": "confianza_gato",
+        "minimo": 4,
+        "si_cumple": "cap06_r21",
+        "si_no": "final_niebla"
+      }
+    },
+    "cap06_r21": {
+      "texto": "Coraline da tres pasos hacia lo blanco y el mundo se le borra por los lados. Ya no oye nada. Entonces algo le muerde el tobillo: el gato corrió tras ella. «Aquí no hay nada que encontrar», le dice, furioso, «y si te pierdes, nadie va a venir por ti». La lleva de regreso sin dejar de regañarla.",
+      "canonico": false,
+      "diseno": "exploracion_derecha",
+      "fondo": "fin_del_mundo",
+      "espejo": true,
+      "titulo_escena": "Lo que no existe",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Seguir al gato de regreso",
+          "destino": "cap06_n03",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "confianza_gato": 1
+            }
+          }
+        },
+        {
+          "texto": "Pedirle perdón y prometerle no volver a hacerlo",
+          "destino": "cap06_n03",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "confianza_gato": 2
+            }
+          },
+          "puente": "El gato le roza la pierna con la cabeza: perdón aceptado."
+        }
+      ]
     }
   }
 }

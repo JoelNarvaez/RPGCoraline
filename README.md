@@ -1,104 +1,117 @@
-# coraline-rpg
+# Coraline y la puerta secreta
 
-RPG de texto en Python con **pygame** basado en *Coraline* de Neil Gaiman: 300 decisiones, una ruta canónica de 70, bifurcaciones que regresan a la historia principal, inventario, estadísticas, varios finales, guardado de partida y animaciones (texto que se escribe solo, fundidos entre escenas).
+Juego de decisiones en Python con pygame, basado en *Coraline* de Neil Gaiman. Proyecto final de Python (UAA). Proyecto escolar con fines académicos; *Coraline* es obra de Neil Gaiman.
 
-Proyecto escolar con fines académicos. *Coraline* es obra de Neil Gaiman. Este proyecto no es oficial.
+**Autores:** Joel Narváez Martínez y Wendy Valadez
 
-## Requisitos
+## Entregables
 
-- Python 3.10 o superior
-- pygame-ce (se instala con `requirements.txt`)
+- Juego: `dist/CoralineRPG.exe` (o `python main.py`, ver abajo)
+- Árbol de decisiones: [`docs/arbol_decisiones.html`](docs/arbol_decisiones.html) (se abre en el navegador)
+- Demostración y explicación técnica: [`docs/Demostracion_y_Explicacion_Tecnica.docx`](docs/Demostracion_y_Explicacion_Tecnica.docx) (incluye el enlace al video)
 
-## Instalación
+Para contar las decisiones: `python -m herramientas.verificador` (339 escenas, 311 decisiones, 70 de ellas de la ruta del libro). El juego tiene 10 finales, en `historia/finales.json`.
 
-```bash
-python -m venv .venv
-.venv\Scripts\activate          # Windows
-pip install -r requirements.txt
-```
+## Cómo ejecutarlo
 
-## Cómo jugar
+Requisitos: Python 3.10 o superior.
 
-```bash
-python main.py
-```
+1. Abrir una terminal en la carpeta del proyecto.
+2. Crear y activar un entorno virtual:
+
+   ```bash
+   python -m venv .venv
+   .venv\Scripts\activate          # Windows
+   source .venv/bin/activate         # Linux o macOS
+   ```
+
+3. Instalar las dependencias (solo pygame-ce):
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. Ejecutar el juego:
+
+   ```bash
+   python main.py
+   ```
+
+El juego abre en pantalla completa.
+
+## Controles
 
 | Tecla | Acción |
 |---|---|
-| Clic o 1-4 | Elegir opción |
+| Clic o 1 a 4 | Elegir una opción |
 | Clic o Espacio | Mostrar el texto completo |
-| G | Guardar partida |
+| G | Guardar la partida |
 | I | Inventario y estadísticas |
+| M | Quitar o regresar la música |
 | Esc | Volver al menú |
-| Mouse / Espacio | Jugar los minijuegos |
+| F11 | Pantalla completa o ventana |
 
-## Cómo verificar la historia
+## Ejecutable
+
+`dist/CoralineRPG.exe` se abre con doble clic en Windows, sin instalar Python. Las partidas se guardan en una carpeta `partidas` junto al `.exe`.
+
+Para volver a generarlo (con el entorno virtual activado):
 
 ```bash
-python -m herramientas.verificador
+pip install pyinstaller
+pyinstaller --onefile --windowed --name CoralineRPG --add-data "historia;historia" --add-data "recursos;recursos" main.py
 ```
 
-## Estructura
+## Estructura del proyecto
 
 ```
-main.py                 Ventana y ciclo principal de pygame            (Persona A)
-config.py               Tamaño de ventana, colores, rutas, límites     (compartido)
-juego/                  Lógica, sin pygame
-  motor.py              Carga la historia y avanza entre nodos         (Persona A)
-  partida.py            Estado de la partida, guardar y cargar         (Persona A)
-  inventario.py         Objetos de Coraline                            (Persona B)
-  estadisticas.py       Valentía, cordura, confianza del gato          (Persona B)
-interfaz/               Todo lo que usa pygame
-  dibujo.py             Texto en renglones, botones, imágenes          (Persona B)
-  animaciones.py        Máquina de escribir y fundido                  (Persona A)
-  pantalla_menu.py      Menú principal                                 (Persona B)
-  pantalla_juego.py     Texto del nodo y opciones                      (Persona A)
-  pantalla_inventario.py  Panel de objetos y estadísticas              (Persona B)
-  pantalla_final.py     Pantalla de final                              (Persona B)
-  pantalla_minijuego.py Instrucciones, minijuego y resultado           (Persona A)
-  figuras.py            Llave, gato, mano... dibujados con código      (Persona B)
-  minijuegos/           clic, arrastrar, buscar, esquivar, presionar   (Persona B)
-historia/
-  cap01.json - cap06.json                                              (Persona A)
-  cap07.json - cap13.json                                              (Persona B)
-  finales.json                                                         (Persona B)
-recursos/               Imágenes, fuentes y sonidos (con licencia libre)
+main.py                   Abre la ventana y repite el ciclo: eventos, actualizar y dibujar
+config.py                 Tamaño de ventana, colores, rutas, velocidades y volumen
+requirements.txt          Dependencias (pygame-ce)
+
+juego/                    Lógica del juego (no usa pygame)
+  motor.py                Carga la historia, aplica las decisiones, revisiones y elige el final
+  partida.py              Estado de la partida, guardar y cargar, validar el nombre, finales descubiertos
+  estadisticas.py         Valentía, cordura y confianza del gato
+  inventario.py           Objetos de Coraline
+  recuerdos.py            Decisiones que se recuerdan y cambian escenas más adelante
+
+interfaz/                 Todo lo que se ve y se oye (usa pygame)
+  pantalla_intro.py       Introducción
+  pantalla_menu.py        Menú principal
+  pantalla_nombre.py      Pide el nombre del jugador
+  pantalla_juego.py       Escena con su texto y sus opciones
+  pantalla_inventario.py  Objetos y estadísticas
+  pantalla_minijuego.py   Instrucciones, minijuego y resultado
+  pantalla_final.py       Final animado y resumen de la partida
+  musica.py               Música de cada escena y cambios según las decisiones
+  animaciones.py          Texto que se escribe solo, fundidos y avisos
+  dibujo.py, piezas.py    Texto, botones y paneles
+  figuras.py              Figuras de los minijuegos dibujadas con código
+  disenos/                Diseños de escena (dónde va el texto y las opciones)
+  fondos/                 Escenas en pixel art dibujadas con código, con animación
+  minijuegos/             Los 10 tipos de minijuego
+
+historia/                 La historia como datos
+  cap01.json ... cap13.json   Escenas y opciones de cada capítulo
+  finales.json            Desenlace y los 10 finales
+
+recursos/
+  imagenes/               Imágenes del menú y la introducción
+  fuentes/                Tipografías
+  sonidos/                Música y efectos (generados con código)
+
 herramientas/
-  verificador.py        Cuenta decisiones y busca nodos rotos          (Persona B)
-partidas/               Partidas guardadas (no se suben al repo)
+  verificador.py          Revisa la historia: decisiones, destinos, textos y recursos
+  vista_previa.py         Abre el juego directo en una escena (python -m herramientas.vista_previa cap04_m01)
+  generar_musica.py       Compone y genera la música
+  generar_arbol.py        Genera docs/arbol_decisiones.html
+
 docs/
-  formato_nodo.md       Cómo se escribe un nodo de la historia
+  arbol_decisiones.html   Árbol de decisiones de todo el juego
+  Demostracion_y_Explicacion_Tecnica.docx
+  formato_nodo.md         Cómo se escribe una escena en los JSON
+  CREDITOS.md             Créditos de imágenes, fuentes y música
+
+partidas/                 Partidas guardadas y finales descubiertos (no se suben al repositorio)
 ```
-
-## Minijuegos
-
-En momentos clave de la historia, en lugar de opciones aparece un reto. Ganar o perder cambia lo que pasa después.
-
-| Tipo | Cómo se juega | Dónde |
-|---|---|---|
-| Explorar (`clic`) | Encontrar y hacer clic en todas las figuras antes de que se acabe el tiempo | Cap. 1 (puertas), cap. 2 (hojas de té) |
-| Arrastrar (`arrastrar`) | Llevar un objeto con el mouse hasta su lugar | Cap. 3 (llave), cap. 11 (gato), cap. 13 (mantel) |
-| Buscar con la piedra (`buscar`) | La pantalla está a oscuras; el mouse es la piedra y solo a través de ella brilla la canica verdadera | Cap. 8, cap. 10 |
-| Escapar (`esquivar`) | Guiar a Coraline con el mouse esquivando enemigos | Cap. 4 (sombras), cap. 9 (otro padre), cap. 12 (la mano) |
-| Rápido (`presionar`) | Presionar Espacio muy rápido para cerrar la puerta | Cap. 11 |
-
-## Créditos de recursos
-
-Toda imagen, fuente o sonido en `recursos/` debe ser propio o de licencia libre, y se anota aquí con su autor y licencia. No se usan imágenes de la película. Las imágenes vienen de Wikimedia Commons; se recortaron a 16:9 y se les aplicó un filtro oscuro con tono morado para que combinen. Las figuras de los minijuegos (llave, gato, mano, etc.) están dibujadas con código en `interfaz/figuras.py`.
-
-| Archivo | Original | Autor | Licencia |
-|---|---|---|---|
-| `casa.jpg` | [File:Pałac Schoena Muzeum w Sosnowcu Środuli.jpg](https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_Schoena_Muzeum_w_Sosnowcu_%C5%9Aroduli.jpg) | Krzysztof Popławski | CC BY 3.0 |
-| `jardin.jpg` | [File:Castle Gerden (Celina Castle) K 08.jpg](https://commons.wikimedia.org/wiki/File:Castle_Gerden_(Celina_Castle)_K_08.jpg) | Mojmir Churavy | CC0 |
-| `pozo.jpg` | [File:Old disused well near Myrstigen trail.jpg](https://commons.wikimedia.org/wiki/File:Old_disused_well_near_Myrstigen_trail.jpg) | W.carter | CC BY 4.0 |
-| `salon.jpg` | [File:Living room and fireplace LCCN2014712833.jpg](https://commons.wikimedia.org/wiki/File:Living_room_and_fireplace_LCCN2014712833.jpg) | Bain News Service, publisher | Public domain |
-| `pasillo.jpg` | [File:Window at the of the dark hallway at the old abandoned building.jpg](https://commons.wikimedia.org/wiki/File:Window_at_the_of_the_dark_hallway_at_the_old_abandoned_building.jpg) | Shixart1985 | CC BY 2.0 |
-| `cocina.jpg` | [File:Colonial kitchen inside settler's cottage.jpg](https://commons.wikimedia.org/wiki/File:Colonial_kitchen_inside_settler%27s_cottage.jpg) | Pseudopanax at English Wikipedia | Public domain |
-| `cuarto.jpg` | [File:Antique German farm toys (26585407360).jpg](https://commons.wikimedia.org/wiki/File:Antique_German_farm_toys_(26585407360).jpg) | Thomas Quine | CC BY 2.0 |
-| `teatro.jpg` | [File:Monte Carlo Casino theatre interior 1878-79 - Leniaud 2003 p78.jpg](https://commons.wikimedia.org/wiki/File:Monte_Carlo_Casino_theatre_interior_1878-79_-_Leniaud_2003_p78.jpg) | Jean Gilletta / Charles Garnier | Public domain |
-| `niebla.jpg` | [File:Solitary tree in dense fog.jpg](https://commons.wikimedia.org/wiki/File:Solitary_tree_in_dense_fog.jpg) | Mar Mkrtchyan | CC0 |
-| `espejo.jpg` | [File:Salvage One Antique Store (4363928867).jpg](https://commons.wikimedia.org/wiki/File:Salvage_One_Antique_Store_(4363928867).jpg) | David Hilowitz from San Antonio, USA | CC BY 2.0 |
-| `sotano.jpg` | [File:Dickensian interior of the wine vault (27496046772).jpg](https://commons.wikimedia.org/wiki/File:Dickensian_interior_of_the_wine_vault_(27496046772).jpg) | shankar s. from Dubai, united arab emirates | CC BY 2.0 |
-| `atico.jpg` | [File:Flickr - Infrogmation - AtticRoofBackVent.jpg](https://commons.wikimedia.org/wiki/File:Flickr_-_Infrogmation_-_AtticRoofBackVent.jpg) | Infrogmation of New Orleans from New Orleans | CC BY 2.0 |
-| `prado.jpg` | [File:August, 2008. Flower meadow (lousewort, paintbrush, lupine, arnica, etc) (49449297baa2456391697715183f59d1).JPG](https://commons.wikimedia.org/wiki/File:August,_2008._Flower_meadow_(lousewort,_paintbrush,_lupine,_arnica,_etc)_(49449297baa2456391697715183f59d1).JPG) | Steve Redman (MORA) | Public domain |
-| `noche.jpg` | [File:Romantic Morning Athmosphere (153899393).jpeg](https://commons.wikimedia.org/wiki/File:Romantic_Morning_Athmosphere_(153899393).jpeg) | Florian S | CC BY 3.0 |

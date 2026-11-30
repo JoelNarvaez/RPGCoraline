@@ -1,161 +1,302 @@
-"""Pantalla principal del juego: imagen de fondo, texto del nodo y opciones.
-
-Controles:
-- Clic en una opción, o teclas 1 a 4: elegir.
-- Clic o Espacio mientras se escribe el texto: mostrarlo completo.
-- G: guardar partida.  I: inventario.  Esc: volver al menú.
-
-Si el nodo tiene "minijuego", en lugar de opciones sale un solo botón
-"Aceptar el reto" que abre la pantalla de minijuego.
-
-Responsable: Persona A
-"""
+"""PANTALLA PRINCIPAL DEL JUEGO CORALINE."""
 
 import pygame
 
 import config
 from juego import motor
 from juego import partida
+from juego import inventario
+from juego import recuerdos
 from interfaz import dibujo
 from interfaz import animaciones
 from interfaz import pantalla_minijuego
+from interfaz import disenos
+from interfaz import musica
 
-# Zona donde va el texto del nodo
-MARGEN: int = 80
-ANCHO_TEXTO: int = config.ANCHO - 2 * MARGEN
-Y_TEXTO: int = 70
 
-# Botones de las opciones
-ALTO_BOTON: int = 54
-SEPARACION: int = 12
-Y_FIN_BOTONES: int = config.ALTO - 70
+PREGUNTA_POR_DEFECTO = "¿QUE DECIDES HACER?"
 
-TECLAS_NUMERO: list = [pygame.K_1, pygame.K_2, pygame.K_3, pygame.K_4]
+# PREPARAR HISTORIA
+
+def lineas_del_nodo(nodo: dict, fuentes: dict, texto: str) -> list:
+
+    """DIVIDE EL TEXTO DE LA ESCENA EN RENGLONES SEGUN EL ANCHO DE SU DISENO.
+    EL TEXTO PUEDE SER EL NORMAL O UNA VARIANTE SEGUN LOS RECUERDOS."""
+
+    diseno = disenos.del_nodo(nodo)
+
+    return dibujo.dividir_en_lineas(
+        texto,
+        fuentes["narracion"],
+        diseno.ANCHO_TEXTO
+    )
+
+
+def solo_canonicas(opciones: list) -> list:
+
+    """DEJA SOLO LAS OPCIONES DE LA RUTA DEL LIBRO."""
+
+    canonicas = []
+
+    for opcion in opciones:
+
+        if opcion.get("canonica", False):
+            canonicas.append(opcion)
+
+    if len(canonicas) == 0:
+        return opciones
+
+    return canonicas
 
 
 def preparar_nodo(contexto: dict) -> None:
-    """Se llama cada vez que se entra a un nodo (nueva partida, cargar o elegir).
 
-    Parte el texto en renglones y calcula las opciones disponibles una sola vez,
-    en lugar de hacerlo 60 veces por segundo dentro de dibujar.
-    """
-    nodo: dict = motor.nodo_actual(contexto["estado"], contexto["nodos"])
-    fuente: pygame.font.Font = contexto["fuentes"]["texto"]
-    lineas: list = dibujo.dividir_en_lineas(nodo["texto"], fuente, ANCHO_TEXTO)
+    """PREPARAMOS EL TEXTO Y LAS OPCIONES DEL NODO."""
+
+    nodo = motor.nodo_actual(
+        contexto["estado"],
+        contexto["nodos"]
+    )
+
+    lineas = lineas_del_nodo(
+        nodo,
+        contexto["fuentes"],
+        recuerdos.texto_del_nodo(nodo, contexto["estado"])
+    )
+
     contexto["lineas"] = lineas
+
     contexto["total_letras"] = dibujo.contar_letras(lineas)
+
     if motor.es_minijuego(nodo):
-        # Un solo botón que abre el minijuego
-        contexto["opciones"] = [{"texto": "Aceptar el reto", "abre_minijuego": True}]
+
+        contexto["opciones"] = [
+            {
+                "texto": "Aceptar el reto",
+                "abre_minijuego": True
+            }
+        ]
+
     else:
-        contexto["opciones"] = motor.opciones_disponibles(nodo, contexto["estado"])
+
+        contexto["opciones"] = motor.opciones_disponibles(
+            nodo,
+            contexto["estado"]
+        )
+
+        if config.SOLO_RUTA_CANONICA:
+
+            contexto["opciones"] = solo_canonicas(
+                contexto["opciones"]
+            )
+
+    contexto["pregunta"] = nodo.get(
+        "pregunta",
+        PREGUNTA_POR_DEFECTO
+    )
+
+    # LOS BOTONES SE CALCULAN AL DIBUJAR LA ESCENA NUEVA
+    contexto["rect_opciones"] = []
+
     animaciones.reiniciar(contexto)
 
 
-def rectangulos_opciones(cantidad: int) -> list:
-    """Regresa un pygame.Rect por opción, apilados en la parte de abajo.
+# SELECCIONAR OPCIONES
 
-    Se usa en dibujar (para pintar los botones) y en manejar_evento
-    (para saber a cuál le dieron clic), así los dos usan las mismas posiciones.
-    """
-    rectangulos: list = []
-    alto_total: int = cantidad * ALTO_BOTON + (cantidad - 1) * SEPARACION
-    y: int = Y_FIN_BOTONES - alto_total
-    for i in range(cantidad):
-        rectangulos.append(pygame.Rect(MARGEN, y, ANCHO_TEXTO, ALTO_BOTON))
-        y = y + ALTO_BOTON + SEPARACION
-    return rectangulos
+def avisar_efectos(contexto: dict, opcion: dict) -> None:
+
+    """MOSTRAMOS ARRIBA A LA DERECHA COMO CAMBIARON LAS ESTADISTICAS (EJ. "+1 Valentia")
+    Y SI LA DECISION SE VA A RECORDAR MAS ADELANTE."""
+
+    if "efectos" not in opcion:
+        return
+
+    efectos = opcion["efectos"]
+
+    cambios = []
+
+    if "estadisticas" in efectos:
+
+        for nombre in efectos["estadisticas"]:
+
+            cantidad = efectos["estadisticas"][nombre]
+
+            if cantidad > 0:
+                signo = "+"
+            else:
+                signo = ""
+
+            cambios.append(signo + str(cantidad) + " " + inventario.nombre_para_mostrar(nombre))
+
+    if "recordar" in efectos:
+        cambios.append("Coraline recordará esto")
+
+    if len(cambios) > 0:
+        animaciones.mostrar_mensaje(contexto, "   ".join(cambios))
+
+
+def avisar_opcion_invalida(contexto: dict) -> None:
+
+    """SI EL JUGADOR ESCRIBE ALGO QUE NO ES UNA OPCION, SE LE AVISA Y SE VUELVE A ESPERAR."""
+
+    total = len(contexto["opciones"])
+
+    animaciones.mostrar_mensaje(
+        contexto,
+        "Opción no válida: elige un número del 1 al " + str(total)
+    )
 
 
 def elegir(contexto: dict, numero: int) -> str:
-    """Elige la opción `numero` (empieza en 0). Regresa "final" si se llegó a un final."""
-    opciones: list = contexto["opciones"]
+
+    """PROCESAMOS LA OPCION ELEGIDA."""
+
+    opciones = contexto["opciones"]
+
     if numero < 0 or numero >= len(opciones):
+        avisar_opcion_invalida(contexto)
         return ""
+
     if "abre_minijuego" in opciones[numero]:
+
         pantalla_minijuego.iniciar(contexto)
+
         return "minijuego"
-    motor.elegir_opcion(opciones[numero], contexto["estado"])
+
+    avisar_efectos(contexto, opciones[numero])
+    musica.reaccionar(contexto, opciones[numero])
+
+    motor.elegir_opcion(
+        opciones[numero],
+        contexto["estado"],
+        contexto["nodos"]
+    )
+
     preparar_nodo(contexto)
-    nodo: dict = motor.nodo_actual(contexto["estado"], contexto["nodos"])
+
+    nodo = motor.nodo_actual(
+        contexto["estado"],
+        contexto["nodos"]
+    )
+
     if motor.es_final(nodo):
         return "final"
+
     return ""
 
 
-def manejar_evento(evento: pygame.event.Event, contexto: dict) -> str:
-    """Regresa el nombre de la siguiente pantalla, o "" para quedarse aquí."""
-    terminado: bool = animaciones.texto_terminado(contexto, contexto["total_letras"])
+def manejar_evento(
+    evento: pygame.event.Event,
+    contexto: dict
+) -> str:
+
+    """RECIBIMOS LAS ACCIONES DEL JUGADOR."""
+
+    terminado = animaciones.texto_terminado(
+        contexto,
+        contexto["total_letras"]
+    )
 
     if evento.type == pygame.MOUSEBUTTONDOWN and evento.button == 1:
-        # El primer clic solo completa el texto, para no elegir una opción sin querer
+
         if not terminado:
-            animaciones.completar_texto(contexto, contexto["total_letras"])
+
+            animaciones.completar_texto(
+                contexto,
+                contexto["total_letras"]
+            )
+
             return ""
-        rectangulos: list = rectangulos_opciones(len(contexto["opciones"]))
+
+        # EL DISENO NOS DICE DONDE QUEDARON LOS BOTONES
+        rectangulos = contexto["rect_opciones"]
+
         for i in range(len(rectangulos)):
+
             if rectangulos[i].collidepoint(evento.pos):
                 return elegir(contexto, i)
 
     elif evento.type == pygame.KEYDOWN:
+
         if evento.key == pygame.K_ESCAPE:
             return "menu"
+
         if evento.key == pygame.K_i:
             return "inventario"
+
         if evento.key == pygame.K_g:
-            partida.guardar_partida(contexto["estado"], config.RUTA_PARTIDA)
-            animaciones.mostrar_mensaje(contexto, "Partida guardada")
+
+            partida.guardar_partida(
+                contexto["estado"],
+                config.RUTA_PARTIDA
+            )
+
+            animaciones.mostrar_mensaje(
+                contexto,
+                "Partida guardada"
+            )
+
             return ""
+
         if not terminado:
+
             if evento.key == pygame.K_SPACE:
-                animaciones.completar_texto(contexto, contexto["total_letras"])
+
+                animaciones.completar_texto(
+                    contexto,
+                    contexto["total_letras"]
+                )
+
             return ""
-        if evento.key in TECLAS_NUMERO:
-            return elegir(contexto, TECLAS_NUMERO.index(evento.key))
+
+        if evento.unicode.isdigit():
+            return elegir(contexto, int(evento.unicode) - 1)
+
+        if evento.unicode.isalpha():
+            avisar_opcion_invalida(contexto)
 
     return ""
 
 
 def actualizar(contexto: dict, dt: float) -> None:
-    animaciones.avanzar_maquina_escribir(contexto, dt, contexto["total_letras"])
-    animaciones.avanzar_desvanecer(contexto, dt)
+
+    """ACTUALIZAMOS LAS ANIMACIONES."""
+
+    animaciones.avanzar_maquina_escribir(
+        contexto,
+        dt,
+        contexto["total_letras"]
+    )
+
+    animaciones.avanzar_desvanecer(
+        contexto,
+        dt
+    )
 
 
-def dibujar_fondo(ventana: pygame.Surface, nodo: dict) -> None:
-    """Imagen del nodo con una capa oscura encima para que el texto se lea."""
-    if "imagen" not in nodo:
-        return
-    imagen: pygame.Surface = dibujo.cargar_imagen(nodo["imagen"])
-    if imagen is not None:
-        ventana.blit(imagen, (0, 0))
-        dibujo.dibujar_capa(ventana, config.COLOR_FONDO, 110)
+# DIBUJAR PANTALLA
 
+def dibujar(
+    ventana: pygame.Surface,
+    contexto: dict
+) -> None:
 
-def dibujar(ventana: pygame.Surface, contexto: dict) -> None:
-    nodo: dict = motor.nodo_actual(contexto["estado"], contexto["nodos"])
-    fuentes: dict = contexto["fuentes"]
+    """DIBUJAMOS LA ESCENA CON EL DISENO QUE PIDA EL NODO."""
 
-    dibujar_fondo(ventana, nodo)
+    nodo = motor.nodo_actual(
+        contexto["estado"],
+        contexto["nodos"]
+    )
 
-    # Texto con máquina de escribir
-    visibles: list = dibujo.recortar_lineas(contexto["lineas"], int(contexto["letras_visibles"]))
-    dibujo.dibujar_parrafo(ventana, visibles, fuentes["texto"], config.COLOR_TEXTO, MARGEN, Y_TEXTO)
+    diseno = disenos.del_nodo(nodo)
 
-    # Opciones: solo cuando el texto terminó de escribirse
-    if animaciones.texto_terminado(contexto, contexto["total_letras"]):
-        opciones: list = contexto["opciones"]
-        rectangulos: list = rectangulos_opciones(len(opciones))
-        posicion_mouse: tuple = pygame.mouse.get_pos()
-        for i in range(len(opciones)):
-            texto: str = str(i + 1) + ". " + opciones[i]["texto"]
-            encima: bool = rectangulos[i].collidepoint(posicion_mouse)
-            dibujo.dibujar_boton(ventana, rectangulos[i], texto, fuentes["opcion"], encima, False)
-        if len(opciones) == 0:
-            dibujo.dibujar_texto(ventana, "(Este nodo no tiene opciones: revisar la historia)",
-                                 fuentes["pequena"], config.COLOR_FINAL_MALO, MARGEN, Y_FIN_BOTONES - 30)
+    contexto["rect_opciones"] = diseno.dibujar(
+        ventana,
+        contexto,
+        nodo
+    )
 
-    # Ayuda de controles
-    dibujo.dibujar_texto(ventana, "G guardar     I inventario     Esc menú",
-                         fuentes["pequena"], config.COLOR_TENUE, MARGEN, config.ALTO - 40)
-
-    animaciones.dibujar_desvanecer(ventana, contexto["transparencia"])
+    animaciones.dibujar_desvanecer(
+        ventana,
+        contexto["transparencia"]
+    )

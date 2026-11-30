@@ -5,36 +5,140 @@
   "nodos": {
     "cap02_n01": {
       "texto": "Amanece con una niebla espesa. Coraline sale bien abrigada y se encuentra con la señorita Spink paseando a sus perros. La vecina le platica, como siempre, de sus años de gloria en el teatro... y la vuelve a llamar por un nombre equivocado.",
+      "diseno": "exploracion",
+      "fondo": "niebla_spink",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
+      "mostrar_personaje": true,
+      "titulo_escena": "Mañana de niebla",
       "opciones": [
         {
           "texto": "Corregirla con paciencia y seguir platicando",
           "destino": "cap02_n02",
-          "canonica": true
+          "canonica": true,
+          "efectos": {
+            "recordar": [
+              "fue_paciente_con_spink"
+            ]
+          }
         },
         {
           "texto": "Ignorarla y seguir de largo",
           "destino": "cap02_r01",
-          "canonica": false
+          "canonica": false,
+          "efectos": {
+            "recordar": [
+              "ignoro_a_spink"
+            ]
+          }
         }
       ],
       "imagen": "jardin.jpg"
     },
     "cap02_r01": {
-      "texto": "[ESQUELETO DE RAMA] Coraline camina sola entre la niebla hasta que el frío le cala los huesos. Al final regresa a la casa sin haber visto nada interesante.",
+      "texto": "Coraline sigue de largo sin contestarle. La niebla está tan espesa que el jardín parece no tener fin: los árboles aparecen y desaparecen como si alguien los borrara. Detrás de ella todavía se oyen los ladridos de los perros.",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "arboles_borrados",
+      "imagen": "niebla.jpg",
+      "titulo_escena": "Sola en la niebla",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Subir a saludar al anciano del ático",
           "destino": "cap02_n02",
           "canonica": true
+        },
+        {
+          "texto": "Volver y disculparse con la señorita Spink",
+          "destino": "cap02_r10",
+          "canonica": false
+        },
+        {
+          "texto": "Seguir caminando entre la niebla",
+          "destino": "cap02_r07",
+          "canonica": false
         }
-      ],
-      "imagen": "jardin.jpg"
+      ]
+    },
+    "cap02_r07": {
+      "texto": "Coraline camina hasta que ya no sabe dónde quedó la casa. Todo es blanco y frío. Entonces algo negro cruza frente a ella sin hacer ruido: un gato grande, que se detiene, la mira de reojo y sigue su camino como si supiera adónde va.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "gato_cruza",
+      "imagen": "niebla.jpg",
+      "titulo_escena": "Algo negro",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Buscar la casa por su cuenta",
+          "destino": "cap02_n02",
+          "canonica": true
+        },
+        {
+          "texto": "Seguir al gato",
+          "destino": "cap02_r08",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        }
+      ]
+    },
+    "cap02_r08": {
+      "texto": "El gato la lleva justo hasta la escalera de la casa y se sienta en el camino, como si la hubiera estado esperando. La mira sin parpadear, igual que alguien que sabe un secreto y no piensa contarlo.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "gato_niebla",
+      "imagen": "niebla.jpg",
+      "titulo_escena": "El gato de la escalera",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Entrar y subir con el anciano",
+          "destino": "cap02_n02",
+          "canonica": true
+        },
+        {
+          "texto": "Agacharse a saludarlo",
+          "destino": "cap02_n02",
+          "canonica": false,
+          "puente": "El gato bosteza y se aleja entre la niebla sin dejarse tocar."
+        }
+      ]
+    },
+    "cap02_r10": {
+      "texto": "La señorita Spink acepta la disculpa con una sonrisa y sigue con su historia: cuando era joven, el público le aventaba flores al escenario. Sus perritos se enredan en las correas y le ladran a la niebla, como si vieran algo que ellas no.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "flores_escenario",
+      "imagen": "jardin.jpg",
+      "titulo_escena": "Años de gloria",
+      "pregunta": "¿QUÉ LE DICES?",
+      "opciones": [
+        {
+          "texto": "Despedirse e ir a ver al anciano",
+          "destino": "cap02_n02",
+          "canonica": true
+        },
+        {
+          "texto": "Preguntarle por sus perros",
+          "destino": "cap02_n02",
+          "canonica": false,
+          "puente": "La señorita Spink le presenta a todos sus perros de teatro, uno por uno."
+        }
+      ]
     },
     "cap02_n02": {
       "texto": "Coraline sube al ático a saludar al anciano del bigote. Él le dice muy serio que los ratones tienen un mensaje para ella: que no cruce la puerta. A Coraline le parece una tontería, pero el anciano lo repite dos veces.",
+      "diseno": "exploracion",
+      "fondo": "atico_ratones",
+      "titulo_escena": "El mensaje de los ratones",
+      "pregunta": "¿QUÉ LE DICES?",
       "canonico": true,
+      "mostrar_personaje": false,
       "opciones": [
         {
           "texto": "Darle las gracias y bajar",
@@ -48,27 +152,98 @@
           "efectos": {
             "estadisticas": {
               "valentia": 1
-            }
+            },
+            "recordar": [
+              "pidio_ver_circo"
+            ]
           }
         }
       ],
       "imagen": "atico.jpg"
     },
     "cap02_r02": {
-      "texto": "[ESQUELETO DE RAMA] El anciano niega con la cabeza: el circo aún no está listo, y los ratones se ponen nerviosos con extraños. Coraline baja la escalera pensando en el mensaje.",
+      "texto": "El anciano niega con la cabeza: el circo todavía no está listo y los ratones se ponen nerviosos con extraños. Pero vuelve a lo del mensaje y lo dice despacio, como si fuera muy importante: «No cruces la puerta».",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "no_cruces",
+      "imagen": "atico.jpg",
+      "titulo_escena": "El circo no está listo",
+      "pregunta": "¿QUÉ LE PREGUNTAS?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Bajar pensando en el mensaje",
           "destino": "cap02_n03",
           "canonica": true
+        },
+        {
+          "texto": "Preguntar por qué no debe cruzarla",
+          "destino": "cap02_r12",
+          "canonica": false
         }
-      ],
-      "imagen": "atico.jpg"
+      ]
+    },
+    "cap02_r12": {
+      "texto": "El anciano se rasca el bigote. Los ratones no dicen por qué, explica: solo saben cosas, como los ratones saben cuándo va a llover. Y ellos le dijeron que no la cruce. Luego se queda mirándola, esperando que entienda.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "ratones_saben",
+      "imagen": "atico.jpg",
+      "titulo_escena": "¿Por qué?",
+      "pregunta": "¿QUÉ LE PREGUNTAS?",
+      "opciones": [
+        {
+          "texto": "Despedirse y bajar",
+          "destino": "cap02_n03",
+          "canonica": true
+        },
+        {
+          "texto": "Preguntar de qué puerta habla",
+          "destino": "cap02_n03",
+          "canonica": false,
+          "puente": "«La puerta», repite el anciano, como si fuera obvio, y no dice más."
+        },
+        {
+          "texto": "Pedirle que los ratones le digan algo más",
+          "destino": "cap02_r14",
+          "canonica": false
+        }
+      ]
+    },
+    "cap02_r14": {
+      "texto": "El anciano silba bajito y de la caja sale un ratón que se le trepa hasta el hombro. Le acerca el bigote, escucha un rato y frunce el ceño. «Dice que también hay una mano», murmura, «pero no sabe de quién».",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "una_mano",
+      "imagen": "atico.jpg",
+      "titulo_escena": "Un ratón en el hombro",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Bajar rápido de ahí",
+          "destino": "cap02_n03",
+          "canonica": true
+        },
+        {
+          "texto": "Acercarse a escuchar al ratón",
+          "destino": "cap02_n03",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1
+            }
+          },
+          "puente": "El ratón chilla algo que suena casi como «cuidado»."
+        }
+      ]
     },
     "cap02_n03": {
       "texto": "En la tarde toca en el departamento de las actrices. La sala está llena de perros, fotos antiguas y olor a dulces viejos. La señorita Spink y la señorita Forcible la invitan a tomar té con galletas duras como piedra.",
+      "diseno": "exploracion",
+      "fondo": "te_actrices",
+      "titulo_escena": "Té con las actrices",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
+      "mostrar_personaje": true,
       "opciones": [
         {
           "texto": "Aceptar el té y quedarse con ellas",
@@ -81,23 +256,84 @@
           "canonica": false
         }
       ],
-      "imagen": "salon.jpg"
+      "imagen": "salon.jpg",
+      "musica": "aburrido"
     },
     "cap02_r03": {
-      "texto": "[ESQUELETO DE RAMA] Coraline se despide en la puerta. Mientras sube la escalera, alcanza a oír a las vecinas murmurar algo sobre un peligro. Vuelve a bajar y acepta el té.",
+      "texto": "Coraline dice que su mamá la espera y se despide en la puerta. Antes de subir la escalera, oye a las vecinas murmurar adentro. Alcanza a distinguir dos palabras: «peligro» y «pobrecita».",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "puerta_vecinas",
+      "imagen": "salon.jpg",
+      "titulo_escena": "Murmullos",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Tocar otra vez y aceptar el té",
           "destino": "cap02_n04",
           "canonica": true
+        },
+        {
+          "texto": "Pegar la oreja a la puerta",
+          "destino": "cap02_r16",
+          "canonica": false
         }
       ],
-      "imagen": "salon.jpg"
+      "musica": "aburrido"
+    },
+    "cap02_r16": {
+      "texto": "Del otro lado, la señorita Forcible dice que la niña de arriba debería saberlo, y la señorita Spink contesta que la van a asustar. Los perros olfatean por debajo de la puerta. De pronto, uno ladra justo frente a su nariz.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "ladrido_nariz",
+      "imagen": "salon.jpg",
+      "titulo_escena": "Detrás de la puerta",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Tocar la puerta y entrar",
+          "destino": "cap02_n04",
+          "canonica": true
+        },
+        {
+          "texto": "Subir a su casa sin decir nada",
+          "destino": "cap02_r17",
+          "canonica": false
+        }
+      ],
+      "musica": "aburrido"
+    },
+    "cap02_r17": {
+      "texto": "Arriba, su mamá toma café y le pregunta qué tal las vecinas. Coraline dice que bien. No deja de pensar en lo que oyó: ¿de qué peligro hablaban? ¿Y por qué le dijeron «pobrecita»?",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "pobrecita",
+      "imagen": "salon.jpg",
+      "titulo_escena": "De vuelta arriba",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Bajar otra vez con las vecinas",
+          "destino": "cap02_n04",
+          "canonica": true
+        },
+        {
+          "texto": "Quedarse en casa",
+          "destino": "cap02_n04",
+          "canonica": false,
+          "puente": "Al rato la señorita Spink sube a buscarla: el té está servido y no acepta un no por respuesta."
+        }
+      ],
+      "musica": "aburrido"
     },
     "cap02_n04": {
       "texto": "Al terminar el té, la señorita Forcible le lee las hojas que quedaron en la taza. Se pone pálida: dice que ve un gran peligro rondando a Coraline. La señorita Spink no está de acuerdo con lo que ve, y las dos se ponen a discutir.",
+      "diseno": "exploracion",
+      "fondo": "hojas_te",
+      "titulo_escena": "Las hojas del té",
+      "pregunta": "¿QUÉ LE DICES?",
       "canonico": true,
+      "mostrar_personaje": true,
       "opciones": [
         {
           "texto": "Preguntar qué clase de peligro",
@@ -123,11 +359,16 @@
       "imagen": "salon.jpg"
     },
     "cap02_r04": {
-      "texto": "[ESQUELETO DE RAMA] Las vecinas se quedan calladas y la miran con lástima. A Coraline se le borra la sonrisa sin saber por qué.",
+      "texto": "Las vecinas se quedan calladas y la miran con lástima, como se mira a alguien que está a punto de perderse en el bosque. A Coraline se le borra la sonrisa sin saber por qué.",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "mirada_lastima",
+      "imagen": "salon.jpg",
+      "titulo_escena": "Nadie se ríe",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Pedir perdón y preguntar por el peligro",
           "destino": "cap02_m01",
           "canonica": true,
           "efectos": {
@@ -135,21 +376,97 @@
               "valentia": 1
             }
           }
+        },
+        {
+          "texto": "Preguntar cuál de las dos tiene razón",
+          "destino": "cap02_r21",
+          "canonica": false
+        },
+        {
+          "texto": "Decir que ya se tiene que ir",
+          "destino": "cap02_r19",
+          "canonica": false
         }
-      ],
-      "imagen": "salon.jpg"
+      ]
+    },
+    "cap02_r21": {
+      "texto": "La señorita Spink dice que en las hojas ve una jirafa, o tal vez un sombrero, y que eso es buena suerte. La señorita Forcible resopla: ella ve algo con muchas patas y unos ojos muy brillantes, como botones.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "jirafa_o_botones",
+      "imagen": "salon.jpg",
+      "titulo_escena": "¿Quién tiene razón?",
+      "pregunta": "¿A QUIÉN LE CREES?",
+      "opciones": [
+        {
+          "texto": "Darle la razón a la señorita Spink",
+          "destino": "cap02_m01",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Darle la razón a la señorita Forcible",
+          "destino": "cap02_m01",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": -1
+            }
+          }
+        }
+      ]
+    },
+    "cap02_r19": {
+      "texto": "La señorita Forcible la detiene del brazo: no puede irse sin ver la taza ella misma, porque las hojas no mienten. La señorita Spink pone los ojos en blanco, pero también le acerca la taza.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "hojas_no_mienten",
+      "imagen": "salon.jpg",
+      "titulo_escena": "Las hojas no mienten",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Ver la taza",
+          "destino": "cap02_m01",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Irse de todos modos",
+          "destino": "cap02_n06",
+          "canonica": false,
+          "efectos": {
+            "agregar_objetos": [
+              "piedra_con_agujero"
+            ]
+          },
+          "puente": "En la puerta, la señorita Spink la alcanza y le pone algo frío en la mano: una piedra con un agujero."
+        }
+      ]
     },
     "cap02_m01": {
-      "texto": "La señorita Forcible le pide ayuda: hay que señalar cada hoja de té antes de que el té se enfríe y las hojas pierdan su forma.",
+      "texto": "La señorita Forcible le pasa la taza a Coraline. En el fondo quedaron grumos de hojas de té, revueltos entre motitas. Según ella, si se juntan todos se ve la figura del peligro.",
+      "diseno": "exploracion",
+      "fondo": "hojas_te",
+      "titulo_escena": "El fondo de la taza",
+      "pregunta": "¿TE ANIMAS?",
       "canonico": true,
+      "mostrar_personaje": false,
       "imagen": "salon.jpg",
       "opciones": [],
       "minijuego": {
-        "tipo": "clic",
-        "instruccion": "Haz clic en las 9 hojas de té de la taza.",
-        "tiempo": 15,
-        "figura": "hoja",
-        "cantidad": 9,
+        "tipo": "taza_te",
+        "instruccion": "Encuentra los 9 grumos de hojas de té en el fondo de la taza. Ojo: las motitas sueltas no cuentan.",
+        "tiempo": 25,
         "exito": {
           "destino": "cap02_n05",
           "efectos": {
@@ -170,7 +487,12 @@
     },
     "cap02_n05": {
       "texto": "La señorita Spink busca entre sus cajones y le regala una piedra con un agujero en medio. Le dice que a veces sirve contra las cosas malas, y que la lleve siempre con ella.",
+      "diseno": "exploracion",
+      "fondo": "piedra_spink",
+      "titulo_escena": "La piedra con agujero",
+      "pregunta": "¿QUÉ HACES CON ELLA?",
       "canonico": true,
+      "mostrar_personaje": true,
       "opciones": [
         {
           "texto": "Guardar la piedra en el bolsillo",
@@ -199,11 +521,16 @@
       "imagen": "salon.jpg"
     },
     "cap02_r05": {
-      "texto": "[ESQUELETO DE RAMA] Por el agujero la sala se ve igual... aunque por un segundo los perros parecen muy viejos y transparentes. Coraline guarda la piedra en el bolsillo.",
+      "texto": "Coraline se lleva la piedra al ojo. Por el agujero la sala se ve gris, como una foto vieja. Y por un segundo, en lugar de dos señoras, ve a dos muchachas jóvenes, iguales a las de los carteles de la pared.",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "piedra_sala",
+      "imagen": "salon.jpg",
+      "titulo_escena": "Por el agujero",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Guardar la piedra en el bolsillo",
           "destino": "cap02_n06",
           "canonica": true,
           "efectos": {
@@ -211,13 +538,65 @@
               "piedra_con_agujero"
             ]
           }
+        },
+        {
+          "texto": "Contarles lo que vio",
+          "destino": "cap02_n06",
+          "canonica": false,
+          "efectos": {
+            "agregar_objetos": [
+              "piedra_con_agujero"
+            ]
+          },
+          "puente": "Las vecinas se ponen coloradas de gusto: esa piedra siempre fue muy coqueta."
+        },
+        {
+          "texto": "Preguntar para qué sirve de verdad",
+          "destino": "cap02_r23",
+          "canonica": false
         }
-      ],
-      "imagen": "salon.jpg"
+      ]
+    },
+    "cap02_r23": {
+      "texto": "La señorita Spink se encoge de hombros: sirve para las cosas malas, a veces sí y a veces no. Las piedras con agujero son buenas para eso, dice. Luego baja la voz y le pide que nunca la pierda.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "a_veces_si",
+      "imagen": "salon.jpg",
+      "titulo_escena": "Para las cosas malas",
+      "pregunta": "¿QUÉ LE DICES?",
+      "opciones": [
+        {
+          "texto": "Darle las gracias y guardarla",
+          "destino": "cap02_n06",
+          "canonica": true,
+          "efectos": {
+            "agregar_objetos": [
+              "piedra_con_agujero"
+            ]
+          }
+        },
+        {
+          "texto": "Pedirle otra para su mamá",
+          "destino": "cap02_n06",
+          "canonica": false,
+          "efectos": {
+            "agregar_objetos": [
+              "piedra_con_agujero"
+            ]
+          },
+          "puente": "La señorita Spink se ríe: solo tenía esa."
+        }
+      ]
     },
     "cap02_n06": {
       "texto": "Regresa a casa entre la niebla. Siente que el mundo de afuera está lleno de cosas escondidas. Aprieta la piedra en el puño: la idea del peligro le da miedo, pero también un poco de emoción.",
+      "diseno": "exploracion",
+      "fondo": "regreso_niebla",
+      "titulo_escena": "De regreso en la niebla",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
+      "mostrar_personaje": false,
       "opciones": [
         {
           "texto": "Entrar a casa sin decirle nada a nadie",
@@ -227,22 +606,95 @@
         {
           "texto": "Contarle a su mamá lo del peligro",
           "destino": "cap02_r06",
-          "canonica": false
+          "canonica": false,
+          "efectos": {
+            "recordar": [
+              "conto_a_mama"
+            ]
+          }
         }
       ],
       "imagen": "niebla.jpg"
     },
     "cap02_r06": {
-      "texto": "[ESQUELETO DE RAMA] Su mamá le dice que las vecinas exageran todo porque eran actrices. Coraline se va a su cuarto sin insistir.",
+      "texto": "Su mamá la escucha a medias, con la taza de café en la mano. Le dice que las vecinas exageran todo porque fueron actrices: para ellas hasta un resfriado es una tragedia.",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "vecinas_exageran",
+      "imagen": "salon.jpg",
+      "titulo_escena": "Nadie le cree",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Irse a su cuarto",
           "destino": "cap03_n01",
           "canonica": true
+        },
+        {
+          "texto": "Insistir en que es en serio",
+          "destino": "cap02_r25",
+          "canonica": false
+        },
+        {
+          "texto": "Enseñarle la piedra",
+          "destino": "cap02_r26",
+          "canonica": false
         }
-      ],
-      "imagen": "niebla.jpg"
+      ]
+    },
+    "cap02_r25": {
+      "texto": "Su mamá suspira. «¿Peligro? Lo más peligroso de esta casa es cuando tu papá cocina», dice, y se ríe sola. Coraline no se ríe. Su mamá le acaricia la cabeza y le promete que no hay nada de qué preocuparse.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "papa_cocina",
+      "imagen": "salon.jpg",
+      "titulo_escena": "Lo más peligroso",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Rendirse e irse a su cuarto",
+          "destino": "cap03_n01",
+          "canonica": true
+        },
+        {
+          "texto": "Pedirle que se quede con ella un rato",
+          "destino": "cap03_n01",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 1
+            }
+          },
+          "puente": "Su mamá se queda con ella un rato, aunque no le cree."
+        }
+      ]
+    },
+    "cap02_r26": {
+      "texto": "Su mamá mira la piedra a contraluz. «Qué bonita. ¿Te la regalaron las vecinas?». Coraline asiente. Su mamá se la devuelve y le dice que la cuide: a veces las cosas pequeñas son las más importantes.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "mama_piedra",
+      "imagen": "salon.jpg",
+      "titulo_escena": "Las cosas pequeñas",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Guardarla y subir a su cuarto",
+          "destino": "cap03_n01",
+          "canonica": true
+        },
+        {
+          "texto": "Mirar a su mamá por el agujero",
+          "destino": "cap03_n01",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 1
+            }
+          },
+          "puente": "Por el agujero su mamá se ve igual que siempre: su mamá de verdad."
+        }
+      ]
     }
   }
 }

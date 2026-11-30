@@ -5,6 +5,9 @@
   "nodos": {
     "cap04_n01": {
       "texto": "Afuera, la casa es casi igual. El departamento de las vecinas tiene letreros de focos que parpadean como en una marquesina. Sobre un muro está el gato negro del jardín. Y aquí, el gato habla.",
+      "diseno": "exploracion",
+      "titulo_escena": "El gato del jardin",
+      "pregunta": "¿QUE HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -23,14 +26,18 @@
           "canonica": false
         }
       ],
-      "imagen": "casa.jpg"
+      "fondo": "exterior_gato"
     },
     "cap04_r01": {
-      "texto": "[ESQUELETO DE RAMA] Coraline sigue caminando, pero el gato la sigue de lejos, como quien no quiere la cosa. Al final ella se detiene y lo saluda.",
+      "texto": "Coraline sigue de largo. Todo es igual que en su casa, pero más brillante, como recién pintado. El gato la sigue de lejos, saltando de muro en muro, como quien no quiere la cosa.",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "jardin_pintado",
+      "titulo_escena": "Un jardín recién pintado",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Detenerse y saludarlo",
           "destino": "cap04_n02",
           "canonica": true,
           "efectos": {
@@ -38,12 +45,88 @@
               "confianza_gato": 1
             }
           }
+        },
+        {
+          "texto": "Explorar el jardín ella sola",
+          "destino": "cap04_r07",
+          "canonica": false
+        },
+        {
+          "texto": "Tratar de atrapar al gato",
+          "destino": "cap04_r08",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "confianza_gato": -1
+            }
+          }
         }
-      ],
-      "imagen": "casa.jpg"
+      ]
+    },
+    "cap04_r07": {
+      "texto": "Aquí las flores voltean a verla cuando pasa. Al fondo, el jardín se vuelve borroso, como un dibujo sin terminar. El gato está sentado justo en la orilla, esperándola.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "orilla_jardin",
+      "titulo_escena": "Donde se acaba el jardín",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Ir con el gato",
+          "destino": "cap04_n02",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "confianza_gato": 1
+            }
+          }
+        },
+        {
+          "texto": "Asomarse a lo borroso",
+          "destino": "cap04_n02",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1,
+              "confianza_gato": 1
+            }
+          },
+          "puente": "Lo borroso no es frío ni caliente: no es nada. Coraline regresa con el gato."
+        }
+      ]
+    },
+    "cap04_r08": {
+      "texto": "El gato la esquiva sin esfuerzo y sube a lo alto del muro. Desde ahí la mira con desprecio. «Qué modales», dice. Coraline se queda con la boca abierta: aquí el gato habla.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "gato_modales",
+      "titulo_escena": "Qué modales",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Pedirle perdón",
+          "destino": "cap04_n02",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "confianza_gato": 1
+            }
+          }
+        },
+        {
+          "texto": "Preguntarle cómo es que habla",
+          "destino": "cap04_n02",
+          "canonica": false,
+          "puente": "«Aquí puedo», dice el gato, y baja del muro."
+        }
+      ]
     },
     "cap04_n02": {
-      "texto": "El gato le explica que no tiene nombre porque los gatos saben quiénes son. Le advierte que este lugar no es bueno: a ella, la otra madre, le gusta tener algo que amar... o algo que comer.",
+      "texto": "El gato ladea la cabeza y la observa con sus ojos amarillos. —No tengo nombre —dice tranquilamente—. Los gatos sabemos quiénes somos. Luego baja la voz: —Este lugar no es bueno. A ella le gusta tener algo que amar... o algo que comer. —Y de pronto voltea hacia ti—: Tú también, {jugador}. No le creas nada.",
+      "diseno": "exploracion",
+      "fondo": "gato_dialogo",
+      "titulo_escena": "Una conversacion inesperada",
+      "pregunta": "¿QUE LE PREGUNTAS?",
       "canonico": true,
       "opciones": [
         {
@@ -63,18 +146,24 @@
           "efectos": {
             "estadisticas": {
               "confianza_gato": -1
-            }
+            },
+            "recordar": [
+              "nombro_al_gato"
+            ]
           }
         }
-      ],
-      "imagen": "jardin.jpg"
+      ]
     },
     "cap04_r02": {
-      "texto": "[ESQUELETO DE RAMA] El gato la mira con desprecio y le dice que los nombres son para la gente que no sabe quién es. Luego, ya más calmado, le cuenta cómo llegó.",
+      "texto": "El gato la mira con desprecio: los nombres son para la gente que no sabe quién es. Él sabe perfectamente quién es. Mueve la cola, molesto, y hace como que se va.",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "gato_nombres",
+      "titulo_escena": "Los nombres",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Pedirle perdón y preguntarle cómo llegó",
           "destino": "cap04_n03",
           "canonica": true,
           "efectos": {
@@ -82,12 +171,76 @@
               "confianza_gato": 1
             }
           }
+        },
+        {
+          "texto": "Preguntarle qué quiso decir con «algo que comer»",
+          "destino": "cap04_r10",
+          "canonica": false
         }
-      ],
-      "imagen": "jardin.jpg"
+      ]
+    },
+    "cap04_r10": {
+      "texto": "El gato se lame una pata antes de contestar. «Que a ella le gusta tener algo que querer», dice. «Algo que no sea ella. Y cuando se cansa de quererlo... bueno. Tú sabrás».",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "gato_advertencia",
+      "titulo_escena": "Algo que querer",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Entrar al departamento de las vecinas",
+          "destino": "cap04_n03",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "confianza_gato": 1
+            }
+          }
+        },
+        {
+          "texto": "Preguntarle si la va a ayudar",
+          "destino": "cap04_r11",
+          "canonica": false
+        }
+      ]
+    },
+    "cap04_r11": {
+      "texto": "«Yo no ayudo a nadie», dice el gato. «Yo hago lo que quiero». Pero cuando Coraline camina hacia el departamento de las vecinas, él va trotando a su lado.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "camino_teatro",
+      "titulo_escena": "Lo que quiere un gato",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Entrar al teatro",
+          "destino": "cap04_n03",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "confianza_gato": 1
+            }
+          }
+        },
+        {
+          "texto": "Pedirle que entre con ella",
+          "destino": "cap04_n03",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "confianza_gato": 2
+            }
+          },
+          "puente": "El gato suspira, ofendido, y entra detrás de ella."
+        }
+      ]
     },
     "cap04_n03": {
       "texto": "Coraline entra al departamento de las vecinas. Es un teatro oscuro lleno de perros sentados en las butacas. En el escenario, unas versiones jóvenes de la señorita Spink y la señorita Forcible actúan una obra muy extraña.",
+      "diseno": "exploracion",
+      "fondo": "teatro_vecinas",
+      "titulo_escena": "El teatro de las vecinas",
+      "pregunta": "¿QUE DECIDES HACER?",
       "canonico": true,
       "opciones": [
         {
@@ -106,23 +259,85 @@
             }
           }
         }
-      ],
-      "imagen": "teatro.jpg"
+      ]
     },
     "cap04_r03": {
-      "texto": "[ESQUELETO DE RAMA] Los perros gruñen al mismo tiempo. Las actrices se detienen y la miran sin parpadear. Coraline se baja y se sienta en una butaca.",
+      "texto": "Coraline sube al escenario. Los perros gruñen al mismo tiempo, como un solo perro. Las actrices jóvenes se detienen a media frase y la miran sin parpadear, con una sonrisa pintada.",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "escenario_coraline",
+      "titulo_escena": "En el escenario",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Bajarse y sentarse en una butaca",
           "destino": "cap04_n04",
           "canonica": true
+        },
+        {
+          "texto": "Hacer una reverencia al público",
+          "destino": "cap04_r12",
+          "canonica": false
         }
-      ],
-      "imagen": "teatro.jpg"
+      ]
+    },
+    "cap04_r12": {
+      "texto": "Silencio. Luego los perros aplauden con las patas, todos a la vez, y las actrices la toman de las manos para que siga en la obra. Sus manos están frías, como de porcelana.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "escenario_aplausos",
+      "titulo_escena": "Aplausos de perro",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Zafarse y bajar del escenario",
+          "destino": "cap04_n04",
+          "canonica": true
+        },
+        {
+          "texto": "Quedarse a actuar con ellas",
+          "destino": "cap04_r13",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1
+            }
+          }
+        }
+      ]
+    },
+    "cap04_r13": {
+      "texto": "Las actrices le dan una línea que decir, pero cuando Coraline abre la boca no se acuerda de nada. El público espera. Un perro tose. Las actrices sonríen sin moverse.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "escenario_sin_linea",
+      "titulo_escena": "Sin línea",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Bajar del escenario y sentarse",
+          "destino": "cap04_n04",
+          "canonica": true
+        },
+        {
+          "texto": "Inventarse una línea",
+          "destino": "cap04_n04",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          },
+          "puente": "Coraline dice lo primero que se le ocurre y los perros aplauden como locos."
+        }
+      ]
     },
     "cap04_n04": {
       "texto": "Un perro le ofrece chocolates de una bolsita. La obra se vuelve cada vez más rara: las actrices hacen un truco de magia que sale terriblemente mal, y el público aplaude como si nada. Coraline siente un escalofrío.",
+      "diseno": "exploracion",
+      "fondo": "teatro_funcion",
+      "titulo_escena": "Una funcion muy extraña",
+      "pregunta": "¿QUE HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -137,26 +352,67 @@
           "efectos": {
             "estadisticas": {
               "cordura": -2
-            }
+            },
+            "recordar": [
+              "aplaudio_la_obra"
+            ]
           }
         }
-      ],
-      "imagen": "teatro.jpg"
+      ]
     },
     "cap04_r04": {
-      "texto": "[ESQUELETO DE RAMA] Coraline aplaude y aplaude. Por un momento ya no sabe por qué lo hace. Se obliga a parar y sale del teatro.",
+      "texto": "Coraline aplaude y aplaude. Le arden las manos y no puede parar: por un momento ya no sabe por qué lo hace. El perro de junto le sonríe y le ofrece otro chocolate.",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "butaca_aplausos",
+      "titulo_escena": "Aplaudir",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Obligarse a parar y salir",
           "destino": "cap04_n05",
           "canonica": true
+        },
+        {
+          "texto": "Aceptar el chocolate",
+          "destino": "cap04_r14",
+          "canonica": false
+        },
+        {
+          "texto": "Buscar al gato entre el público",
+          "destino": "cap04_n05",
+          "canonica": false,
+          "puente": "El gato no está entre el público, así que Coraline sale del teatro."
         }
-      ],
-      "imagen": "teatro.jpg"
+      ]
+    },
+    "cap04_r14": {
+      "texto": "El chocolate sabe delicioso... y luego a nada, como si se deshiciera antes de tocarle la lengua. El perro la mira con atención, esperando algo.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "chocolate_nada",
+      "titulo_escena": "Chocolate de nada",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Salir del teatro",
+          "destino": "cap04_n05",
+          "canonica": true
+        },
+        {
+          "texto": "Preguntarle al perro qué espera",
+          "destino": "cap04_n05",
+          "canonica": false,
+          "puente": "El perro le explica que la función se repite para siempre. Coraline sale del teatro."
+        }
+      ]
     },
     "cap04_n05": {
       "texto": "De regreso, los otros padres la esperan. La otra madre pone en la mesa una cajita con dos botones negros, una aguja y un carrete de hilo. Si quiere quedarse para siempre, solo tiene que dejar que se los cosan.",
+      "diseno": "exploracion",
+      "fondo": "cocina_propuesta",
+      "titulo_escena": "La propuesta de la otra madre",
+      "pregunta": "¿QUE DECIDES HACER?",
       "canonico": true,
       "opciones": [
         {
@@ -185,14 +441,20 @@
           }
         }
       ],
-      "imagen": "cocina.jpg"
+      "imagen": "cocina.jpg",
+      "musica": "suspenso"
     },
     "cap04_r05": {
-      "texto": "[ESQUELETO DE RAMA] La otra madre sonríe: aquí el tiempo sobra. Pero algo en esa sonrisa le dice a Coraline que no debe esperar. Dice que no.",
+      "texto": "La otra madre sonríe: aquí el tiempo sobra. Deja la cajita con los botones abierta sobre la mesa y le acaricia el pelo. «Piénsalo mientras cenas».",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "cena_botones",
+      "imagen": "cocina.jpg",
+      "titulo_escena": "Tiempo de sobra",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Decir que no y correr al pasillo",
           "destino": "cap04_m01",
           "canonica": true,
           "efectos": {
@@ -200,22 +462,125 @@
               "valentia": 1
             }
           }
+        },
+        {
+          "texto": "Tomar la aguja para verla de cerca",
+          "destino": "cap04_r17",
+          "canonica": false
+        },
+        {
+          "texto": "Preguntar si los botones duelen",
+          "destino": "cap04_r18",
+          "canonica": false
         }
       ],
-      "imagen": "cocina.jpg"
+      "musica": "suspenso"
+    },
+    "cap04_r17": {
+      "texto": "La aguja es larga, plateada y muy afilada. Al tocarla, Coraline siente un pinchazo... aunque la aguja ni siquiera le rozó el dedo. La otra madre se ríe bajito.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "aguja_cerca",
+      "imagen": "cocina.jpg",
+      "titulo_escena": "La aguja",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Soltarla y salir corriendo",
+          "destino": "cap04_m01",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Esconderla en el bolsillo",
+          "destino": "cap04_r19",
+          "canonica": false
+        }
+      ],
+      "musica": "suspenso"
+    },
+    "cap04_r19": {
+      "texto": "Coraline la esconde... pero al meter la mano al bolsillo, la aguja ya no está. Sobre la mesa, la cajita vuelve a estar completa. La otra madre ni siquiera se movió.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "cajita_completa",
+      "imagen": "cocina.jpg",
+      "titulo_escena": "De vuelta en su lugar",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Correr al pasillo",
+          "destino": "cap04_m01",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": -1
+            }
+          }
+        },
+        {
+          "texto": "Preguntarle cómo lo hizo",
+          "destino": "cap04_m01",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": -1
+            }
+          },
+          "puente": "«Aquí todo vuelve a su lugar», dice la otra madre. «Tú también»."
+        }
+      ],
+      "musica": "suspenso"
+    },
+    "cap04_r18": {
+      "texto": "«¿Doler?», repite la otra madre, como si nunca hubiera oído la palabra. «Ni un poquito. Y después ya nunca nada te va a doler». Le acerca la cajita un poco más.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "cajita_acerca",
+      "imagen": "cocina.jpg",
+      "titulo_escena": "¿Duele?",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Decir que no y correr al pasillo",
+          "destino": "cap04_m01",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Dejar que se los cosan",
+          "destino": "final_ojos_de_boton",
+          "canonica": false
+        }
+      ],
+      "musica": "suspenso"
     },
     "cap04_m01": {
       "texto": "Coraline da media vuelta y corre hacia el pasillo oscuro. Las sombras de las paredes se despegan y empiezan a moverse a su alrededor.",
+      "diseno": "exploracion",
+      "fondo": "huida_pasillo",
+      "titulo_escena": "La huida de Coraline",
+      "pregunta": "¡ESQUIVA LAS SOMBRAS!",
       "canonico": true,
       "imagen": "pasillo.jpg",
       "opciones": [],
       "minijuego": {
         "tipo": "esquivar",
-        "instruccion": "Mueve el mouse para guiar a Coraline y esquiva las sombras durante 15 segundos. Tienes 3 vidas.",
+        "instruccion": "Las sombras te persiguen: mueve el mouse para guiar a Coraline y que no te alcancen durante 15 segundos. Tienes 3 vidas.",
         "tiempo": 15,
         "cantidad": 5,
         "enemigo": "sombra",
-        "persiguen": false,
+        "persiguen": true,
         "exito": {
           "destino": "cap04_n06",
           "efectos": {
@@ -232,10 +597,14 @@
             }
           }
         }
-      }
+      },
+      "musica": "suspenso"
     },
     "cap04_n06": {
       "texto": "La otra madre deja de sonreír, pero la deja ir. Coraline corre por el pasillo oscuro: siente que algo muy viejo y muy lento la sigue. Choca contra un sillón y abre los ojos. Está en su salón, y detrás de la puerta otra vez hay ladrillos.",
+      "diseno": "exploracion",
+      "titulo_escena": "De vuelta en casa",
+      "pregunta": "¿QUE HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -254,19 +623,93 @@
           }
         }
       ],
-      "imagen": "salon.jpg"
+      "fondo": "salon_regreso",
+      "musica": "suspenso"
     },
     "cap04_r06": {
-      "texto": "[ESQUELETO DE RAMA] Solo ve ladrillos rojos. Pero jura que, un segundo antes, algo pálido se asomaba entre ellos. Cierra con llave.",
+      "texto": "Detrás de la puerta solo hay ladrillos rojos. Pero Coraline jura que, un segundo antes, algo pálido se asomaba entre ellos. La llave negra le pesa en la mano.",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "ladrillos_palido",
+      "titulo_escena": "Mirar atrás",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Cerrar con llave",
           "destino": "cap05_n01",
           "canonica": true
+        },
+        {
+          "texto": "Tocar los ladrillos",
+          "destino": "cap05_n01",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1
+            }
+          },
+          "puente": "Los ladrillos están fríos y quietos, como siempre."
+        },
+        {
+          "texto": "Ir a buscar a sus papás",
+          "destino": "cap04_r21",
+          "canonica": false
         }
       ],
-      "imagen": "salon.jpg"
+      "musica": "suspenso"
+    },
+    "cap04_r21": {
+      "texto": "Coraline recorre el departamento llamando a sus papás. Nadie contesta. En la cocina, la taza de café de su mamá sigue a la mitad, fría. Vuelve al salón y cierra con llave.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "taza_fria",
+      "titulo_escena": "Nadie contesta",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Esperar en el sillón",
+          "destino": "cap05_n01",
+          "canonica": true
+        },
+        {
+          "texto": "Revisar el estudio de su papá",
+          "destino": "cap04_r22",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1
+            }
+          }
+        }
+      ],
+      "musica": "suspenso"
+    },
+    "cap04_r22": {
+      "texto": "La computadora sigue prendida, con un documento a medio escribir. La última línea dice: «Coraline, ¿ya viste dónde...». Y nada más. Coraline se queda mirando el cursor que parpadea.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "computadora_papa",
+      "titulo_escena": "Una frase a medias",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Apagar la pantalla",
+          "destino": "cap05_n01",
+          "canonica": true
+        },
+        {
+          "texto": "Terminar la frase ella misma",
+          "destino": "cap05_n01",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          },
+          "puente": "Escribe «...que ya llegué» y lo deja en la pantalla."
+        }
+      ],
+      "musica": "suspenso"
     }
   }
 }

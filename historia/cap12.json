@@ -5,6 +5,10 @@
   "nodos": {
     "cap12_n01": {
       "texto": "Coraline despierta en el sillón de su abuela. Su mamá la sacude con cariño: la estaban buscando por toda la casa. Sus padres están bien y no recuerdan nada de lo que pasó.",
+      "diseno": "exploracion",
+      "fondo": "despertar_sillon",
+      "titulo_escena": "El sillón de la abuela",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -26,16 +30,40 @@
               "cordura": 1
             }
           }
+        },
+        {
+          "texto": "(Se lo contaste antes) Contarle todo a su mamá, ahora que escucha",
+          "destino": "cap12_r20",
+          "canonica": false,
+          "requiere": {
+            "recuerdos": [
+              "conto_a_mama"
+            ]
+          },
+          "efectos": {
+            "recordar": [
+              "mama_le_creyo"
+            ]
+          }
         }
       ],
-      "imagen": "salon.jpg"
+      "variantes": [
+        {
+          "recuerdo": "conto_a_mama",
+          "texto": "Coraline despierta en el sillón de su abuela. Su mamá la sacude con cariño: la estaban buscando por toda la casa. No recuerdan nada. Pero su mamá se le queda viendo: «¿Esto tiene que ver con el peligro que te dijeron las vecinas?». Por primera vez parece que de verdad quiere saber."
+        }
+      ]
     },
     "cap12_r01": {
-      "texto": "[ESQUELETO DE RAMA] Sus papás se miran y se ríen: seguro fue un sueño. Coraline los abraza de todos modos.",
+      "texto": "Coraline les cuenta todo: la puerta, la otra madre, los botones, el espejo. Sus papás se miran y se ríen con cariño: qué sueño tan raro. Su papá dice que seguro fue la pizza congelada.",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "sueno_raro",
+      "titulo_escena": "Qué sueño tan raro",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Abrazarlos de todos modos",
           "destino": "cap12_n02",
           "canonica": true,
           "efectos": {
@@ -43,12 +71,112 @@
               "cordura": 2
             }
           }
+        },
+        {
+          "texto": "Enseñarles las canicas",
+          "destino": "cap12_r06",
+          "canonica": false
+        },
+        {
+          "texto": "Insistir en que fue verdad",
+          "destino": "cap12_r07",
+          "canonica": false
         }
-      ],
-      "imagen": "salon.jpg"
+      ]
+    },
+    "cap12_r06": {
+      "texto": "Su mamá mira las canicas y dice que son muy bonitas. Su papá levanta una a la luz: «Esta parece tibia». Coraline se las quita rápido y las guarda.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "canica_tibia",
+      "titulo_escena": "Parece tibia",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Abrazarlos",
+          "destino": "cap12_n02",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 2
+            }
+          }
+        },
+        {
+          "texto": "Decir que se las regalaron unos amigos",
+          "destino": "cap12_n02",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 3
+            }
+          }
+        }
+      ]
+    },
+    "cap12_r07": {
+      "texto": "Su mamá le toca la frente para ver si tiene fiebre. Su papá promete cocinar esta noche lo que ella quiera. Nadie le va a creer, y Coraline se da cuenta de que no importa: están aquí.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "frente_fiebre",
+      "titulo_escena": "Están aquí",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Abrazarlos muy fuerte",
+          "destino": "cap12_n02",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 2
+            }
+          }
+        },
+        {
+          "texto": "Pedir que su papá no cocine",
+          "destino": "cap12_r08",
+          "canonica": false
+        }
+      ]
+    },
+    "cap12_r08": {
+      "texto": "Su papá se hace el ofendido y su mamá suelta una carcajada. Coraline se ríe también, por primera vez en días.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "carcajada",
+      "titulo_escena": "Por primera vez en días",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Abrazarlos a los dos",
+          "destino": "cap12_n02",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 3
+            }
+          }
+        },
+        {
+          "texto": "Ofrecerse a cocinar ella esa noche",
+          "destino": "cap12_n02",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 2,
+              "valentia": 1
+            }
+          },
+          "puente": "Esa noche cocina espagueti: se le quema un poco, pero se lo comen todo."
+        }
+      ]
     },
     "cap12_n02": {
       "texto": "En su cuarto, Coraline vacía los bolsillos: tres canicas, la piedra con agujero, la llave negra y una bola de nieve vacía. La agita y ve caer los copos sobre nada.",
+      "diseno": "exploracion",
+      "fondo": "bolsillos_vacios",
+      "titulo_escena": "Lo que trajo en los bolsillos",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -63,26 +191,85 @@
           "efectos": {
             "estadisticas": {
               "cordura": -1
+            },
+            "recordar": [
+              "escondio_la_llave"
+            ]
+          }
+        }
+      ]
+    },
+    "cap12_r02": {
+      "texto": "Esa noche no puede dormir pensando en la llave. Cada vez que cierra los ojos, oye un ruidito como de uñas en la madera. Se levanta y abre el cajón.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "unas_madera",
+      "titulo_escena": "Uñas en la madera",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Colgarse la llave al cuello",
+          "destino": "cap12_n03",
+          "canonica": true
+        },
+        {
+          "texto": "Esconderla mejor",
+          "destino": "cap12_r09",
+          "canonica": false
+        }
+      ]
+    },
+    "cap12_r09": {
+      "texto": "La mete debajo del colchón, luego en un zapato, luego dentro de un libro. Ningún lugar le parece seguro: lo que la busca puede meterse en cualquier parte.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "ningun_lugar",
+      "titulo_escena": "Ningún lugar seguro",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Colgársela al cuello",
+          "destino": "cap12_n03",
+          "canonica": true
+        },
+        {
+          "texto": "Dormir con ella en la mano",
+          "destino": "cap12_r10",
+          "canonica": false
+        }
+      ]
+    },
+    "cap12_r10": {
+      "texto": "Coraline duerme con la llave apretada en el puño. En la mañana tiene la marca de los dientes de la llave en la palma.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "marca_palma",
+      "titulo_escena": "La marca en la palma",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Colgársela al cuello",
+          "destino": "cap12_n03",
+          "canonica": true
+        },
+        {
+          "texto": "Atarla con un listón y colgársela",
+          "destino": "cap12_n03",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 1
             }
           }
         }
-      ],
-      "imagen": "cuarto.jpg"
-    },
-    "cap12_r02": {
-      "texto": "[ESQUELETO DE RAMA] Esa noche no puede dormir pensando en la llave. Se levanta, la saca del cajón y se la cuelga al cuello.",
-      "canonico": false,
-      "opciones": [
-        {
-          "texto": "Continuar",
-          "destino": "cap12_n03",
-          "canonica": true
-        }
-      ],
-      "imagen": "cuarto.jpg"
+      ]
     },
     "cap12_n03": {
       "texto": "Esa noche sueña con un prado y un picnic con los tres niños fantasma, por fin libres. Juegan y ríen. Al despedirse le advierten que todavía no termina: que tenga cuidado, que sea valiente y que haga trampa si es necesario.",
+      "diseno": "exploracion",
+      "fondo": "picnic_prado",
+      "titulo_escena": "Un picnic en el prado",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -101,22 +288,115 @@
           }
         }
       ],
-      "imagen": "prado.jpg"
+      "musica": "triste"
     },
     "cap12_r03": {
-      "texto": "[ESQUELETO DE RAMA] Los niños le dicen que la otra madre nunca jugó limpio. Coraline promete tener cuidado.",
+      "texto": "Los niños le dicen que la otra madre nunca jugó limpio: ¿por qué iba a empezar ahora? La niña de la cofia le pone una flor en el pelo. «Tú tampoco tienes que jugar limpio».",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "flor_cofia",
+      "titulo_escena": "Nunca jugó limpio",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Prometerles que tendrá cuidado",
           "destino": "cap12_n04",
           "canonica": true
+        },
+        {
+          "texto": "Preguntar qué quieren decir con hacer trampa",
+          "destino": "cap12_r11",
+          "canonica": false
+        },
+        {
+          "texto": "Preguntar adónde van ahora",
+          "destino": "cap12_r12",
+          "canonica": false
         }
       ],
-      "imagen": "prado.jpg"
+      "musica": "triste"
+    },
+    "cap12_r11": {
+      "texto": "«Que no hagas lo que ella espera», dice el niño de la capa. «Ella espera que pelees. Tú engáñala».",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "enganala",
+      "titulo_escena": "Engáñala",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Prometer tener cuidado",
+          "destino": "cap12_n04",
+          "canonica": true
+        },
+        {
+          "texto": "Decir que ya tiene una idea",
+          "destino": "cap12_n04",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          },
+          "puente": "Los niños se ríen: «Esa es nuestra Coraline»."
+        }
+      ],
+      "musica": "triste"
+    },
+    "cap12_r12": {
+      "texto": "Los niños miran hacia el final del prado, donde el pasto se vuelve luz. «A donde se va después», dice la niña. «No sabemos qué hay. Pero ya no da miedo».",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "final_prado",
+      "titulo_escena": "Ya no da miedo",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Despedirse de ellos",
+          "destino": "cap12_n04",
+          "canonica": true
+        },
+        {
+          "texto": "Pedirles que se queden un poco más",
+          "destino": "cap12_r13",
+          "canonica": false
+        }
+      ],
+      "musica": "triste"
+    },
+    "cap12_r13": {
+      "texto": "Se quedan un rato más, jugando. Pero el sol empieza a bajar y los niños se van haciendo transparentes. «Ten cuidado», le dicen al irse.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "transparentes",
+      "titulo_escena": "Transparentes",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Despertar",
+          "destino": "cap12_n04",
+          "canonica": true
+        },
+        {
+          "texto": "Despedirse con la mano hasta que no se vean",
+          "destino": "cap12_n04",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 1
+            }
+          },
+          "puente": "Despierta con la mano todavía levantada."
+        }
+      ],
+      "musica": "triste"
     },
     "cap12_n04": {
       "texto": "En los días siguientes Coraline nota cosas raras: algo se arrastra debajo de los muebles y se oyen golpecitos en el piso. Sabe que algo cruzó la puerta antes de que se cerrara.",
+      "diseno": "exploracion",
+      "fondo": "algo_bajo_muebles",
+      "titulo_escena": "Golpecitos en el piso",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -135,14 +415,18 @@
           "canonica": false
         }
       ],
-      "imagen": "salon.jpg"
+      "musica": "suspenso"
     },
     "cap12_r04": {
-      "texto": "[ESQUELETO DE RAMA] Su papá revisa debajo de los muebles y no encuentra nada. Coraline decide que tendrá que resolverlo sola.",
+      "texto": "Su papá revisa debajo de los muebles con una linterna y no encuentra nada, solo polvo y un calcetín perdido. Dice que seguro es un ratón. Coraline sabe que no es un ratón.",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "linterna_sofa",
+      "titulo_escena": "Un calcetín perdido",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Resolverlo sola",
           "destino": "cap12_n05",
           "canonica": true,
           "efectos": {
@@ -150,12 +434,117 @@
               "valentia": 1
             }
           }
+        },
+        {
+          "texto": "Contarle a su mamá",
+          "destino": "cap12_r14",
+          "canonica": false
+        },
+        {
+          "texto": "Poner una trampa",
+          "destino": "cap12_r15",
+          "canonica": false
         }
       ],
-      "imagen": "salon.jpg"
+      "musica": "suspenso"
+    },
+    "cap12_r14": {
+      "texto": "Su mamá dice que mañana llama al fumigador. Esa noche, Coraline encuentra la trampa de la cocina cerrada... y vacía, con la madera rayada.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "trampa_vacia",
+      "titulo_escena": "La trampa vacía",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Resolverlo sola",
+          "destino": "cap12_n05",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Revisar las rayas",
+          "destino": "cap12_n05",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": -1
+            }
+          },
+          "puente": "Las rayas son de uñas, largas y finas: cinco cada vez."
+        }
+      ],
+      "musica": "suspenso"
+    },
+    "cap12_r15": {
+      "texto": "Coraline pone una trampa con un pedazo de queso debajo del sofá. A la mañana siguiente, la trampa está volteada al revés, muy bien acomodada, como una burla.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "trampa_volteada",
+      "titulo_escena": "Una burla",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Pensar un plan de verdad",
+          "destino": "cap12_n05",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Poner diez trampas",
+          "destino": "cap12_r16",
+          "canonica": false
+        }
+      ],
+      "musica": "suspenso"
+    },
+    "cap12_r16": {
+      "texto": "Las diez trampas amanecen volteadas, en fila, como soldaditos. Coraline entiende el mensaje: eso no se atrapa con queso.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "soldaditos",
+      "titulo_escena": "Como soldaditos",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Pensar otro plan",
+          "destino": "cap12_n05",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Recoger las trampas sin decir nada",
+          "destino": "cap12_n05",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": -1
+            }
+          }
+        }
+      ],
+      "musica": "suspenso"
     },
     "cap12_n05": {
       "texto": "Una noche, desde la cama, oye algo que corre por el piso con demasiados dedos. Es la mano derecha de la otra madre: blanca como hueso, con uñas rojas. Viene por la llave negra.",
+      "diseno": "exploracion",
+      "fondo": "mano_noche",
+      "titulo_escena": "Demasiados dedos",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -179,14 +568,24 @@
           }
         }
       ],
-      "imagen": "noche.jpg"
+      "variantes": [
+        {
+          "recuerdo": "escondio_la_llave",
+          "texto": "Una noche, desde la cama, oye algo que corre por el piso con demasiados dedos. Es la mano derecha de la otra madre, blanca como hueso. Va directo al cajón donde Coraline escondió la llave la primera noche, lo abre... y lo encuentra vacío. Entonces voltea hacia la cama."
+        }
+      ],
+      "musica": "suspenso"
     },
     "cap12_r05": {
-      "texto": "[ESQUELETO DE RAMA] La mano huye debajo de la cama y desaparece. Ahora Coraline sabe que la vigila, y que volverá.",
+      "texto": "La mano huye debajo de la cama, muy rápida, con un ruido de uñas. Sus papás llegan corriendo y no encuentran nada. Coraline sabe que la mano la vigila, y que volverá.",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "bajo_cama",
+      "titulo_escena": "Volverá",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Fingir que fue una pesadilla",
           "destino": "cap12_m01",
           "canonica": true,
           "efectos": {
@@ -194,14 +593,81 @@
               "valentia": 1
             }
           }
+        },
+        {
+          "texto": "Pedir dormir con sus papás",
+          "destino": "cap12_r17",
+          "canonica": false
         }
       ],
-      "imagen": "noche.jpg"
+      "musica": "suspenso"
+    },
+    "cap12_r17": {
+      "texto": "Duerme entre sus papás, pero a medianoche oye, muy cerca, unos dedos tamborileando en la cabecera. La mano no les tiene miedo. Viene por la llave, y la va a seguir a donde sea.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "cabecera_papas",
+      "titulo_escena": "Tamborileando",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Regresar a su cama y esperarla",
+          "destino": "cap12_m01",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Despertar a sus papás",
+          "destino": "cap12_r18",
+          "canonica": false
+        }
+      ],
+      "musica": "suspenso"
+    },
+    "cap12_r18": {
+      "texto": "Sus papás prenden la luz: no hay nada. Coraline entiende que tiene que enfrentarlo sola.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "luz_prendida",
+      "titulo_escena": "Sola",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Regresar a su cuarto",
+          "destino": "cap12_m01",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Regresar con la lámpara prendida",
+          "destino": "cap12_m01",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": 1
+            }
+          },
+          "puente": "Deja la lámpara prendida, pero la luz no la detiene."
+        }
+      ],
+      "musica": "suspenso"
     },
     "cap12_m01": {
       "texto": "La mano trepa por la cobija buscando la llave que cuelga del cuello de Coraline. Si la atrapa, todo habrá sido en vano.",
+      "diseno": "exploracion",
+      "fondo": "mano_cobija",
+      "titulo_escena": "Sobre la cobija",
+      "pregunta": "¿TE ANIMAS?",
       "canonico": true,
-      "imagen": "noche.jpg",
       "opciones": [],
       "minijuego": {
         "tipo": "esquivar",
@@ -219,9 +685,85 @@
           }
         },
         "fallo": {
-          "destino": "final_la_mano"
+          "destino": "cap12_e01",
+          "efectos": {
+            "estadisticas": {
+              "cordura": -2
+            }
+          }
         }
+      },
+      "musica": "suspenso"
+    },
+    "cap12_e01": {
+      "texto": "Revisión automática (no se muestra): decide la ruta según la cordura acumulada.",
+      "canonico": false,
+      "opciones": [],
+      "revision": {
+        "estadistica": "cordura",
+        "minimo": 4,
+        "si_cumple": "cap12_r19",
+        "si_no": "final_la_mano"
       }
+    },
+    "cap12_r19": {
+      "texto": "La mano alcanza a cerrar los dedos sobre la llave, pero Coraline no se paraliza: la agarra de la muñeca y la avienta contra la pared. La mano cae, se sacude y huye debajo del ropero. Coraline sabe que va a volver, y la próxima vez puede no tener tanta suerte.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "mano_cobija",
+      "titulo_escena": "No se paraliza",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Armar un plan para deshacerse de ella",
+          "destino": "cap13_n01",
+          "canonica": true
+        },
+        {
+          "texto": "Esperarla despierta para la revancha",
+          "destino": "cap12_m01",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          },
+          "puente": "Esta vez la espera despierta, con la llave apretada en el puño."
+        }
+      ],
+      "musica": "suspenso"
+    },
+    "cap12_r20": {
+      "texto": "Coraline le cuenta todo, despacio, sin saltarse nada. Su mamá no se ríe. Cuando termina, se queda callada un rato y luego la abraza muy fuerte: no sabe si fue un sueño, le dice, pero nunca más la va a dejar sola tanto tiempo.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "despertar_sillon",
+      "titulo_escena": "Esta vez sí escucha",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Abrazarla también, sin decir nada",
+          "destino": "cap12_n02",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 3
+            }
+          }
+        },
+        {
+          "texto": "Enseñarle la piedra con agujero",
+          "destino": "cap12_n02",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 2,
+              "valentia": 1
+            }
+          },
+          "puente": "Su mamá mira por el agujero y se queda muy seria: «Guárdala bien»."
+        }
+      ]
     }
   }
 }

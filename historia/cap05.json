@@ -5,6 +5,10 @@
   "nodos": {
     "cap05_n01": {
       "texto": "Su mamá no ha vuelto. Coraline se prepara pan tostado, cena pizza congelada y espera. Su papá tampoco llega. Se va a dormir sola en la casa vacía, con todas las luces prendidas.",
+      "diseno": "exploracion",
+      "fondo": "cena_sola",
+      "titulo_escena": "Una casa vacía",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -32,11 +36,16 @@
       "imagen": "noche.jpg"
     },
     "cap05_r01": {
-      "texto": "[ESQUELETO DE RAMA] Afuera solo hay oscuridad y el ruido del viento entre los árboles. Coraline regresa, cierra la puerta y espera.",
+      "texto": "Afuera solo hay oscuridad y viento entre los árboles. Las casas de enfrente tienen las luces apagadas. Coraline grita «¡Mamá! ¡Papá!» y solo le contesta un perro de las vecinas.",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "jardin_noche",
+      "imagen": "noche.jpg",
+      "titulo_escena": "Afuera, de noche",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Regresar y esperar",
           "destino": "cap05_n02",
           "canonica": true,
           "efectos": {
@@ -44,12 +53,115 @@
               "cordura": -1
             }
           }
+        },
+        {
+          "texto": "Ir hasta el pozo",
+          "destino": "cap05_r07",
+          "canonica": false
+        },
+        {
+          "texto": "Tocar en el departamento de las vecinas",
+          "destino": "cap05_r08",
+          "canonica": false
         }
-      ],
-      "imagen": "noche.jpg"
+      ]
+    },
+    "cap05_r07": {
+      "texto": "El pozo es solo un círculo más negro que la noche. Coraline se acerca, pero no se atreve a gritar adentro: le da miedo que algo conteste. Una lechuza ulula muy cerca.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "pozo_noche",
+      "imagen": "noche.jpg",
+      "titulo_escena": "Un círculo negro",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Correr de regreso a casa",
+          "destino": "cap05_n02",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1
+            }
+          }
+        },
+        {
+          "texto": "Gritar sus nombres al pozo",
+          "destino": "cap05_n02",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -2
+            }
+          },
+          "puente": "El pozo se traga los nombres sin devolver ningún eco. Coraline corre a casa."
+        }
+      ]
+    },
+    "cap05_r08": {
+      "texto": "La señorita Spink abre en bata, con los ojos llenos de sueño, y le pregunta si pasa algo. Detrás de ella, los perros gruñen. Coraline le cuenta que sus papás no han llegado.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "spink_bata",
+      "imagen": "salon.jpg",
+      "titulo_escena": "La señorita Spink en bata",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Volver a casa y esperar a mañana",
+          "destino": "cap05_n02",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1
+            }
+          }
+        },
+        {
+          "texto": "Pedirle que llame a la policía",
+          "destino": "cap05_r09",
+          "canonica": false
+        }
+      ]
+    },
+    "cap05_r09": {
+      "texto": "La señorita Spink bosteza y le dice que seguro sus papás fueron al cine, que mañana hablan. Le sonríe con mucha amabilidad, con la mano ya en la perilla.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "spink_bostezo",
+      "imagen": "salon.jpg",
+      "titulo_escena": "Seguro fueron al cine",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Subir sola",
+          "destino": "cap05_n02",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1
+            }
+          }
+        },
+        {
+          "texto": "Preguntarle si puede dormir con ellas",
+          "destino": "cap05_n02",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1
+            }
+          },
+          "puente": "La señorita Spink le dice que mejor no: los perros son muy celosos. Coraline duerme sola."
+        }
+      ]
     },
     "cap05_n02": {
       "texto": "En la mañana sigue sola. Baja con las vecinas y les cuenta que sus padres desaparecieron. Ellas apenas la escuchan: le hablan de unos recortes de periódico de su época de teatro que acaban de encontrar.",
+      "diseno": "exploracion",
+      "fondo": "recortes_vecinas",
+      "titulo_escena": "Recortes de periódico",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -61,24 +173,111 @@
           "texto": "Pedirles que la dejen quedarse con ellas",
           "destino": "cap05_r02",
           "canonica": false
+        },
+        {
+          "texto": "(Fuiste paciente con ella) Pedirle un consejo a la señorita Spink",
+          "destino": "cap05_r27",
+          "canonica": false,
+          "requiere": {
+            "recuerdos": [
+              "fue_paciente_con_spink"
+            ]
+          }
         }
       ],
-      "imagen": "salon.jpg"
+      "imagen": "salon.jpg",
+      "variantes": [
+        {
+          "recuerdo": "ignoro_a_spink",
+          "texto": "En la mañana sigue sola. Baja con las vecinas y les cuenta que sus padres desaparecieron. La señorita Spink ni la mira: sigue sentida porque el otro día Coraline la dejó hablando sola en la niebla. Las dos se ponen a hablar de unos recortes de periódico de su época de teatro."
+        },
+        {
+          "recuerdo": "fue_paciente_con_spink",
+          "texto": "En la mañana sigue sola. Baja con las vecinas y les cuenta que sus padres desaparecieron. Ellas apenas la escuchan, ocupadas con unos recortes de su época de teatro. Pero la señorita Spink, que no olvida lo paciente que fue Coraline con ella, le aprieta la mano: «Las hojas del té no mentían, querida»."
+        }
+      ]
     },
     "cap05_r02": {
-      "texto": "[ESQUELETO DE RAMA] Las vecinas le sirven té y le aseguran que sus papás seguro se fueron de viaje. Coraline se da cuenta de que no la van a ayudar y sube.",
+      "texto": "Las vecinas le sirven té y le aseguran que sus papás seguro se fueron de viaje, como hacía la gente elegante en sus tiempos. La señorita Forcible le pide que les lea en voz alta un recorte.",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "te_actrices",
+      "imagen": "salon.jpg",
+      "titulo_escena": "Un viaje elegante",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Darse cuenta de que no la van a ayudar y subir",
           "destino": "cap05_n03",
           "canonica": true
+        },
+        {
+          "texto": "Leerles el recorte",
+          "destino": "cap05_r10",
+          "canonica": false
+        },
+        {
+          "texto": "Contarles lo de la otra madre",
+          "destino": "cap05_r11",
+          "canonica": false
         }
-      ],
-      "imagen": "salon.jpg"
+      ]
+    },
+    "cap05_r10": {
+      "texto": "Coraline lee en voz alta. Las vecinas suspiran, aplauden y se secan una lagrimita. Por un rato, Coraline casi olvida que está sola. Casi.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "lectura_recorte",
+      "imagen": "salon.jpg",
+      "titulo_escena": "La mejor función",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Subir a buscar ayuda por su cuenta",
+          "destino": "cap05_n03",
+          "canonica": true
+        },
+        {
+          "texto": "Quedarse a otra taza de té",
+          "destino": "cap05_n03",
+          "canonica": false,
+          "puente": "La segunda taza sabe igual que la primera. Coraline la deja y sale al jardín."
+        }
+      ]
+    },
+    "cap05_r11": {
+      "texto": "Las vecinas se miran. La señorita Spink dice que ya se lo habían advertido: un gran peligro. La señorita Forcible le sirve más té y cambia de tema. Ninguna va a cruzar esa puerta.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "te_advertencia",
+      "imagen": "salon.jpg",
+      "titulo_escena": "Ya se lo habían dicho",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Subir sola",
+          "destino": "cap05_n03",
+          "canonica": true
+        },
+        {
+          "texto": "Pedirles que lean las hojas otra vez",
+          "destino": "cap05_n03",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1
+            }
+          },
+          "puente": "La señorita Forcible mira la taza y la voltea boca abajo sin decir nada."
+        }
+      ]
     },
     "cap05_n03": {
       "texto": "El gato negro aparece en el jardín y la mira. Coraline le pregunta si sabe dónde están sus padres. El gato parpadea despacio, entra a la casa y se detiene frente al espejo del pasillo.",
+      "diseno": "exploracion",
+      "fondo": "espejo_pasillo",
+      "titulo_escena": "El gato y el espejo",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -105,11 +304,16 @@
       "imagen": "espejo.jpg"
     },
     "cap05_r03": {
-      "texto": "[ESQUELETO DE RAMA] El gato sale, pero vuelve a entrar por la ventana y se sienta frente al espejo, muy digno. Coraline se rinde y mira.",
+      "texto": "Coraline lo corre con la escoba. El gato sale, muy digno, y a los dos minutos vuelve a entrar por la ventana de la cocina. Se sienta otra vez frente al espejo del pasillo.",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "escoba_gato",
+      "imagen": "espejo.jpg",
+      "titulo_escena": "La escoba",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Rendirse y mirar el espejo",
           "destino": "cap05_n04",
           "canonica": true,
           "efectos": {
@@ -117,12 +321,80 @@
               "confianza_gato": 1
             }
           }
+        },
+        {
+          "texto": "Preguntarle qué quiere",
+          "destino": "cap05_r14",
+          "canonica": false
         }
-      ],
-      "imagen": "espejo.jpg"
+      ]
+    },
+    "cap05_r14": {
+      "texto": "El gato no contesta: de este lado, los gatos no hablan. Solo parpadea muy despacio, voltea hacia el espejo y otra vez hacia ella. Es lo más claro que puede decir sin palabras.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "gato_mira_espejo",
+      "imagen": "espejo.jpg",
+      "titulo_escena": "Sin palabras",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Mirar el espejo",
+          "destino": "cap05_n04",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "confianza_gato": 1
+            }
+          }
+        },
+        {
+          "texto": "Tapar el espejo con una sábana",
+          "destino": "cap05_r15",
+          "canonica": false
+        }
+      ]
+    },
+    "cap05_r15": {
+      "texto": "Coraline cubre el espejo. Detrás de la sábana se oye un golpecito en el vidrio, muy suave, y luego otro. El gato ni se inmuta: sigue sentado, esperando.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "espejo_sabana",
+      "imagen": "espejo.jpg",
+      "titulo_escena": "Detrás de la sábana",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Quitar la sábana",
+          "destino": "cap05_n04",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1,
+              "confianza_gato": 1
+            }
+          }
+        },
+        {
+          "texto": "Pegar la oreja a la sábana",
+          "destino": "cap05_n04",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1,
+              "confianza_gato": 1
+            }
+          },
+          "puente": "Del otro lado se oye, muy lejos, la voz de su papá. Coraline arranca la sábana."
+        }
+      ]
     },
     "cap05_n04": {
       "texto": "En el espejo aparecen su mamá y su papá, pálidos, como atrapados del otro lado. Su papá escribe con el dedo en el vidrio una sola palabra: AYÚDANOS. Luego el espejo vuelve a ser un espejo normal.",
+      "diseno": "exploracion",
+      "fondo": "espejo_padres",
+      "titulo_escena": "Ayúdanos",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -144,19 +416,122 @@
       "imagen": "espejo.jpg"
     },
     "cap05_r04": {
-      "texto": "[ESQUELETO DE RAMA] El vidrio ni siquiera tiembla. Coraline se lastima las manos y se sienta en el suelo a pensar. Luego va al teléfono.",
+      "texto": "El vidrio ni siquiera tiembla. Coraline se lastima los nudillos. En el espejo ya solo está ella, despeinada y con los ojos rojos. El gato la mira desde el piso.",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "reflejo_coraline",
+      "imagen": "espejo.jpg",
+      "titulo_escena": "Nudillos rojos",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Llamar a la policía",
           "destino": "cap05_n05",
           "canonica": true
+        },
+        {
+          "texto": "Escribir en el vidrio",
+          "destino": "cap05_r16",
+          "canonica": false
+        },
+        {
+          "texto": "Buscar a sus papás por toda la casa",
+          "destino": "cap05_r17",
+          "canonica": false
         }
-      ],
-      "imagen": "espejo.jpg"
+      ]
+    },
+    "cap05_r16": {
+      "texto": "Coraline echa vaho en el espejo y escribe con el dedo: VOY POR USTEDES. Las letras se borran solas, muy despacio, como si alguien del otro lado las leyera.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "vaho_espejo",
+      "imagen": "espejo.jpg",
+      "titulo_escena": "Voy por ustedes",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Ir al teléfono",
+          "destino": "cap05_n05",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Esperar una respuesta",
+          "destino": "cap05_n05",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1,
+              "cordura": 1
+            }
+          },
+          "puente": "En el vaho aparece un corazoncito dibujado con un dedo. Luego Coraline llama a la policía."
+        }
+      ]
+    },
+    "cap05_r17": {
+      "texto": "Busca en cada cuarto, en los armarios y debajo de las camas. Solo encuentra el abrigo de su papá colgado y la bolsa de su mamá en una silla. Nadie se va de viaje sin su bolsa.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "abrigo_bolsa",
+      "imagen": "noche.jpg",
+      "titulo_escena": "Nadie se va sin su bolsa",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Llamar a la policía",
+          "destino": "cap05_n05",
+          "canonica": true
+        },
+        {
+          "texto": "Abrir la bolsa de su mamá",
+          "destino": "cap05_r18",
+          "canonica": false
+        }
+      ]
+    },
+    "cap05_r18": {
+      "texto": "Adentro están las llaves, la cartera y una lista del súper con la letra de su mamá: «leche, pan, guantes verdes». Coraline se queda mirando la última línea mucho rato.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "lista_super",
+      "imagen": "noche.jpg",
+      "titulo_escena": "La lista del súper",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Guardar la lista y llamar a la policía",
+          "destino": "cap05_n05",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            }
+          }
+        },
+        {
+          "texto": "Llorar un poquito y luego llamar",
+          "destino": "cap05_n05",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 1
+            }
+          }
+        }
+      ]
     },
     "cap05_n05": {
       "texto": "El policía no le cree y le dice que espere a que vuelvan. Esa noche, Coraline le cuenta al gato la vez que su papá se quedó quieto mientras lo picaban unas avispas, para que ella pudiera escapar. Ser valiente es tener miedo y hacer lo correcto de todos modos.",
+      "diseno": "exploracion",
+      "fondo": "valentia_gato",
+      "titulo_escena": "Ser valiente",
+      "pregunta": "¿QUÉ DECIDES?",
       "canonico": true,
       "opciones": [
         {
@@ -171,7 +546,7 @@
         },
         {
           "texto": "Rendirse y esperar a que alguien más los rescate",
-          "destino": "final_padres_perdidos",
+          "destino": "cap05_e01",
           "canonica": false
         }
       ],
@@ -179,6 +554,10 @@
     },
     "cap05_n06": {
       "texto": "Abre la puerta con la llave negra y cruza. La otra madre la recibe con los brazos abiertos. Coraline la acusa de haberse llevado a sus padres; ella lo niega con voz dulce. El gato, desde un rincón, le susurra: desafíala, le encantan los juegos.",
+      "diseno": "exploracion",
+      "fondo": "bienvenida_otra_madre",
+      "titulo_escena": "Los brazos abiertos",
+      "pregunta": "¿QUÉ HACES?",
       "canonico": true,
       "opciones": [
         {
@@ -203,14 +582,20 @@
           }
         }
       ],
-      "imagen": "pasillo.jpg"
+      "imagen": "pasillo.jpg",
+      "musica": "misterio"
     },
     "cap05_r05": {
-      "texto": "[ESQUELETO DE RAMA] La otra madre se ríe bajito y la manda a dormir, como si fuera un berrinche. Coraline se acuesta furiosa.",
+      "texto": "La otra madre se ríe bajito, como de un berrinche de niña chiquita. Le dice que sus padres de verdad se cansaron de ella y se fueron. «Pero yo nunca me voy a cansar de ti».",
       "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "madre_burla",
+      "imagen": "pasillo.jpg",
+      "titulo_escena": "Un berrinche",
+      "pregunta": "¿QUÉ HACES?",
       "opciones": [
         {
-          "texto": "Continuar",
+          "texto": "Callarse y pensar un plan",
           "destino": "cap06_n01",
           "canonica": true,
           "efectos": {
@@ -218,9 +603,153 @@
               "confianza_gato": 1
             }
           }
+        },
+        {
+          "texto": "Gritarle que es mentira",
+          "destino": "cap05_r19",
+          "canonica": false
+        },
+        {
+          "texto": "Buscar al gato con la mirada",
+          "destino": "cap05_r20",
+          "canonica": false
         }
       ],
-      "imagen": "pasillo.jpg"
+      "musica": "misterio"
+    },
+    "cap05_r19": {
+      "texto": "«¿Mentira?», dice la otra madre, y por un segundo la sonrisa se le apaga. Luego vuelve, más grande. «Ve a dormir. Mañana estarás de mejor humor». La puerta del otro cuarto se abre sola.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "puerta_cuarto_sola",
+      "imagen": "pasillo.jpg",
+      "titulo_escena": "Mañana",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Ir a dormir sin decir nada",
+          "destino": "cap06_n01",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "confianza_gato": 1
+            }
+          }
+        },
+        {
+          "texto": "Decir que no va a dormir en esta casa",
+          "destino": "cap06_n01",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "cordura": -1,
+              "confianza_gato": 1
+            }
+          },
+          "puente": "La otra madre la carga como si no pesara nada y la encierra en el otro cuarto."
+        }
+      ],
+      "musica": "misterio"
+    },
+    "cap05_r20": {
+      "texto": "El gato está en lo alto de un mueble, casi invisible en la sombra. Cuando sus ojos se cruzan, el gato mueve la cabeza: no, así no. Desafíala, le dijo. Con juegos, no con gritos.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "gato_sombra",
+      "imagen": "pasillo.jpg",
+      "titulo_escena": "Con juegos",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Hacerle caso al gato",
+          "destino": "cap06_n01",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "confianza_gato": 2
+            }
+          }
+        },
+        {
+          "texto": "Seguir gritando",
+          "destino": "cap05_r19",
+          "canonica": false
+        }
+      ],
+      "musica": "misterio"
+    },
+    "cap05_e01": {
+      "texto": "Revisión automática (no se muestra): decide la ruta según la valentia acumulada.",
+      "canonico": false,
+      "opciones": [],
+      "revision": {
+        "estadistica": "valentia",
+        "minimo": 6,
+        "si_cumple": "cap05_r26",
+        "si_no": "final_padres_perdidos"
+      }
+    },
+    "cap05_r26": {
+      "texto": "Coraline se mete en la cama decidida a esperar. Pero cada vez que cierra los ojos ve a su papá quieto entre las avispas, aguantando por ella. Todo lo valiente que ha sido estos días no la deja en paz. Desde la ventana, el gato la mira como si ya supiera lo que va a hacer.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "valentia_gato",
+      "titulo_escena": "No puede quedarse quieta",
+      "pregunta": "¿QUÉ DECIDES?",
+      "opciones": [
+        {
+          "texto": "Levantarse e ir por sus padres",
+          "destino": "cap05_n06",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 2
+            }
+          }
+        },
+        {
+          "texto": "Taparse hasta la cabeza y esperar",
+          "destino": "final_padres_perdidos",
+          "canonica": false
+        }
+      ]
+    },
+    "cap05_r27": {
+      "texto": "La señorita Spink baja la voz para que la señorita Forcible no la oiga: «Cuando yo actuaba, había gente que te sonreía demasiado. Nunca les creas a los que sonríen demasiado, querida». Le da unas palmaditas en la mano y vuelve a sus recortes.",
+      "canonico": false,
+      "diseno": "exploracion",
+      "fondo": "recortes_vecinas",
+      "titulo_escena": "Un consejo de teatro",
+      "pregunta": "¿QUÉ HACES?",
+      "opciones": [
+        {
+          "texto": "Guardarse el consejo y volver a casa",
+          "destino": "cap05_n03",
+          "canonica": true,
+          "efectos": {
+            "estadisticas": {
+              "cordura": 1
+            },
+            "recordar": [
+              "consejo_de_spink"
+            ]
+          }
+        },
+        {
+          "texto": "Preguntarle quién le sonreía así",
+          "destino": "cap05_n03",
+          "canonica": false,
+          "efectos": {
+            "estadisticas": {
+              "valentia": 1
+            },
+            "recordar": [
+              "consejo_de_spink"
+            ]
+          },
+          "puente": "«Alguien que nunca hacía preguntas», contesta la señorita Spink."
+        }
+      ]
     }
   }
 }

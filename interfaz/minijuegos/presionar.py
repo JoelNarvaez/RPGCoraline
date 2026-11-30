@@ -1,22 +1,12 @@
-"""Minijuego de presionar rápido: cerrar la puerta mientras alguien empuja del otro lado.
-
-Cada vez que el jugador presiona Espacio (o da clic), la puerta se cierra un poco.
-Mientras tanto, la otra madre empuja cada vez más fuerte.
-
-Datos del JSON:
-  "empuje": qué tan fuerte empuja al inicio (puntos por segundo)
-  "tiempo": segundos
-
-Responsable: Persona B
-"""
+"""Minijuego de presionar rápido: cerrar la puerta mientras alguien empuja del otro lado."""
 
 import pygame
 
 import config
 from interfaz import figuras
 
-FUERZA_POR_GOLPE: float = 5.0
-AUMENTO_DE_EMPUJE: float = 2.5   # el empuje crece esta cantidad cada segundo
+FUERZA_POR_GOLPE: float = 8.0
+AUMENTO_DE_EMPUJE: float = 1.0   # el empuje crece esta cantidad cada segundo
 
 
 def iniciar(datos: dict) -> dict:

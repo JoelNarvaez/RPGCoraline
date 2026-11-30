@@ -1,12 +1,4 @@
-"""Minijuego de explorar y hacer clic: encontrar todas las figuras antes de que se acabe el tiempo.
-
-Datos del JSON:
-  "figura": "puerta" u "hoja"
-  "cantidad": cuántas hay que encontrar
-  "tiempo": segundos
-
-Responsable: Persona B
-"""
+"""Minijuego de explorar y hacer clic: encontrar todas las figuras antes de que se acabe el tiempo."""
 
 import math
 import random
