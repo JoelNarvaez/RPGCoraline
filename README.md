@@ -8,7 +8,7 @@ Juego de decisiones en Python con pygame, basado en *Coraline* de Neil Gaiman. P
 
 - Juego: `dist/CoralineRPG.exe` (o `python main.py`, ver abajo)
 - Árbol de decisiones: [`docs/arbol_decisiones.html`](docs/arbol_decisiones.html) (se abre en el navegador)
-- Demostración y explicación técnica: [`docs/Demostracion_y_Explicacion_Tecnica.docx`](docs/Demostracion_y_Explicacion_Tecnica.docx) (incluye el enlace al video)
+- Demostración y explicación técnica: [`docs/Demostracion_y_Explicacion_Tecnica.docx`](docs/Demostracion_y_Explicacion_Tecnica.docx) (rutas de ejemplo, capturas y estructuras de programación)
 
 Para contar las decisiones: `python -m herramientas.verificador` (339 escenas, 311 decisiones, 70 de ellas de la ruta del libro). El juego tiene 10 finales, en `historia/finales.json`.
 
@@ -111,7 +111,7 @@ docs/
   arbol_decisiones.html   Árbol de decisiones de todo el juego
   Demostracion_y_Explicacion_Tecnica.docx
   formato_nodo.md         Cómo se escribe una escena en los JSON
-  CREDITOS.md             Créditos de imágenes, fuentes y música
+  CREDITOS.md             Créditos de fuentes, música y escenas
 
 partidas/                 Partidas guardadas y finales descubiertos (no se suben al repositorio)
 ```
