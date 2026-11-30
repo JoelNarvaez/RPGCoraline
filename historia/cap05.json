@@ -32,15 +32,13 @@
             }
           }
         }
-      ],
-      "imagen": "noche.jpg"
+      ]
     },
     "cap05_r01": {
       "texto": "Afuera solo hay oscuridad y viento entre los árboles. Las casas de enfrente tienen las luces apagadas. Coraline grita «¡Mamá! ¡Papá!» y solo le contesta un perro de las vecinas.",
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "jardin_noche",
-      "imagen": "noche.jpg",
       "titulo_escena": "Afuera, de noche",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -71,7 +69,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "pozo_noche",
-      "imagen": "noche.jpg",
       "titulo_escena": "Un círculo negro",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -103,7 +100,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "spink_bata",
-      "imagen": "salon.jpg",
       "titulo_escena": "La señorita Spink en bata",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -129,7 +125,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "spink_bostezo",
-      "imagen": "salon.jpg",
       "titulo_escena": "Seguro fueron al cine",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -185,7 +180,6 @@
           }
         }
       ],
-      "imagen": "salon.jpg",
       "variantes": [
         {
           "recuerdo": "ignoro_a_spink",
@@ -202,7 +196,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "te_actrices",
-      "imagen": "salon.jpg",
       "titulo_escena": "Un viaje elegante",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -228,7 +221,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "lectura_recorte",
-      "imagen": "salon.jpg",
       "titulo_escena": "La mejor función",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -250,7 +242,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "te_advertencia",
-      "imagen": "salon.jpg",
       "titulo_escena": "Ya se lo habían dicho",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -300,15 +291,13 @@
             }
           }
         }
-      ],
-      "imagen": "espejo.jpg"
+      ]
     },
     "cap05_r03": {
       "texto": "Coraline lo corre con la escoba. El gato sale, muy digno, y a los dos minutos vuelve a entrar por la ventana de la cocina. Se sienta otra vez frente al espejo del pasillo.",
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "escoba_gato",
-      "imagen": "espejo.jpg",
       "titulo_escena": "La escoba",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -334,7 +323,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "gato_mira_espejo",
-      "imagen": "espejo.jpg",
       "titulo_escena": "Sin palabras",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -360,7 +348,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "espejo_sabana",
-      "imagen": "espejo.jpg",
       "titulo_escena": "Detrás de la sábana",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -412,15 +399,13 @@
             }
           }
         }
-      ],
-      "imagen": "espejo.jpg"
+      ]
     },
     "cap05_r04": {
       "texto": "El vidrio ni siquiera tiembla. Coraline se lastima los nudillos. En el espejo ya solo está ella, despeinada y con los ojos rojos. El gato la mira desde el piso.",
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "reflejo_coraline",
-      "imagen": "espejo.jpg",
       "titulo_escena": "Nudillos rojos",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -446,7 +431,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "vaho_espejo",
-      "imagen": "espejo.jpg",
       "titulo_escena": "Voy por ustedes",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -479,7 +463,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "abrigo_bolsa",
-      "imagen": "noche.jpg",
       "titulo_escena": "Nadie se va sin su bolsa",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -500,7 +483,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "lista_super",
-      "imagen": "noche.jpg",
       "titulo_escena": "La lista del súper",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -549,8 +531,7 @@
           "destino": "cap05_e01",
           "canonica": false
         }
-      ],
-      "imagen": "noche.jpg"
+      ]
     },
     "cap05_n06": {
       "texto": "Abre la puerta con la llave negra y cruza. La otra madre la recibe con los brazos abiertos. Coraline la acusa de haberse llevado a sus padres; ella lo niega con voz dulce. El gato, desde un rincón, le susurra: desafíala, le encantan los juegos.",
@@ -582,7 +563,6 @@
           }
         }
       ],
-      "imagen": "pasillo.jpg",
       "musica": "misterio"
     },
     "cap05_r05": {
@@ -590,7 +570,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "madre_burla",
-      "imagen": "pasillo.jpg",
       "titulo_escena": "Un berrinche",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -622,7 +601,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "puerta_cuarto_sola",
-      "imagen": "pasillo.jpg",
       "titulo_escena": "Mañana",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -656,7 +634,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "gato_sombra",
-      "imagen": "pasillo.jpg",
       "titulo_escena": "Con juegos",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [

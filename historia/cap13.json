@@ -114,7 +114,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "spink_seria",
-      "imagen": "salon.jpg",
       "titulo_escena": "Esto no, linda",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -135,7 +134,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "lugar_hondo",
-      "imagen": "salon.jpg",
       "titulo_escena": "Un lugar muy hondo",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [

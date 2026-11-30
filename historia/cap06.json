@@ -138,7 +138,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "desayuno_una",
-      "imagen": "cocina.jpg",
       "titulo_escena": "Desayuno para una",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -164,7 +163,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "plato_limpio",
-      "imagen": "cocina.jpg",
       "titulo_escena": "Un plato limpio",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [

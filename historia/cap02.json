@@ -32,15 +32,13 @@
             ]
           }
         }
-      ],
-      "imagen": "jardin.jpg"
+      ]
     },
     "cap02_r01": {
       "texto": "Coraline sigue de largo sin contestarle. La niebla está tan espesa que el jardín parece no tener fin: los árboles aparecen y desaparecen como si alguien los borrara. Detrás de ella todavía se oyen los ladridos de los perros.",
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "arboles_borrados",
-      "imagen": "niebla.jpg",
       "titulo_escena": "Sola en la niebla",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -66,7 +64,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "gato_cruza",
-      "imagen": "niebla.jpg",
       "titulo_escena": "Algo negro",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -92,7 +89,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "gato_niebla",
-      "imagen": "niebla.jpg",
       "titulo_escena": "El gato de la escalera",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -114,7 +110,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "flores_escenario",
-      "imagen": "jardin.jpg",
       "titulo_escena": "Años de gloria",
       "pregunta": "¿QUÉ LE DICES?",
       "opciones": [
@@ -158,15 +153,13 @@
             ]
           }
         }
-      ],
-      "imagen": "atico.jpg"
+      ]
     },
     "cap02_r02": {
       "texto": "El anciano niega con la cabeza: el circo todavía no está listo y los ratones se ponen nerviosos con extraños. Pero vuelve a lo del mensaje y lo dice despacio, como si fuera muy importante: «No cruces la puerta».",
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "no_cruces",
-      "imagen": "atico.jpg",
       "titulo_escena": "El circo no está listo",
       "pregunta": "¿QUÉ LE PREGUNTAS?",
       "opciones": [
@@ -187,7 +180,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "ratones_saben",
-      "imagen": "atico.jpg",
       "titulo_escena": "¿Por qué?",
       "pregunta": "¿QUÉ LE PREGUNTAS?",
       "opciones": [
@@ -214,7 +206,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "una_mano",
-      "imagen": "atico.jpg",
       "titulo_escena": "Un ratón en el hombro",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -256,7 +247,6 @@
           "canonica": false
         }
       ],
-      "imagen": "salon.jpg",
       "musica": "aburrido"
     },
     "cap02_r03": {
@@ -264,7 +254,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "puerta_vecinas",
-      "imagen": "salon.jpg",
       "titulo_escena": "Murmullos",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -286,7 +275,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "ladrido_nariz",
-      "imagen": "salon.jpg",
       "titulo_escena": "Detrás de la puerta",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -308,7 +296,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "pobrecita",
-      "imagen": "salon.jpg",
       "titulo_escena": "De vuelta arriba",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -355,15 +342,13 @@
             }
           }
         }
-      ],
-      "imagen": "salon.jpg"
+      ]
     },
     "cap02_r04": {
       "texto": "Las vecinas se quedan calladas y la miran con lástima, como se mira a alguien que está a punto de perderse en el bosque. A Coraline se le borra la sonrisa sin saber por qué.",
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "mirada_lastima",
-      "imagen": "salon.jpg",
       "titulo_escena": "Nadie se ríe",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -394,7 +379,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "jirafa_o_botones",
-      "imagen": "salon.jpg",
       "titulo_escena": "¿Quién tiene razón?",
       "pregunta": "¿A QUIÉN LE CREES?",
       "opciones": [
@@ -426,7 +410,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "hojas_no_mienten",
-      "imagen": "salon.jpg",
       "titulo_escena": "Las hojas no mienten",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -461,7 +444,6 @@
       "pregunta": "¿TE ANIMAS?",
       "canonico": true,
       "mostrar_personaje": false,
-      "imagen": "salon.jpg",
       "opciones": [],
       "minijuego": {
         "tipo": "taza_te",
@@ -517,15 +499,13 @@
             ]
           }
         }
-      ],
-      "imagen": "salon.jpg"
+      ]
     },
     "cap02_r05": {
       "texto": "Coraline se lleva la piedra al ojo. Por el agujero la sala se ve gris, como una foto vieja. Y por un segundo, en lugar de dos señoras, ve a dos muchachas jóvenes, iguales a las de los carteles de la pared.",
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "piedra_sala",
-      "imagen": "salon.jpg",
       "titulo_escena": "Por el agujero",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -562,7 +542,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "a_veces_si",
-      "imagen": "salon.jpg",
       "titulo_escena": "Para las cosas malas",
       "pregunta": "¿QUÉ LE DICES?",
       "opciones": [
@@ -613,15 +592,13 @@
             ]
           }
         }
-      ],
-      "imagen": "niebla.jpg"
+      ]
     },
     "cap02_r06": {
       "texto": "Su mamá la escucha a medias, con la taza de café en la mano. Le dice que las vecinas exageran todo porque fueron actrices: para ellas hasta un resfriado es una tragedia.",
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "vecinas_exageran",
-      "imagen": "salon.jpg",
       "titulo_escena": "Nadie le cree",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -647,7 +624,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "papa_cocina",
-      "imagen": "salon.jpg",
       "titulo_escena": "Lo más peligroso",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -674,7 +650,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "mama_piedra",
-      "imagen": "salon.jpg",
       "titulo_escena": "Las cosas pequeñas",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
