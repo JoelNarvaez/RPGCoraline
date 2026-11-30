@@ -30,7 +30,6 @@
           }
         }
       ],
-      "imagen": "casa.jpg",
       "musica": "aburrido"
     },
     "cap03_r01": {
@@ -38,7 +37,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "guantes_caros",
-      "imagen": "casa.jpg",
       "titulo_escena": "Los guantes no",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -65,7 +63,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "trato_guantes",
-      "imagen": "casa.jpg",
       "titulo_escena": "Un trato",
       "pregunta": "¿QUÉ LE DICES?",
       "opciones": [
@@ -93,7 +90,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "guantes_escondidos",
-      "imagen": "casa.jpg",
       "titulo_escena": "En la caja",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -148,7 +144,6 @@
           }
         }
       ],
-      "imagen": "cocina.jpg",
       "musica": "misterio"
     },
     "cap03_r02": {
@@ -156,7 +151,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "zapping",
-      "imagen": "salon.jpg",
       "titulo_escena": "Una tarde larga",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -191,7 +185,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "nota_puerta",
-      "imagen": "salon.jpg",
       "titulo_escena": "No hay nadie",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -230,7 +223,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "jardineria",
-      "imagen": "salon.jpg",
       "titulo_escena": "Oscurece",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -260,7 +252,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "cuchara_olla",
-      "imagen": "salon.jpg",
       "titulo_escena": "La puerta en la penumbra",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -302,7 +293,6 @@
       "titulo_escena": "La cerradura",
       "pregunta": "¿TE ANIMAS?",
       "canonico": true,
-      "imagen": "salon.jpg",
       "opciones": [],
       "minijuego": {
         "tipo": "llave_puerta",
@@ -368,7 +358,6 @@
           }
         }
       ],
-      "imagen": "pasillo.jpg",
       "musica": "suspenso"
     },
     "cap03_r03": {
@@ -376,7 +365,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "llave_helada",
-      "imagen": "salon.jpg",
       "titulo_escena": "Puerta cerrada",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -404,7 +392,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "olor_pollo",
-      "imagen": "salon.jpg",
       "titulo_escena": "Un olor conocido",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -439,7 +426,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "pasillo_piedra",
-      "imagen": "pasillo.jpg",
       "titulo_escena": "Por la piedra",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -500,8 +486,7 @@
             ]
           }
         }
-      ],
-      "imagen": "cocina.jpg"
+      ]
     },
     "cap03_r05": {
       "texto": "Coraline da media vuelta y corre por el pasillo. Pero el pasillo es más largo de regreso, y el olor de la comida la sigue. Detrás, la otra madre la llama con voz dulce: «Coraline, se te enfría la comida».",
@@ -509,7 +494,6 @@
       "diseno": "exploracion_derecha",
       "fondo": "pasillo_largo",
       "espejo": true,
-      "imagen": "pasillo.jpg",
       "titulo_escena": "De regreso",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -536,7 +520,6 @@
       "diseno": "exploracion_derecha",
       "fondo": "llave_tiembla",
       "espejo": true,
-      "imagen": "pasillo.jpg",
       "titulo_escena": "La llave no entra",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -563,7 +546,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "quien_mas",
-      "imagen": "cocina.jpg",
       "titulo_escena": "¿Quién eres?",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -584,7 +566,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "yo_soy_la_otra",
-      "imagen": "cocina.jpg",
       "titulo_escena": "La otra",
       "pregunta": "¿QUÉ LE DICES?",
       "opciones": [
@@ -630,15 +611,13 @@
             }
           }
         }
-      ],
-      "imagen": "cuarto.jpg"
+      ]
     },
     "cap03_r06": {
       "texto": "La otra madre se ríe como si fuera una pregunta muy tonta y le sirve más postre. El otro padre se ríe también, un segundo después, como un eco. En el rincón, una rata negra la mira con su ojo rojo.",
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "mas_postre",
-      "imagen": "cuarto.jpg",
       "titulo_escena": "Una pregunta tonta",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -659,7 +638,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "rata_cancion",
-      "imagen": "cuarto.jpg",
       "titulo_escena": "La canción de la rata",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -709,15 +687,13 @@
             }
           }
         }
-      ],
-      "imagen": "casa.jpg"
+      ]
     },
     "cap03_r07": {
       "texto": "La otra madre la abraza y le dice que mañana hablarán de los detalles. Esa palabra, «detalles», le da a Coraline un escalofrío. El otro padre asiente, sonriendo igual que ella.",
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "detalles_otros",
-      "imagen": "casa.jpg",
       "titulo_escena": "Para siempre",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -743,7 +719,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "nada_que_duela",
-      "imagen": "casa.jpg",
       "titulo_escena": "Detalles",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [

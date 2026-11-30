@@ -371,7 +371,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "refri_escarabajos",
-      "imagen": "cocina.jpg",
       "titulo_escena": "Escarabajos",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -397,7 +396,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "mesa_polvo",
-      "imagen": "cocina.jpg",
       "titulo_escena": "Cien años de polvo",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -488,7 +486,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "teatro_abandonado",
-      "imagen": "salon.jpg",
       "titulo_escena": "La luz",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -523,7 +520,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "algo_mojado",
-      "imagen": "salon.jpg",
       "titulo_escena": "Algo mojado",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -563,7 +559,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "dos_voces",
-      "imagen": "salon.jpg",
       "titulo_escena": "Lo que ella dejó",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -593,7 +588,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "toma_y_vete",
-      "imagen": "salon.jpg",
       "titulo_escena": "Toma lo que viniste a buscar",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [

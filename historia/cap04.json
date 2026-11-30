@@ -441,7 +441,6 @@
           }
         }
       ],
-      "imagen": "cocina.jpg",
       "musica": "suspenso"
     },
     "cap04_r05": {
@@ -449,7 +448,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "cena_botones",
-      "imagen": "cocina.jpg",
       "titulo_escena": "Tiempo de sobra",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -481,7 +479,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "aguja_cerca",
-      "imagen": "cocina.jpg",
       "titulo_escena": "La aguja",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -508,7 +505,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "cajita_completa",
-      "imagen": "cocina.jpg",
       "titulo_escena": "De vuelta en su lugar",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -543,7 +539,6 @@
       "canonico": false,
       "diseno": "exploracion",
       "fondo": "cajita_acerca",
-      "imagen": "cocina.jpg",
       "titulo_escena": "¿Duele?",
       "pregunta": "¿QUÉ HACES?",
       "opciones": [
@@ -572,7 +567,6 @@
       "titulo_escena": "La huida de Coraline",
       "pregunta": "¡ESQUIVA LAS SOMBRAS!",
       "canonico": true,
-      "imagen": "pasillo.jpg",
       "opciones": [],
       "minijuego": {
         "tipo": "esquivar",
